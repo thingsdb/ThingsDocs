@@ -1,6 +1,6 @@
 ---
 title: "bool"
-weight: 241
+weight: 240
 ---
 
 Returns a [bool](../../data-types/bool) from a specified value.

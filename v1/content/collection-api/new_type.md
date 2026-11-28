@@ -1,6 +1,6 @@
 ---
 title: "new_type"
-weight: 335
+weight: 334
 ---
 
 Creates a new [Type](../../overview/type). This function *only* creates a new type

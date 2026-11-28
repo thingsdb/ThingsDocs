@@ -1,6 +1,6 @@
 ---
 title: "commit"
-weight: 245
+weight: 244
 ---
 
 Saves a commit for the current query.

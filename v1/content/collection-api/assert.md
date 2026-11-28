@@ -1,6 +1,6 @@
 ---
 title: "assert"
-weight: 238
+weight: 237
 ---
 
 Raises an [assert_err()](../../errors/assert_err) if the specified expression evaluates to `false`.

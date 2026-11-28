@@ -1,6 +1,6 @@
 ---
 title: "enum_info"
-weight: 252
+weight: 251
 ---
 
 Returns information about a given [enumeration type](../../data-types/enum).

@@ -1,6 +1,6 @@
 ---
 title: "idx"
-weight: 328
+weight: 327
 ---
 
 Enable or disable *auto-index* for an existing [Type](../../../overview/type).

@@ -232,7 +232,6 @@ operators
     logical-operators
     precedence-and-associativity
 collection-api
-    template
     alt_raise
     ano
     assert
@@ -352,6 +351,7 @@ collection-api
     str
     task
     tasks
+    template
     thing
     time_zones_info
     timeit
