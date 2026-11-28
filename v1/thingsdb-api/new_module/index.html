@@ -6,17 +6,17 @@
 <meta name=description content="ThingsDB documentation">
 <link rel="shortcut icon" href=/v1/images/favicon.ico type=image/x-icon>
 <title>new_module :: ThingsDB documentation</title>
-<link href=/v1/css/nucleus.css?1795885703 rel=stylesheet>
-<link href=/v1/css/fontawesome-all.min.css?1795885703 rel=stylesheet>
-<link href=/v1/css/hybrid.css?1795885703 rel=stylesheet>
-<link href=/v1/css/featherlight.min.css?1795885703 rel=stylesheet>
-<link href=/v1/css/perfect-scrollbar.min.css?1795885703 rel=stylesheet>
-<link href=/v1/css/auto-complete.css?1795885703 rel=stylesheet>
-<link href=/v1/css/atom-one-dark-reasonable.css?1795885703 rel=stylesheet>
-<link href=/v1/css/theme.css?1795885703 rel=stylesheet>
-<link href=/v1/css/hugo-theme.css?1795885703 rel=stylesheet>
-<link href=/v1/css/theme-mine.css?1795885703 rel=stylesheet>
-<script src=/v1/js/jquery-3.3.1.min.js?1795885703></script>
+<link href=/v1/css/nucleus.css?1795896603 rel=stylesheet>
+<link href=/v1/css/fontawesome-all.min.css?1795896603 rel=stylesheet>
+<link href=/v1/css/hybrid.css?1795896603 rel=stylesheet>
+<link href=/v1/css/featherlight.min.css?1795896603 rel=stylesheet>
+<link href=/v1/css/perfect-scrollbar.min.css?1795896603 rel=stylesheet>
+<link href=/v1/css/auto-complete.css?1795896603 rel=stylesheet>
+<link href=/v1/css/atom-one-dark-reasonable.css?1795896603 rel=stylesheet>
+<link href=/v1/css/theme.css?1795896603 rel=stylesheet>
+<link href=/v1/css/hugo-theme.css?1795896603 rel=stylesheet>
+<link href=/v1/css/theme-mine.css?1795896603 rel=stylesheet>
+<script src=/v1/js/jquery-3.3.1.min.js?1795896603></script>
 <style>:root #header+#content>#left>#rlblock_left{display:none!important}:not(pre)>code+span.copy-to-clipboard{display:none}</style>
 </head>
 <body data-url=/v1/thingsdb-api/new_module/>
@@ -32,10 +32,10 @@
 <input data-search-input id=search-by type=search placeholder=Search...>
 <span data-search-clear><i class="fas fa-times"></i></span>
 </div>
-<script type=text/javascript src=/v1/js/lunr.min.js?1795885703></script>
-<script type=text/javascript src=/v1/js/auto-complete.js?1795885703></script>
+<script type=text/javascript src=/v1/js/lunr.min.js?1795896603></script>
+<script type=text/javascript src=/v1/js/auto-complete.js?1795896603></script>
 <script type=text/javascript>var baseurl="https://docs.thingsdb.io/v1/"</script>
-<script type=text/javascript src=/v1/js/search.js?1795885703></script>
+<script type=text/javascript src=/v1/js/search.js?1795896603></script>
 </div>
 <div class=highlightable>
 <ul class=topics>
@@ -2490,14 +2490,17 @@ zero_div_err
 <h1>
 new_module
 </h1>
-<p>Create (and configure) a new module for ThingsDB.</p>
-<p>After a module is created, a <a href=../../data-types/future/#modules>future()</a> is required to use the new module.</p>
-<p>ThingsDB has special support for Python modules which will be activated if you module file ends with <code>.py</code>. In this case the <a href=../../getting-started/configuration>Python interpreter</a> will be used to start the module.</p>
-<div class="notices tip"><p>By default a <strong>module</strong> can be used in all scopes. It is possible however, to restrict the usage by using <a href=../set_module_scope>set_module_scope(..)</a>.</p>
+<p>Register a new module for ThingsDB.</p>
+<p>After a module is registered, a <a href=../../data-types/future/#modules>future()</a> is required to use the new module.</p>
+<p>Modules might need configuration; use <a href=../set_module_conf>set_module_conf(..)</a> to apply the configuration.</p>
+<div class="notices note"><p>Prior to ThingsDB <strong>v1.13.0</strong>, <code>new_module(..)</code> accepted an optional configuration parameter. A separate call to <a href=../set_module_conf>set_module_conf(..)</a> is now required to apply the configuration.</p>
+</div>
+<p>ThingsDB has special support for Python modules, which is activated when your module file ends with <code>.py</code>. In this case, the <a href=../../getting-started/configuration>Python interpreter</a> will be used to start the module.</p>
+<div class="notices tip"><p>By default, a <strong>module</strong> can be used in all scopes. However, it is possible to restrict usage with <a href=../set_module_scope>set_module_scope(..)</a>.</p>
 </div>
 <p>This function generates a <a href=../../overview/changes>change</a>.</p>
 <h3 id=function>Function</h3>
-<p><code>new_module(name, source, [configuration])</code></p>
+<p><code>new_module(name, source)</code></p>
 <h3 id=arguments>Arguments</h3>
 <table>
 <thead>
@@ -2516,12 +2519,7 @@ new_module
 <tr>
 <td><code>source</code></td>
 <td>str (required)</td>
-<td>Source of the module. This may be a filename or GitHub repository (see <a href=#sources>sources</a>).</td>
-</tr>
-<tr>
-<td><code>configuration</code></td>
-<td>any (optional)</td>
-<td>Configuration for the module. The configuration will be packed using a fixed <a href=../../collection-api/deep>deep</a> value of two (<code>2</code>). If omitted (or <code>nil</code>), no configuration will be used for the module.</td>
+<td>Source of the module. This may be a filename or a GitHub repository (see <a href=#sources>sources</a>).</td>
 </tr>
 </tbody>
 </table>
@@ -2536,7 +2534,7 @@ new_module
 <tbody>
 <tr>
 <td>Filename</td>
-<td>The same file might be configured multiple times. The file must be path relative to the <a href=../../getting-started/configuration>modules path</a>). If the file ends with <code>.py</code>, the Python interpreter will be used to start the module.</td>
+<td>The same file may be configured multiple times. The file must be a path relative to the <a href=../../getting-started/configuration>modules path</a>. If the file ends with <code>.py</code>, the Python interpreter will be used to start the module.</td>
 </tr>
 <tr>
 <td>GitHub</td>
@@ -2545,10 +2543,10 @@ new_module
 </tbody>
 </table>
 <h3 id=return-value>Return value</h3>
-<p>Returns <code>nil</code>. You might want to use <a href=../module_info>module_info(..)</a> to check if the module is successfully running.</p>
+<p>Returns <code>nil</code>. You might want to use <a href=../module_info>module_info(..)</a> to check if the module is running successfully.</p>
 <h3 id=example>Example</h3>
 <blockquote>
-<p>Create a new module <code>DEMO1</code>:</p>
+<p>Create a new module <code>demo</code>:</p>
 </blockquote>
 <pre tabindex=0><code class=language-thingsdb,syntax_only data-lang=thingsdb,syntax_only>new_module('demo', 'github.com/thingsdb/module-py-demo');
 </code></pre><blockquote>
@@ -2568,18 +2566,18 @@ new_module
 <div style=left:-1000px;overflow:scroll;position:absolute;top:-1000px;border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px>
 <div style=border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px></div>
 </div>
-<script src=/v1/js/clipboard.min.js?1795885703></script>
-<script src=/v1/js/perfect-scrollbar.min.js?1795885703></script>
-<script src=/v1/js/perfect-scrollbar.jquery.min.js?1795885703></script>
-<script src=/v1/js/jquery.sticky.js?1795885703></script>
-<script src=/v1/js/featherlight.min.js?1795885703></script>
-<script src=/v1/js/highlight.pack.js?1795885703></script>
+<script src=/v1/js/clipboard.min.js?1795896603></script>
+<script src=/v1/js/perfect-scrollbar.min.js?1795896603></script>
+<script src=/v1/js/perfect-scrollbar.jquery.min.js?1795896603></script>
+<script src=/v1/js/jquery.sticky.js?1795896603></script>
+<script src=/v1/js/featherlight.min.js?1795896603></script>
+<script src=/v1/js/highlight.pack.js?1795896603></script>
 <script>hljs.initHighlightingOnLoad()</script>
-<script src=/v1/js/modernizr.custom-3.6.0.js?1795885703></script>
-<script src=/v1/js/learn.js?1795885703></script>
-<script src=/v1/js/hugo-learn.js?1795885703></script>
-<link href=/v1/mermaid/mermaid.css?1795885703 rel=stylesheet>
-<script src=/v1/mermaid/mermaid.js?1795885703></script>
+<script src=/v1/js/modernizr.custom-3.6.0.js?1795896603></script>
+<script src=/v1/js/learn.js?1795896603></script>
+<script src=/v1/js/hugo-learn.js?1795896603></script>
+<link href=/v1/mermaid/mermaid.css?1795896603 rel=stylesheet>
+<script src=/v1/mermaid/mermaid.js?1795896603></script>
 <script>mermaid.initialize({startOnLoad:!0})</script>
 </body>
 </html>
