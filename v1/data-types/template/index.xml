@@ -5,7 +5,7 @@ Arguments None
 Return value Returns the length of the raw template.
 Example This code uses len() to return the length of the template:
 tpl = template(&amp;quot;Hello {name}!&amp;quot;); tpl.len(); Return value in JSON format
-13</description></item><item><title>render</title><link>https://docs.thingsdb.io/v1/data-types/template/render/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://docs.thingsdb.io/v1/data-types/template/render/</guid><description>Renders a template using the current scope, unless a scope is provided.
-This function does not generate a change, unless the template code itself modifies data in the target scope.
-Function template.render([scope])
-Arguments Argument Type Description scope thing (optional) The scope in which to evaluate the template. Defaults to the current scope if omitted. Return value Returns the rendered str value.</description></item></channel></rss>
+13</description></item><item><title>render</title><link>https://docs.thingsdb.io/v1/data-types/template/render/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://docs.thingsdb.io/v1/data-types/template/render/</guid><description>Renders a template using the current local variables, unless a context thing is provided.
+This function does not generate a change, unless the template code itself modifies stored data.
+Function template.render([context])
+Arguments Argument Type Description context thing (optional) A thing containing the variables to use when evaluating the template. Defaults to the current local variables if omitted. Return value Returns the rendered str value.</description></item></channel></rss>
