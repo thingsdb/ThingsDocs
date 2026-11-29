@@ -42,4 +42,4 @@ name = 'World';
 Function | Description
 ------ | -----------
 [len](./len) | Return the length of the raw template.
-[render](./render) | Render a template using the current scope, unless a scope is provided.
+[render](./render) | Render a template using the current context, unless a context is provided.
