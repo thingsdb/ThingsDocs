@@ -6,17 +6,17 @@
 <meta name=description content="ThingsDB documentation">
 <link rel="shortcut icon" href=/v1/images/favicon.ico type=image/x-icon>
 <title>Publish a module :: ThingsDB documentation</title>
-<link href=/v1/css/nucleus.css?1795940423 rel=stylesheet>
-<link href=/v1/css/fontawesome-all.min.css?1795940423 rel=stylesheet>
-<link href=/v1/css/hybrid.css?1795940423 rel=stylesheet>
-<link href=/v1/css/featherlight.min.css?1795940423 rel=stylesheet>
-<link href=/v1/css/perfect-scrollbar.min.css?1795940423 rel=stylesheet>
-<link href=/v1/css/auto-complete.css?1795940423 rel=stylesheet>
-<link href=/v1/css/atom-one-dark-reasonable.css?1795940423 rel=stylesheet>
-<link href=/v1/css/theme.css?1795940423 rel=stylesheet>
-<link href=/v1/css/hugo-theme.css?1795940423 rel=stylesheet>
-<link href=/v1/css/theme-mine.css?1795940423 rel=stylesheet>
-<script src=/v1/js/jquery-3.3.1.min.js?1795940423></script>
+<link href=/v1/css/nucleus.css?1795985503 rel=stylesheet>
+<link href=/v1/css/fontawesome-all.min.css?1795985503 rel=stylesheet>
+<link href=/v1/css/hybrid.css?1795985503 rel=stylesheet>
+<link href=/v1/css/featherlight.min.css?1795985503 rel=stylesheet>
+<link href=/v1/css/perfect-scrollbar.min.css?1795985503 rel=stylesheet>
+<link href=/v1/css/auto-complete.css?1795985503 rel=stylesheet>
+<link href=/v1/css/atom-one-dark-reasonable.css?1795985503 rel=stylesheet>
+<link href=/v1/css/theme.css?1795985503 rel=stylesheet>
+<link href=/v1/css/hugo-theme.css?1795985503 rel=stylesheet>
+<link href=/v1/css/theme-mine.css?1795985503 rel=stylesheet>
+<script src=/v1/js/jquery-3.3.1.min.js?1795985503></script>
 <style>:root #header+#content>#left>#rlblock_left{display:none!important}:not(pre)>code+span.copy-to-clipboard{display:none}</style>
 </head>
 <body data-url=/v1/modules/publish-a-module/>
@@ -32,10 +32,10 @@
 <input data-search-input id=search-by type=search placeholder=Search...>
 <span data-search-clear><i class="fas fa-times"></i></span>
 </div>
-<script type=text/javascript src=/v1/js/lunr.min.js?1795940423></script>
-<script type=text/javascript src=/v1/js/auto-complete.js?1795940423></script>
+<script type=text/javascript src=/v1/js/lunr.min.js?1795985503></script>
+<script type=text/javascript src=/v1/js/auto-complete.js?1795985503></script>
 <script type=text/javascript>var baseurl="https://docs.thingsdb.io/v1/"</script>
-<script type=text/javascript src=/v1/js/search.js?1795940423></script>
+<script type=text/javascript src=/v1/js/search.js?1795985503></script>
 </div>
 <div class=highlightable>
 <ul class=topics>
@@ -2471,10 +2471,12 @@ zero_div_err
 <ul>
 <li><a href=#modulejson>module.json</a>
 <ul>
+<li><a href=#key-schema-optional>Key: <code>schema</code> <em>(optional)</em></a></li>
 <li><a href=#key-doc-optional>Key: <code>doc</code> <em>(optional)</em></a></li>
 <li><a href=#key-version-required>Key: <code>version</code> <em>(required)</em></a></li>
 <li><a href=#key-main-required>Key: <code>main</code> <em>(required)</em></a></li>
 <li><a href=#key-defaults-optional>Key: <code>defaults</code> <em>(optional)</em></a></li>
+<li><a href=#key-conf_hint-optional-requires-schema-3>Key: <code>conf_hint</code> <em>(optional, requires <code>schema: 3</code>)</em></a></li>
 <li><a href=#key-includes-optional>Key: <code>includes</code> <em>(optional)</em></a></li>
 <li><a href=#key-exposes-optional>Key: <code>exposes</code> <em>(optional)</em></a></li>
 <li><a href=#key-requirements-optional>Key: <code>requirements</code> <em>(optional)</em></a></li>
@@ -2492,18 +2494,31 @@ zero_div_err
 <h1>
 Publish a module
 </h1>
-<p>Modules can be published using a <a href=https://github.com>GitHub</a> repository. A module repository mush at least contain a <code>module.json</code> file and the module file to start.</p>
+<p>Modules can be published using a <a href=https://github.com>GitHub</a> repository. A module repository must at least contain a <code>module.json</code> file and the module file to start.</p>
 <h2 id=modulejson>module.json</h2>
 <blockquote>
 <p>Example of a <code>module.json</code>:</p>
 </blockquote>
 <div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-json data-lang=json>{
+    <span style=color:#f92672>&#34;schema&#34;</span>: <span style=color:#ae81ff>3</span>,
     <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;Demo module&#34;</span>,
     <span style=color:#f92672>&#34;version&#34;</span>: <span style=color:#ae81ff>11</span>,
     <span style=color:#f92672>&#34;main&#34;</span>: <span style=color:#e6db74>&#34;demo.py&#34;</span>,
     <span style=color:#f92672>&#34;defaults&#34;</span>: {
         <span style=color:#f92672>&#34;load&#34;</span>: <span style=color:#66d9ef>true</span>,
         <span style=color:#f92672>&#34;deep&#34;</span>: <span style=color:#ae81ff>0</span>
+    },
+    <span style=color:#f92672>&#34;conf_hint&#34;</span>: {
+        <span style=color:#f92672>&#34;api_key&#34;</span>: {
+            <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;API key for authenticating requests&#34;</span>,
+            <span style=color:#f92672>&#34;type&#34;</span>: <span style=color:#e6db74>&#34;str&#34;</span>,
+            <span style=color:#f92672>&#34;hidden&#34;</span>: <span style=color:#66d9ef>true</span>
+        },
+        <span style=color:#f92672>&#34;timeout&#34;</span>: {
+            <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;Request timeout in seconds&#34;</span>,
+            <span style=color:#f92672>&#34;type&#34;</span>: <span style=color:#e6db74>&#34;int?&#34;</span>,
+            <span style=color:#f92672>&#34;default&#34;</span>: <span style=color:#e6db74>&#34;10&#34;</span>
+        }
     },
     <span style=color:#f92672>&#34;exposes&#34;</span>: {
         <span style=color:#f92672>&#34;ping&#34;</span>: {
@@ -2520,20 +2535,31 @@ Publish a module
         <span style=color:#e6db74>&#34;py-timod&#34;</span>
     ]
 }
-</code></pre></div><h3 id=key-doc-optional>Key: <code>doc</code> <em>(optional)</em></h3>
+</code></pre></div><h3 id=key-schema-optional>Key: <code>schema</code> <em>(optional)</em></h3>
+<p>Type <code>number</code> (<code>1</code>, <code>2</code>, or <code>3</code>, default: <code>1</code>).</p>
+<p>Defines the module manifest schema version used by ThingsDB:</p>
+<ul>
+<li><strong><code>schema: 1</code></strong> <em>(default)</em>: Backwards-compatible behavior. When a module future is returned directly as the result of a query (without <code>.then(...)</code> or <code>.fail(...)</code>), it resolves to an array <code>[result, ...args]</code> containing the module&rsquo;s return value followed by all arguments originally passed to the call.</li>
+<li><strong><code>schema: 2</code></strong>: When a module future is returned directly as the query result, the client receives <strong>only the module&rsquo;s result</strong> rather than <code>[result, ...args]</code> (which also avoids unnecessary buffer allocations). Note that <code>.then(...)</code> and <code>.fail(...)</code> callbacks still receive <code>(result, ...args)</code> as before.</li>
+<li><strong><code>schema: 3</code></strong>: Includes all behavior from <code>schema: 2</code> and adds support for the <a href=#key-conf_hint-optional><code>conf_hint</code></a> key in <code>module.json</code>.</li>
+</ul>
+<blockquote>
+<p>Note: Specifying an unsupported schema version will be rejected with an error indicating that a newer version of ThingsDB may be required.</p>
+</blockquote>
+<h3 id=key-doc-optional>Key: <code>doc</code> <em>(optional)</em></h3>
 <p>Type <code>string</code> or <code>null</code>.</p>
 <p>Should contain a description for the module or a link to the module documentation. If omitted or <code>null</code>, no documentation will be available. The documentation can be viewed with <code>module_info(&lt;name>).load().doc;</code></p>
 <h3 id=key-version-required>Key: <code>version</code> <em>(required)</em></h3>
 <p>Type <code>string</code> or <code>number</code>.</p>
-<p>A string must by in the format of digits separated by dots.
+<p>A string must be in the format of digits separated by dots.
 Examples of valid versions: <code>"0.1.0"</code>, <code>"2.0"</code>, <code>"42"</code>, or just numbers like <code>1</code>, <code>3.2</code>.</p>
 <blockquote>
 <p>Note: when a number is used, the number will be converted to a string in ThingsDB.</p>
 </blockquote>
 <h3 id=key-main-required>Key: <code>main</code> <em>(required)</em></h3>
 <p>Type <code>string</code> or <code>map</code>.</p>
-<p>Path to the <em>main</em> file for the module. This should be either a binary file or a Python file (ending in<code>.py</code>). When using a Python file, this module will automatically be marked as a Python module and started using the Python interpreter.</p>
-<p>Instead of a <code>string</code> with a singe file, it is also possible to use an platform/architecture mapping for pointing to the correct binary.
+<p>Path to the <em>main</em> file for the module. This should be either a binary file or a Python file (ending in <code>.py</code>). When using a Python file, this module will automatically be marked as a Python module and started using the Python interpreter.</p>
+<p>Instead of a <code>string</code> with a single file, it is also possible to use a platform/architecture mapping for pointing to the correct binary.
 The key should consist of the platform and architecture combined with a slash (<code>/</code>). You can view which platform and architecture your ThingsDB node(s) are running on by using the following command in the <code>@node</code> scope:</p>
 <div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-javascript data-lang=javascript><span style=color:#a6e22e>x</span> <span style=color:#f92672>=</span> <span style=color:#a6e22e>node_info</span>().<span style=color:#a6e22e>load</span>(); <span style=color:#e6db74>`{x.platform}/{x.architecture}`</span>;
 </code></pre></div><p>Example of a <code>main</code> key with some common platform/architecture mappings:</p>
@@ -2549,7 +2575,7 @@ The key should consist of the platform and architecture combined with a slash (<
         <span style=color:#f92672>&#34;darwin/amd64&#34;</span>: <span style=color:#e6db74>&#34;bin/demo_darwin_amd64.bin&#34;</span>
     }
 </code></pre></div><blockquote>
-<p>Note that we placed the binaries in a <strong>bin</strong> folder. This is important as large files should be in either in a <strong>bin/</strong>, <strong>blob/</strong> or <strong>blobs/</strong> folder in the root of the repository.</p>
+<p>Note that we placed the binaries in a <strong>bin</strong> folder. This is important as large files should be in either a <strong>bin/</strong>, <strong>blob/</strong> or <strong>blobs/</strong> folder in the root of the repository.</p>
 </blockquote>
 <h3 id=key-defaults-optional>Key: <code>defaults</code> <em>(optional)</em></h3>
 <p>Type <code>map</code>.</p>
@@ -2559,13 +2585,40 @@ The key should consist of the platform and architecture combined with a slash (<
         <span style=color:#f92672>&#34;load&#34;</span>: <span style=color:#66d9ef>true</span>,
         <span style=color:#f92672>&#34;deep&#34;</span>: <span style=color:#ae81ff>0</span>
     }
-</code></pre></div><p>The <code>load</code> parameter (default: <code>false</code>) determines how a module&rsquo;s response is processed in ThingsDB. When set to <code>false</code> (default), the response remains in its raw MessagePack data format (<a href=../../data-types/mpdata/>mpdata</a>). This allows you to work directly return the data or unpack it manually later. However, choosing <code>true</code> simplifies usage by automatically unpacking the MessagePack data upon retrieval. While convenient, unpacking adds some processing overhead, so consider this trade-off when making your selection.</p>
+</code></pre></div><p>The <code>load</code> parameter (default: <code>false</code>) determines how a module&rsquo;s response is processed in ThingsDB. When set to <code>false</code> (default), the response remains in its raw MessagePack data format (<a href=../../data-types/mpdata/>mpdata</a>). This allows you to directly return the data or unpack it manually later. However, choosing <code>true</code> simplifies usage by automatically unpacking the MessagePack data upon retrieval. While convenient, unpacking adds some processing overhead, so consider this trade-off when making your selection.</p>
 <p>The <code>deep</code> parameter controls how deeply nested data structures are unpacked within arguments passed to the module. In most cases, a value of <code>0</code> or <code>1</code> will suffice. Module arguments behave similarly to client responses, respecting the <a href=../../data-types/thing/wrap>wrap(..)</a> method for control over sent data.</p>
-<h3 id=key-includes-optional>Key: <code>includes</code> <em>(optional)</em></h3>
+<h3 id=key-conf_hint-optional-requires-schema-3>Key: <code>conf_hint</code> <em>(optional, requires <code>schema: 3</code>)</em></h3>
+<p>Type <code>map</code> or <code>null</code>.</p>
+<p>Provides metadata and documentation hints for the module&rsquo;s configuration options (<code>set_module_conf(...)</code>). Each key in <code>conf_hint</code> corresponds to a configuration property and maps to an object with the following optional fields:</p>
+<ul>
+<li><code>doc</code> <em>(optional, <code>string</code>)</em>: Description and usage examples for the configuration property.</li>
+<li><code>type</code> <em>(optional, <code>string</code>)</em>: Expected ThingsDB type signature (e.g., <code>"str"</code>, <code>"int?"</code>).</li>
+<li><code>default</code> <em>(optional, <code>any</code>)</em>: Default value or ThingsDB expression used when the property is omitted.</li>
+<li><code>hidden</code> <em>(optional, <code>boolean</code>, default: <code>false</code>)</em>: When set to <code>true</code>, ThingsDB masks the value of this property as <code>"***"</code> when inspecting the module via <code>module_info()</code> or <code>modules_info()</code>, preventing secrets such as API keys or tokens from being exposed.</li>
+</ul>
+<p>Setting <code>"conf_hint": {}</code> explicitly indicates to clients and UIs that the module does not require any configuration, whereas omitting <code>conf_hint</code> (or <code>null</code>) leaves configuration requirements unspecified.</p>
+<p>Example <code>conf_hint</code>:</p>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-json data-lang=json>    <span style=color:#e6db74>&#34;conf_hint&#34;</span><span style=color:#960050;background-color:#1e0010>:</span> {
+        <span style=color:#f92672>&#34;base_url&#34;</span>: {
+            <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;Base URL of the service.\n\n\te.g. \&#34;https://api.example.com/v2\&#34;&#34;</span>,
+            <span style=color:#f92672>&#34;type&#34;</span>: <span style=color:#e6db74>&#34;str&#34;</span>
+        },
+        <span style=color:#f92672>&#34;api_key&#34;</span>: {
+            <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;Secret API Key.&#34;</span>,
+            <span style=color:#f92672>&#34;type&#34;</span>: <span style=color:#e6db74>&#34;str&#34;</span>,
+            <span style=color:#f92672>&#34;hidden&#34;</span>: <span style=color:#66d9ef>true</span>
+        },
+        <span style=color:#f92672>&#34;port&#34;</span>: {
+            <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;Port number to connect to&#34;</span>,
+            <span style=color:#f92672>&#34;type&#34;</span>: <span style=color:#e6db74>&#34;int?&#34;</span>,
+            <span style=color:#f92672>&#34;default&#34;</span>: <span style=color:#e6db74>&#34;9200&#34;</span>
+        }
+    }
+</code></pre></div><h3 id=key-includes-optional>Key: <code>includes</code> <em>(optional)</em></h3>
 <p>Type <code>array</code> with <code>string</code> and/or <code>map</code> items.</p>
 <p>Each file in the <code>includes</code> array will be copied to the module folder. If files depend on a platform/architecture, a map might be used to copy only the applicable file(s). Like with <em>main</em>, large files should be placed in either a <code>bin/</code>, <code>blob/</code> or <code>blobs/</code> folder.</p>
 <h3 id=key-exposes-optional>Key: <code>exposes</code> <em>(optional)</em></h3>
-<p>Type <code>map</code> with a <em>doc</em>, <em>defaults</em> and/or <em>argmap</em> key. All keys are optional.</p>
+<p>Type <code>map</code> with a <em>doc</em>, <em>defaults</em> and/or <em>argmap</em> key (or a closure string). All keys are optional.</p>
 <p>Expose functions to ThingsDB which might be easy to use. An exposed function may have some default values and may also map positional arguments to key/value pairs. The latter can be done by using the optional <code>argmap</code> key.</p>
 <p>The following keys can be used in an exposed function map:</p>
 <ul>
@@ -2588,16 +2641,17 @@ The key should consist of the platform and architecture combined with a slash (<
     <span style=color:#f92672>&#34;argmap&#34;</span>: [<span style=color:#e6db74>&#34;message&#34;</span>, <span style=color:#e6db74>&#34;*&#34;</span>]
 }
 </code></pre></div><p>The above will first capture the <code>"message"</code> as first argument, and accepts a second argument which must be <code>nil</code> or a <code>thing</code>.</p>
-<p>Instead of parsing exposed functions to the module, simple closures may also be exposed. The first argument to such closure is the module itself:</p>
+<p>Instead of passing exposed functions to the module, simple closures may also be exposed. The first argument to such a closure is the module itself. If the closure starts with a docstring (a string literal as the first statement in the closure block), ThingsDB will automatically extract and expose it as the <code>doc</code> for that call:</p>
 <div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-json data-lang=json>    <span style=color:#e6db74>&#34;exposes&#34;</span><span style=color:#960050;background-color:#1e0010>:</span> {
         <span style=color:#f92672>&#34;msg&#34;</span>: {
             <span style=color:#f92672>&#34;argmap&#34;</span>: [<span style=color:#e6db74>&#34;message&#34;</span>]
         },
-        <span style=color:#f92672>&#34;say_hello&#34;</span>: <span style=color:#e6db74>&#34;|this| this.msg(&#39;Hello!!&#39;)&#34;</span>
+        <span style=color:#f92672>&#34;say_hello&#34;</span>: <span style=color:#e6db74>&#34;|this| this.msg(&#39;Hello!!&#39;)&#34;</span>,
+        <span style=color:#f92672>&#34;greet&#34;</span>: <span style=color:#e6db74>&#34;|this, name| {&#39;This will say Hello to the name provided&#39;; `Hello {name}`}&#34;</span>
     }
 </code></pre></div><h3 id=key-requirements-optional>Key: <code>requirements</code> <em>(optional)</em></h3>
 <p>Type <code>array</code> of <code>strings</code>.</p>
-<p>The requirements key can only be used in combination with Python modules. If omitted, a Python module will automatically look for a <code>requirements.txt</code> file in the root of your repository. If you do not want ThingsDB to perform that action, you may provide the requirements key with an empty array. <code> "requirements": []</code>. Each requirement should be formatted like <code>pip</code> is you expecting to, for example <code>py-timod >= 0.0.6</code> is a valid requirement.</p>
+<p>The requirements key can only be used in combination with Python modules. If omitted, a Python module will automatically look for a <code>requirements.txt</code> file in the root of your repository. If you do not want ThingsDB to perform that action, you may provide the requirements key with an empty array: <code>"requirements": []</code>. Each requirement should be formatted like <code>pip</code> expects, for example <code>py-timod >= 0.0.6</code> is a valid requirement.</p>
 <footer class=footline>
 </footer>
 </div>
@@ -2610,18 +2664,18 @@ The key should consist of the platform and architecture combined with a slash (<
 <div style=left:-1000px;overflow:scroll;position:absolute;top:-1000px;border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px>
 <div style=border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px></div>
 </div>
-<script src=/v1/js/clipboard.min.js?1795940423></script>
-<script src=/v1/js/perfect-scrollbar.min.js?1795940423></script>
-<script src=/v1/js/perfect-scrollbar.jquery.min.js?1795940423></script>
-<script src=/v1/js/jquery.sticky.js?1795940423></script>
-<script src=/v1/js/featherlight.min.js?1795940423></script>
-<script src=/v1/js/highlight.pack.js?1795940423></script>
+<script src=/v1/js/clipboard.min.js?1795985503></script>
+<script src=/v1/js/perfect-scrollbar.min.js?1795985503></script>
+<script src=/v1/js/perfect-scrollbar.jquery.min.js?1795985503></script>
+<script src=/v1/js/jquery.sticky.js?1795985503></script>
+<script src=/v1/js/featherlight.min.js?1795985503></script>
+<script src=/v1/js/highlight.pack.js?1795985503></script>
 <script>hljs.initHighlightingOnLoad()</script>
-<script src=/v1/js/modernizr.custom-3.6.0.js?1795940423></script>
-<script src=/v1/js/learn.js?1795940423></script>
-<script src=/v1/js/hugo-learn.js?1795940423></script>
-<link href=/v1/mermaid/mermaid.css?1795940423 rel=stylesheet>
-<script src=/v1/mermaid/mermaid.js?1795940423></script>
+<script src=/v1/js/modernizr.custom-3.6.0.js?1795985503></script>
+<script src=/v1/js/learn.js?1795985503></script>
+<script src=/v1/js/hugo-learn.js?1795985503></script>
+<link href=/v1/mermaid/mermaid.css?1795985503 rel=stylesheet>
+<script src=/v1/mermaid/mermaid.js?1795985503></script>
 <script>mermaid.initialize({startOnLoad:!0})</script>
 </body>
 </html>
