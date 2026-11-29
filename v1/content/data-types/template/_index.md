@@ -3,7 +3,7 @@ title: "template"
 weight: 189
 ---
 
-A `template` stores a compiled template string that can be evaluated and rendered on demand using the `.render()` method. Unlike [template strings](../../overview/template-strings), which are evaluated immediately, a `template` instance can be stored as a property and rendered later in the current or a provided scope.
+A `template` stores a compiled template string that can be evaluated and rendered on demand using the `.render()` method. Unlike [template strings](../../overview/template-strings), which are evaluated immediately, a `template` instance can be stored as a property and rendered later using the current local variables or a provided context.
 
 A `template` can be created using the [template](../../collection-api/template) function.
 
