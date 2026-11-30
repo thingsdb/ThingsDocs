@@ -1,6 +1,6 @@
 ---
 title: "type_assert"
-weight: 362
+weight: 363
 ---
 
 Raises a [type_err()](../../errors/type_err) if the specified expression evaluates to `false`.

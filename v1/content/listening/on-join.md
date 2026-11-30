@@ -1,6 +1,6 @@
 ---
 title: "on-join"
-weight: 440
+weight: 441
 ---
 
 This event will be pushed when a [room](../../data-types/room) is joined.

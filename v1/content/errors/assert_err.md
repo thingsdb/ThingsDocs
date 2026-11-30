@@ -1,6 +1,6 @@
 ---
 title: "assert_err"
-weight: 446
+weight: 447
 ---
 
 Returns an [error](../../data-types/error) when an assertion has failed.

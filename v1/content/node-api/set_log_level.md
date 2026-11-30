@@ -1,6 +1,6 @@
 ---
 title: "set_log_level"
-weight: 380
+weight: 381
 ---
 
 Change the log level for the node in the selected scope.

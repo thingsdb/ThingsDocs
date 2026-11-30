@@ -1,6 +1,6 @@
 ---
 title: "has_backup"
-weight: 374
+weight: 375
 ---
 
 Determines if a backup exists in ThingsDB.

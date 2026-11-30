@@ -1,6 +1,6 @@
 ---
 title: "users_info"
-weight: 420
+weight: 421
 ---
 
 Returns user information about all users in ThingsDB.

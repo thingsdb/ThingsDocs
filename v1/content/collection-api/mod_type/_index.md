@@ -17,6 +17,7 @@ Action | Description
 [hid](./hid) | Enable or disable *hide-id* for the type.
 [idx](./idx) | Enable or disable *auto-index* for the type.
 [mod](./mod) | Modifies a property or method definition.
+[nro](./nro) | Temporary modify a read-only property.
 [rel](./rel) | Creates a relation between types.
 [ren](./ren) | Renames a property or method.
 [row](./row) | Configures the columns for *wrap-as-row*. or `nil` to disable.

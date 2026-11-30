@@ -326,6 +326,7 @@ collection-api
         hid
         idx
         mod
+        nro
         rel
         ren
         row

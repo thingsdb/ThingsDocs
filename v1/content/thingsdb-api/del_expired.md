@@ -1,6 +1,6 @@
 ---
 title: "del_expired"
-weight: 386
+weight: 387
 ---
 
 Delete all expired tokens.
