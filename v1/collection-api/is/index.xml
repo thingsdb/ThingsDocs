@@ -114,7 +114,7 @@ Example This code shows some return values for is_task():
 This function does not generate a change.
 Function is_tel(value)
 Arguments Argument Type Description value any (required) The value to be tested. Return value Returns true if the given value is of type str and contains a telephone number, else false.
-Example This code shows some return values for is_tel():</description></item><item><title>is_regex</title><link>https://docs.thingsdb.io/v1/collection-api/is/is_template/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://docs.thingsdb.io/v1/collection-api/is/is_template/</guid><description>This function determines whether the provided value is of type template or not.
+Example This code shows some return values for is_tel():</description></item><item><title>is_template</title><link>https://docs.thingsdb.io/v1/collection-api/is/is_template/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://docs.thingsdb.io/v1/collection-api/is/is_template/</guid><description>This function determines whether the provided value is of type template or not.
 This function does not generate a change.
 Function is_template(value)
 Arguments Argument Type Description value any (required) The value to be tested. Return value Returns true if the given value is of type template, else it returns false.
