@@ -42,6 +42,7 @@ A boolean value.
     bool(set()),                  // an empty set evaluates to false
     bool(dict()),                 // an empty dict evaluates to false
     bool(room()),                 // a non-stored room (no Id) evaluates to false
+    bool(template('')),           // an empty template evaluates to false
     bool({
         t = task(datetime(), ||0);
         t.cancel();
@@ -57,6 +58,7 @@ A boolean value.
     bool(set({}, {})),            // non empty set evaluates to true
     bool(dict([[0, 0]])),         // non empty dict evaluates to true
     bool(.room = room()),         // a stored room (with Id) evaluates to true
+    bool(template('Hi {name}')),  // non empty template evaluates to true
     bool(future(||nil)),          // futures evaluate to true
     bool(timeval(0)),             // datetime and timeval always evaluate to true
     bool(task(datetime(), ||0)),  // scheduled tasks evaluate to true
@@ -80,6 +82,8 @@ A boolean value.
     false,
     false,
     false,
+    false,
+    true,
     true,
     true,
     true,

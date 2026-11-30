@@ -1,5 +1,5 @@
 ---
-title: "is_regex"
+title: "is_template"
 weight: 290
 ---
 
