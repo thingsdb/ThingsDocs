@@ -1,6 +1,6 @@
 ---
 title: "rename_enum"
-weight: 345
+weight: 346
 ---
 
 Rename an [enum](../../data-types/enum) type.

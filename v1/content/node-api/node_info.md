@@ -1,6 +1,6 @@
 ---
 title: "node_info"
-weight: 377
+weight: 378
 ---
 
 Returns information about the node in the selected scope.

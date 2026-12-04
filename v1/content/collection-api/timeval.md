@@ -1,6 +1,6 @@
 ---
 title: "timeval"
-weight: 359
+weight: 360
 ---
 
 Returns a [timeval](../../data-types/timeval) depending on some optional values.

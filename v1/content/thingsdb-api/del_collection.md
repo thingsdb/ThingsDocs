@@ -1,6 +1,6 @@
 ---
 title: "del_collection"
-weight: 386
+weight: 387
 ---
 
 Delete a collection.

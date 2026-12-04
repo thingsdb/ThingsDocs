@@ -1,6 +1,6 @@
 ---
 title: "nro"
-weight: 329
+weight: 330
 ---
 
 The `nro` (*no-read-only*) action temporarily lifts the read-only (`ro`) restriction on a specific property while a callback closure executes.

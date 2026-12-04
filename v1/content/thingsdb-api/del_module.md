@@ -1,6 +1,6 @@
 ---
 title: "del_module"
-weight: 389
+weight: 390
 ---
 
 Delete a module. A `SIGTERM` signal will be send to the process for the module which might cancel running futures.

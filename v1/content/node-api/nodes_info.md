@@ -1,6 +1,6 @@
 ---
 title: "nodes_info"
-weight: 378
+weight: 379
 ---
 
 Returns information about all ThingsDB nodes.

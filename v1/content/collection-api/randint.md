@@ -1,6 +1,6 @@
 ---
 title: "randint"
-weight: 340
+weight: 341
 ---
 
 Returns **pseudo-random** [integer](../../data-types/int) number between a given range.

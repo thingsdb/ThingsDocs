@@ -1,6 +1,6 @@
 ---
 title: "del_node"
-weight: 390
+weight: 391
 ---
 
 This function can be used to delete a node from ThingsDB.

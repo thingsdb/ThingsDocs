@@ -1,6 +1,6 @@
 ---
 title: "whitelist_del"
-weight: 423
+weight: 424
 ---
 
 Deletes an existing rule from a whitelist or removes all rules, effectively disabling the whitelist.

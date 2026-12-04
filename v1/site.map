@@ -258,6 +258,7 @@ collection-api
     has_enum
     has_type
     has_var
+    history_enabled
     import
     int
     is
