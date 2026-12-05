@@ -1,6 +1,6 @@
 ---
 title: "float"
-weight: 256
+weight: 257
 ---
 
 Returns a [float](../../data-types/float) from a specified value.

@@ -1,6 +1,6 @@
 ---
 title: "new"
-weight: 335
+weight: 336
 ---
 
 Creates a new typed thing of a defined [Type](../../overview/type).

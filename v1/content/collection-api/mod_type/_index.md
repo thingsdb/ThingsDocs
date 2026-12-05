@@ -1,6 +1,6 @@
 ---
 title: "mod_type"
-weight: 323
+weight: 324
 ---
 
 This function is used to modify an existing [Type](../../overview/type). A number of actions can be performed with this function.

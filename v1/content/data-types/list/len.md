@@ -1,6 +1,6 @@
 ---
 title: "len"
-weight: 112
+weight: 113
 ---
 
 Returns the length of a [list](..) or [tuple](../../tuple).

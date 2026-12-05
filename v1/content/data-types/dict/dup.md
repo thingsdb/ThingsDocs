@@ -1,6 +1,6 @@
 ---
 title: "dup"
-weight: 66
+weight: 67
 ---
 
 Duplicate a *dict*.

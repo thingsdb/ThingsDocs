@@ -1,6 +1,6 @@
 ---
 title: "has"
-weight: 107
+weight: 108
 ---
 
 Determines if a [list](..) or [tuple](../../tuple) has a given value.

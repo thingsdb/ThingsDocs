@@ -1,6 +1,6 @@
 ---
 title: "auth_err"
-weight: 449
+weight: 450
 ---
 
 Returns an [error](../../data-types/error) when authentication has failed.

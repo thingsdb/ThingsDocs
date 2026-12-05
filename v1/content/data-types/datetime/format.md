@@ -1,6 +1,6 @@
 ---
 title: "format"
-weight: 54
+weight: 55
 ---
 
 Returns a string representation for a `datetime` object using a custom format.

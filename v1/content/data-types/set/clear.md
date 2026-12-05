@@ -1,6 +1,6 @@
 ---
 title: "clear"
-weight: 146
+weight: 147
 ---
 
 Removes all things from a [set](..).

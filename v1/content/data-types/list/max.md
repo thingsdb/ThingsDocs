@@ -1,6 +1,6 @@
 ---
 title: "max"
-weight: 127
+weight: 128
 ---
 
 Returns the maximum value from a list.

@@ -1,6 +1,6 @@
 ---
 title: "msg"
-weight: 83
+weight: 84
 ---
 
 Returns the error *message* of an [error](..) type.

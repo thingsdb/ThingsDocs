@@ -1,6 +1,6 @@
 ---
 title: "regex"
-weight: 136
+weight: 137
 ---
 
 Regular expression can be constructed using a literal which consists of a pattern enclosed between slashes, as follows: `re = /ab+c/;`.

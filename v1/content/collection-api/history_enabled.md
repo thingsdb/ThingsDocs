@@ -1,6 +1,6 @@
 ---
 title: "history_enabled"
-weight: 261
+weight: 262
 ---
 
 Determines if [commit](../../collection-api/commit) history is enabled for the current scope or a specified target scope.

@@ -1,6 +1,6 @@
 ---
 title: "min"
-weight: 128
+weight: 129
 ---
 
 Returns the minimum value from a list.

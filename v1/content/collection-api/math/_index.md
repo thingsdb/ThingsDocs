@@ -1,6 +1,6 @@
 ---
 title: "math..."
-weight: 303
+weight: 304
 ---
 
 The following mathematical functions and constants are supported by ThingsDB:

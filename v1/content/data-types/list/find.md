@@ -1,6 +1,6 @@
 ---
 title: "find"
-weight: 103
+weight: 104
 ---
 
 This function returns the value of the first item in the [list](..) or [tuple](../../tuple) that passes the test.

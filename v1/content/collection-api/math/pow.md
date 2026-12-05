@@ -1,6 +1,6 @@
 ---
 title: "pow"
-weight: 312
+weight: 313
 ---
 
 Returns _x_ to the power of _y_.

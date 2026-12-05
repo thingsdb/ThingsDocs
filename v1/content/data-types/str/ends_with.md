@@ -1,6 +1,6 @@
 ---
 title: "ends_with"
-weight: 165
+weight: 166
 ---
 
 Determines if a [string](..) ends with characters given by another string.

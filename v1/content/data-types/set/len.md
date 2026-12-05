@@ -1,6 +1,6 @@
 ---
 title: "len"
-weight: 154
+weight: 155
 ---
 
 Returns the length of a [set](..).

@@ -1,6 +1,6 @@
 ---
 title: "timeval"
-weight: 217
+weight: 218
 ---
 
 Type `timeval` is exactly the same as type [datetime](../datetime). The only difference is the

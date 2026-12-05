@@ -1,6 +1,6 @@
 ---
 title: "encrypt"
-weight: 47
+weight: 48
 ---
 
 Encrypts the bytes value using **AES-256-GCM** authenticated encryption.

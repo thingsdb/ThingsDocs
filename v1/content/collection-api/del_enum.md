@@ -1,6 +1,6 @@
 ---
 title: "del_enum"
-weight: 247
+weight: 248
 ---
 
 Deletes an existing [enumerator type](../../data-types/enum).

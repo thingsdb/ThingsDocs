@@ -1,6 +1,6 @@
 ---
 title: "Names"
-weight: 33
+weight: 34
 ---
 
 The following rules apply to names in ThingsDB:

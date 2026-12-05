@@ -1,6 +1,6 @@
 ---
 title: "each"
-weight: 198
+weight: 199
 ---
 
 Iterate over all properties on a [thing](..).

@@ -1,6 +1,6 @@
 ---
 title: "zone"
-weight: 61
+weight: 62
 ---
 
 Return zone information as a string about the [datetime](../) (or [timeval](../../timeval)) object.

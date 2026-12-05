@@ -1,6 +1,6 @@
 ---
 title: "values"
-weight: 76
+weight: 77
 ---
 
 Returns a list containing all the values of the [dict](..).

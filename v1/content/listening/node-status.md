@@ -1,6 +1,6 @@
 ---
 title: "node-status"
-weight: 441
+weight: 442
 ---
 
 The body of a *Node Status* event contains both the node Id and status of the node.

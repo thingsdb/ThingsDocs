@@ -1,6 +1,6 @@
 ---
 title: "move"
-weight: 55
+weight: 56
 ---
 
 Return a new [datetime](../) (or [timeval](../../timeval)) object, which is shifted in time relative to the original date/time.

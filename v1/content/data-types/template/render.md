@@ -1,6 +1,6 @@
 ---
 title: "render"
-weight: 191
+weight: 192
 ---
 
 Renders a [template](..) using the current local variables, unless a context thing is provided.

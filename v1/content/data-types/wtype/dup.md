@@ -1,6 +1,6 @@
 ---
 title: "dup"
-weight: 224
+weight: 225
 ---
 
 Duplicate a [wrapped](../) thing.

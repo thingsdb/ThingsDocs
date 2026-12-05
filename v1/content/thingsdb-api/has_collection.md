@@ -1,6 +1,6 @@
 ---
 title: "has_collection"
-weight: 396
+weight: 397
 ---
 
 Determines if a collection exists in ThingsDB.

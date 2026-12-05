@@ -1,6 +1,6 @@
 ---
 title: "name"
-weight: 79
+weight: 80
 ---
 
 Returns the name of the enumerator member.

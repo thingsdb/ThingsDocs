@@ -142,3 +142,15 @@ curl --location --request POST 'https://playground.thingsdb.net//Doc' \
 Instead of providing the arguments as an array, they also could be given as a map, for example `{"a": 6, "b": 7}`.
 
 {{% /notice %}}
+
+## User-Info request
+
+Returns User Info without specifying a specific scope.
+
+> Example using the playground:
+
+```bash
+curl --location --request GET 'https://playground.thingsdb.net/user-info' \
+--header 'Accept: application/json' \
+--header 'Authorization: Bearer Fai6NmH7QYxA6WLYPdtgcy'
+```

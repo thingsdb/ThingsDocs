@@ -1,6 +1,6 @@
 ---
 title: "Example query"
-weight: 21
+weight: 22
 ---
 
 Query ThingsDB. A successful query request will respond with a `DATA (18)` package.

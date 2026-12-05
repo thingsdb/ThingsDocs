@@ -1,6 +1,6 @@
 ---
 title: "map"
-weight: 206
+weight: 207
 ---
 
 The function iterates over all properties on a [thing](..) and

@@ -1,6 +1,6 @@
 ---
 title: "shift"
-weight: 123
+weight: 124
 ---
 
 Removes the first item from a [list](../../list) and returns that item.

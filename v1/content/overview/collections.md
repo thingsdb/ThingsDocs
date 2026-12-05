@@ -1,6 +1,6 @@
 ---
 title: "Collections"
-weight: 31
+weight: 32
 ---
 
 Each collection can be thought of as an *object* to which properties can be

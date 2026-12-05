@@ -1,6 +1,6 @@
 ---
 title: "clear"
-weight: 93
+weight: 94
 ---
 
 Removes all items from a [list](..).

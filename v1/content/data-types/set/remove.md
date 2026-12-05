@@ -1,6 +1,6 @@
 ---
 title: "remove"
-weight: 160
+weight: 161
 ---
 
 This function can be used to remove `things` from a `set`.

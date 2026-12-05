@@ -1,6 +1,6 @@
 ---
 title: "filter"
-weight: 151
+weight: 152
 ---
 
 The function returns a new set with things that pass the test.

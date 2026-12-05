@@ -1,6 +1,6 @@
 ---
 title: "is_nan"
-weight: 282
+weight: 283
 ---
 
 This function determines whether the provided value is not a number.

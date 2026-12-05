@@ -1,6 +1,6 @@
 ---
 title: "add"
-weight: 318
+weight: 319
 ---
 
 Adds a member or method to an existing [enumerator type](../../../data-types/enum).

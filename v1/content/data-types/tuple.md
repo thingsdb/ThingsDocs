@@ -1,6 +1,6 @@
 ---
 title: "tuple"
-weight: 218
+weight: 219
 ---
 
 All nested *arrays* are immutable and thus tuples.

@@ -1,6 +1,6 @@
 ---
 title: "match"
-weight: 137
+weight: 138
 ---
 
 Returns the result of matching a [string](../../str) with the regular expression.

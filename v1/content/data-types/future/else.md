@@ -1,6 +1,6 @@
 ---
 title: "else"
-weight: 87
+weight: 88
 ---
 
 Function *else* accepts a [closure](../../closure) as argument which

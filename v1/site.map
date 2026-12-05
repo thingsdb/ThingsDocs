@@ -18,6 +18,7 @@ connect
     socket
         ping
         auth
+        user-info
         query
         run
         join

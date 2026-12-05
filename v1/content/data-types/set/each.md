@@ -1,6 +1,6 @@
 ---
 title: "each"
-weight: 149
+weight: 150
 ---
 
 Iterate over items in a [set](..).

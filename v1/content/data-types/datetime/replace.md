@@ -1,6 +1,6 @@
 ---
 title: "replace"
-weight: 56
+weight: 57
 ---
 
 Return a new [datetime](../) (or [timeval](../../timeval)) object with altered properties.

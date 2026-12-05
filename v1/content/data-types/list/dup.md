@@ -1,6 +1,6 @@
 ---
 title: "dup"
-weight: 96
+weight: 97
 ---
 
 Duplicate a *list*.

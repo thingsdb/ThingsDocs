@@ -1,6 +1,6 @@
 ---
 title: "copy"
-weight: 195
+weight: 196
 ---
 
 Copy a *thing*.

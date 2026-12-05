@@ -1,6 +1,6 @@
 ---
 title: "copy"
-weight: 94
+weight: 95
 ---
 
 Copy a *list*.

@@ -1,6 +1,6 @@
 ---
 title: "Slices"
-weight: 35
+weight: 36
 ---
 
 The following slice notation can be used:

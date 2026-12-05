@@ -1,6 +1,6 @@
 ---
 title: "WebSocket"
-weight: 27
+weight: 28
 ---
 
 ## Enable WebSockets

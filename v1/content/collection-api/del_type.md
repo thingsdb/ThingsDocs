@@ -1,6 +1,6 @@
 ---
 title: "del_type"
-weight: 248
+weight: 249
 ---
 
 Deletes an existing [Type](../../overview/type).

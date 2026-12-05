@@ -1,6 +1,6 @@
 ---
 title: "find"
-weight: 152
+weight: 153
 ---
 
 This function returns the value of the first item in the [set](..) that passes the test.

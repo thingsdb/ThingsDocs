@@ -1,6 +1,6 @@
 ---
 title: "equals"
-weight: 199
+weight: 200
 ---
 
 Determines if a [thing](..) is equal to another thing.

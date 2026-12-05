@@ -1,6 +1,6 @@
 ---
 title: "is_unique"
-weight: 109
+weight: 110
 ---
 
 This function determines whether each item in a list is unique or not.

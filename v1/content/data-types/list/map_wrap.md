@@ -1,6 +1,6 @@
 ---
 title: "map_wrap"
-weight: 116
+weight: 117
 ---
 
 The function must be called on a list with *things* and returns a new list with every thing wrapped according the given type.

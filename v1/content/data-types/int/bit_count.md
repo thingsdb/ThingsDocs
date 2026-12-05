@@ -1,6 +1,6 @@
 ---
 title: "bit_count"
-weight: 89
+weight: 90
 ---
 
 Return the number of ones in the binary representation of the absolute value of the integer.

@@ -1,6 +1,6 @@
 ---
 title: "clear"
-weight: 194
+weight: 195
 ---
 
 Removes all properties from a [thing](..).

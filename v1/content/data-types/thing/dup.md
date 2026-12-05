@@ -1,6 +1,6 @@
 ---
 title: "dup"
-weight: 197
+weight: 198
 ---
 
 Create a duplicate of a *thing*.

@@ -1,6 +1,6 @@
 ---
 title: "datetime"
-weight: 245
+weight: 246
 ---
 
 Returns a [datetime](../../data-types/datetime) depending on some optional values.

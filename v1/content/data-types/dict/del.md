@@ -1,6 +1,6 @@
 ---
 title: "del"
-weight: 65
+weight: 66
 ---
 
 Delete a item from a [dict](..) by its key.

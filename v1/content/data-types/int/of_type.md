@@ -1,6 +1,6 @@
 ---
 title: "of_type"
-weight: 90
+weight: 91
 ---
 
 Returns the stored ThingsDB instance of a specific type matching the given ID.

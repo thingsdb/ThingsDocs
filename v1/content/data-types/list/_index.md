@@ -1,6 +1,6 @@
 ---
 title: "list"
-weight: 91
+weight: 92
 ---
 
 An empty list can be constructed like this: `list = [];`

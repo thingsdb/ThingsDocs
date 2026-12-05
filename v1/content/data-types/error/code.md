@@ -1,6 +1,6 @@
 ---
 title: "code"
-weight: 82
+weight: 83
 ---
 
 Returns the error *code* of an [error](..) type.

@@ -1,6 +1,6 @@
 ---
 title: "hid"
-weight: 327
+weight: 328
 ---
 
 Enable or disable *hide-id* for an existing [Type](../../../overview/type).

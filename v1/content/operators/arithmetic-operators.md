@@ -1,6 +1,6 @@
 ---
 title: "Arithmetic operators"
-weight: 228
+weight: 229
 ---
 
 Operator | Description

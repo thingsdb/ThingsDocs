@@ -1,6 +1,6 @@
 ---
 title: "map"
-weight: 155
+weight: 156
 ---
 
 The function iterates over items in a [set](..) and

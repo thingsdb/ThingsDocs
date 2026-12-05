@@ -1,6 +1,6 @@
 ---
 title: "datetime"
-weight: 52
+weight: 53
 ---
 
 Type `datetime` can be used to store a value with date and time information.

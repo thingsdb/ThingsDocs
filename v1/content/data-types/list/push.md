@@ -1,6 +1,6 @@
 ---
 title: "push"
-weight: 118
+weight: 119
 ---
 
 Adds new items to the end of a list, and returns the new length.

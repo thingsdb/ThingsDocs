@@ -1,6 +1,6 @@
 ---
 title: "Statements"
-weight: 36
+weight: 37
 ---
 
 ThingsDB has support for the following statements:

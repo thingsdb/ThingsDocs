@@ -1,6 +1,6 @@
 ---
 title: "is_email"
-weight: 272
+weight: 273
 ---
 
 This function determines whether the provided value is of

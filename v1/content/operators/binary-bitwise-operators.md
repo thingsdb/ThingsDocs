@@ -1,6 +1,6 @@
 ---
 title: "Binary bitwise operators"
-weight: 230
+weight: 231
 ---
 
 Can be used on [integer](../../data-types/int) values.

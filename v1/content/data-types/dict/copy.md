@@ -1,6 +1,6 @@
 ---
 title: "copy"
-weight: 64
+weight: 65
 ---
 
 Copy a *dict*.

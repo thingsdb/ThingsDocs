@@ -1,6 +1,6 @@
 ---
 title: "splice"
-weight: 126
+weight: 127
 ---
 
 The `splice()` function changes a list by removing or replacing

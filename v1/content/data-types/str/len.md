@@ -1,6 +1,6 @@
 ---
 title: "len"
-weight: 166
+weight: 167
 ---
 
 Returns the length of a [string](..).

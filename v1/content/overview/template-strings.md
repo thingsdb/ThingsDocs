@@ -1,6 +1,6 @@
 ---
 title: "Template Strings"
-weight: 38
+weight: 39
 ---
 
 Template strings allow you to use embedded ThingsDB expressions to generate a string value. Template strings are enclosed by the backtick (`` ` ``) character instead of double or single quotes.

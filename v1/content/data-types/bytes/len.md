@@ -1,6 +1,6 @@
 ---
 title: "len"
-weight: 48
+weight: 49
 ---
 
 Returns the length of the bytes value.

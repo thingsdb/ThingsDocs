@@ -1,6 +1,6 @@
 ---
 title: "to_type"
-weight: 213
+weight: 214
 ---
 
 Converts a *[thing](../../thing)* into a *[typed](../../typed)* thing.

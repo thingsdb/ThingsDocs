@@ -1,6 +1,6 @@
 ---
 title: "del_history"
-weight: 389
+weight: 390
 ---
 
 Delete commit records from history based on a given filter.

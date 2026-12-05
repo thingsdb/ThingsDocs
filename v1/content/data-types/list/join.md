@@ -1,6 +1,6 @@
 ---
 title: "join"
-weight: 110
+weight: 111
 ---
 
 This function returns a new string by concatenating all items in a [list](..) or [tuple](../../tuple).

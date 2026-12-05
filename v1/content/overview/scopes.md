@@ -1,6 +1,6 @@
 ---
 title: "Scopes"
-weight: 29
+weight: 30
 ---
 
 When sending a query, calling a procedure or subscribing to a thing, the request

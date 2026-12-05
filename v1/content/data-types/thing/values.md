@@ -1,6 +1,6 @@
 ---
 title: "values"
-weight: 214
+weight: 215
 ---
 
 Returns a list with all the property values of a [thing](..).

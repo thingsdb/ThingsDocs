@@ -1,6 +1,6 @@
 ---
 title: "pop"
-weight: 117
+weight: 118
 ---
 
 Removes the last item from a [list](../../list) and returns that item.

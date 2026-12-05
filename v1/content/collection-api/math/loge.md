@@ -1,6 +1,6 @@
 ---
 title: "loge"
-weight: 311
+weight: 312
 ---
 
 Returns the natural logarithm (base _e_) of a given number.

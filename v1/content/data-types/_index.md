@@ -1,6 +1,6 @@
 ---
 title: "Data Types"
-weight: 42
+weight: 43
 chapter: true
 ---
 

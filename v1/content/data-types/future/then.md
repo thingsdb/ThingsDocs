@@ -1,6 +1,6 @@
 ---
 title: "then"
-weight: 86
+weight: 87
 ---
 
 Function *then* accepts a [closure](../../closure) as an argument which

@@ -1,6 +1,6 @@
 ---
 title: "del"
-weight: 196
+weight: 197
 ---
 
 Delete a property from a [thing](..).

@@ -1,6 +1,6 @@
 ---
 title: "get"
-weight: 69
+weight: 70
 ---
 
 Return the value of a item in a [dict](..) by a given key.

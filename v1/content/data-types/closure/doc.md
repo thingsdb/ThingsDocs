@@ -1,6 +1,6 @@
 ---
 title: "doc"
-weight: 51
+weight: 52
 ---
 
 Returns a doc string from a [closure](..).

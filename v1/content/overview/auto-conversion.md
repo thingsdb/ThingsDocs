@@ -1,6 +1,6 @@
 ---
 title: "Auto-conversion"
-weight: 41
+weight: 42
 ---
 
 When working with external payloads (such as JSON or MessagePack), incoming data often uses generic primitive types instead of ThingsDB's richer types (like `datetime`, `regex`, `template`, `set`, enums, or nested typed instances).

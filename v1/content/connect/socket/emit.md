@@ -1,6 +1,6 @@
 ---
 title: "Example emit"
-weight: 25
+weight: 26
 ---
 
 Emit an event to a room in a collection.  A successful emit request will respond with `OK (17)`
@@ -41,7 +41,7 @@ Now we create the header. For this example we just use Id 0:
 - Data length (29) `\x1d\x00\x00\x00`
 - Identifier (0) `\x00\x00`
 - Request Emit package type (40) `\x28` _(ThingsDB >= v1.8.0 accepts (41), `\x29` for emitting to peers only)_
-- Inverse type check bit (247) `0xd7`
+- Inverse type check bit (215) `0xd7`
 
 > Sending the *Emit* package
 

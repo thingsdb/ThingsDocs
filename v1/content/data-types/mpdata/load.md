@@ -1,6 +1,6 @@
 ---
 title: "load"
-weight: 134
+weight: 135
 ---
 
 Load [mpdata](..) into ThingsDB.

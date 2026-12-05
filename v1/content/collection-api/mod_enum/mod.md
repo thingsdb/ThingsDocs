@@ -1,6 +1,6 @@
 ---
 title: "mod"
-weight: 321
+weight: 322
 ---
 
 Modify a member value or method closure from an existing [enumerator type](../../../data-types/enum).

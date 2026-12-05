@@ -1,6 +1,6 @@
 ---
 title: "round"
-weight: 313
+weight: 314
 ---
 
 Return a number that will be rounded to the decimal places which are given as input.

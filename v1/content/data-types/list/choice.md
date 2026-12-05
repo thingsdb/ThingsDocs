@@ -1,6 +1,6 @@
 ---
 title: "choice"
-weight: 92
+weight: 93
 ---
 
 This function returns a **pseudo-random** item from a [list](..) or [tuple](../../tuple). The array must contain at least one

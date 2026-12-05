@@ -42,6 +42,7 @@ Type        | Number | Description
 `LEAVE`     | 39 | Leave one or more room(s).
 `EMIT`      | 40 | Emit an event to a room.
 `EMIT_PEER` | 41 | Emit an event to a room to peers only.
+`USER_INFO` | 42 | Request user info _(like `user_info();` but without providing a scope)_.
 
 ##### CHK (Unsigned, 8bit)
 
@@ -104,4 +105,5 @@ Some more examples:
 - [sending a join request](./join)
 - [sending a leave request](./leave)
 - [sending an emit event request](./emit)
+- [sending a user info request](./user-info)
 - [receiving an error response](./error-response)

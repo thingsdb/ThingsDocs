@@ -1,6 +1,6 @@
 ---
 title: "each"
-weight: 67
+weight: 68
 ---
 
 Iterate over items in a [dict](..).

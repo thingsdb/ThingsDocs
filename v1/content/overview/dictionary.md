@@ -1,6 +1,6 @@
 ---
 title: "Dictionary"
-weight: 32
+weight: 33
 ---
 
 The following list contains definitions specific for ThingsDB:

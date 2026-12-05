@@ -1,6 +1,6 @@
 ---
 title: "Precedence and associativity"
-weight: 233
+weight: 234
 ---
 
 Symbol | Type of operation | Associativity

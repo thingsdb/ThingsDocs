@@ -1,6 +1,6 @@
 ---
 title: "len"
-weight: 205
+weight: 206
 ---
 
 Returns the number of items in a [thing](..).

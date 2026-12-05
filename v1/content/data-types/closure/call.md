@@ -1,6 +1,6 @@
 ---
 title: "call"
-weight: 50
+weight: 51
 ---
 
 Call a closure.

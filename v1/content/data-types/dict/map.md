@@ -1,6 +1,6 @@
 ---
 title: "map"
-weight: 73
+weight: 74
 ---
 
 The function iterates over all items on a [dict](..) and

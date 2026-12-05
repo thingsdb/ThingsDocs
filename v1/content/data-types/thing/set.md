@@ -1,6 +1,6 @@
 ---
 title: "set"
-weight: 212
+weight: 213
 ---
 
 Creates a new property on a [thing](..). If the property already exists then the old

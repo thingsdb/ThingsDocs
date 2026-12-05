@@ -1,6 +1,6 @@
 ---
 title: "bytes"
-weight: 45
+weight: 46
 ---
 
 The bytes type can be used to store a sequence of byte values.

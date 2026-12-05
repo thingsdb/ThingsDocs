@@ -1,6 +1,6 @@
 ---
 title: "map"
-weight: 113
+weight: 114
 ---
 
 The function iterates over items in an [list](../../list) or [tuple](../../tuple) and

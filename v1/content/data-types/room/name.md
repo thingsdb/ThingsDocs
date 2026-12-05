@@ -1,6 +1,6 @@
 ---
 title: "name"
-weight: 142
+weight: 143
 ---
 
 Returns the name of the room or [nil](../../nil) if the room is nameless.

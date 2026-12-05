@@ -1,6 +1,6 @@
 ---
 title: "unshift"
-weight: 131
+weight: 132
 ---
 
 Adds new items to the start of a list, and returns the new length.

@@ -1,6 +1,6 @@
 ---
 title: "filter"
-weight: 68
+weight: 69
 ---
 
 The function returns a new dict with key/value pairs that pass the test.

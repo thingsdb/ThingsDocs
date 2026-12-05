@@ -1,6 +1,6 @@
 ---
 title: "clear"
-weight: 63
+weight: 64
 ---
 
 Removes all items from a [dict](..).

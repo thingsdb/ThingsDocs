@@ -1,6 +1,6 @@
 ---
 title: "bool"
-weight: 44
+weight: 45
 ---
 
 Booleans are either `true` or `false`.

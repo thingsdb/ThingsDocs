@@ -1,6 +1,6 @@
 ---
 title: "new_user"
-weight: 408
+weight: 409
 ---
 
 Creates a new user to ThingsDB. The new user is created without a password, token and access privileges.

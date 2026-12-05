@@ -1,6 +1,6 @@
 ---
 title: "time_zones_info"
-weight: 358
+weight: 359
 ---
 
 Returns all available time zones in ThingsDB.

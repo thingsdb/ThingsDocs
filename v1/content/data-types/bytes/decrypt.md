@@ -1,6 +1,6 @@
 ---
 title: "decrypt"
-weight: 46
+weight: 47
 ---
 
 Decrypts an encrypted bytes value created with [encrypt](../encrypt) using **AES-256-GCM** authenticated encryption.

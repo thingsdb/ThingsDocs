@@ -1,6 +1,6 @@
 ---
 title: "is_room"
-weight: 286
+weight: 287
 ---
 
 This function determines whether the provided value is a [room](../../../data-types/room) or not.

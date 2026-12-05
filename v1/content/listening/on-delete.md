@@ -1,6 +1,6 @@
 ---
 title: "on-delete"
-weight: 445
+weight: 446
 ---
 
 A delete event will be pushed as soon as a joined [room](../../data-types/room) is removed from ThingsDB.

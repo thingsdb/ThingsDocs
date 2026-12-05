@@ -1,6 +1,6 @@
 ---
 title: "restart_module"
-weight: 381
+weight: 382
 ---
 
 Restarts a given module on the select node scope.

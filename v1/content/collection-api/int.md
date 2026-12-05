@@ -1,6 +1,6 @@
 ---
 title: "int"
-weight: 263
+weight: 264
 ---
 
 Returns an [int](../../data-types/int) from a specified value.

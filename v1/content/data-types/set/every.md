@@ -1,6 +1,6 @@
 ---
 title: "every"
-weight: 150
+weight: 151
 ---
 
 This function checks if all things in the [set](..) pass a given test. It returns a [boolean](../../bool) value.

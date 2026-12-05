@@ -1,6 +1,6 @@
 ---
 title: "closure"
-weight: 182
+weight: 183
 ---
 
 Get the closure of a task.
