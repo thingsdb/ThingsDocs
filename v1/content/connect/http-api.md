@@ -18,7 +18,12 @@ In most examples we use JSON just because it is more readable.
 
 ## Headers
 
-The header field `Content-Type` is required and needs to be either `application/msgpack` or `application/json`.
+* **`Content-Type`** *(required for `POST` requests)*: Specifies the format of the request body. Must be either `application/msgpack` or `application/json`.
+* **`Accept`** *(optional)*: Specifies the desired response format. Supported values are:
+  * JSON: `application/json`, `text/json`
+  * MessagePack: `application/msgpack`, `application/x-msgpack`
+
+If no explicit `Accept` header with a supported JSON or MessagePack media type is provided, the response format matches the request's `Content-Type` (or defaults to `application/msgpack` when no `Content-Type` is present, such as on `GET /user-info` requests).
 
 ## Query request
 
