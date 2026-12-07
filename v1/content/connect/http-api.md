@@ -152,10 +152,37 @@ Instead of providing the arguments as an array, they also could be given as a ma
 
 Returns User Info without specifying a specific scope.
 
-> Example using the playground:
+> Example using localhost on port 9210 with default user (admin/pass):
 
 ```bash
-curl --location --request GET 'https://playground.thingsdb.net/user-info' \
+curl --location --request GET 'http://localhost:9210/user-info' \
 --header 'Accept: application/json' \
---header 'Authorization: Bearer Fai6NmH7QYxA6WLYPdtgcy'
+--user admin:pass
+```
+
+> Response
+
+```json
+{
+  "user_id": 1,
+  "name": "admin",
+  "created_at": 1796586649,
+  "has_password": true,
+  "access": [
+    {
+      "scope": "@node",
+      "privileges": "FULL"
+    },
+    {
+      "scope": "@thingsdb",
+      "privileges": "FULL"
+    },
+    {
+      "scope": "@collection:stuff",
+      "privileges": "FULL"
+    }
+  ],
+  "tokens": [],
+  "whitelists": {}
+}
 ```
