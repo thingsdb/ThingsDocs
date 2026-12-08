@@ -1,6 +1,6 @@
 ---
 title: "procedure_doc"
-weight: 431
+weight: 432
 ---
 
 Returns the doc string for a given procedure. An *empty* string is returned if the procedure has no doc string.

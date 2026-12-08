@@ -1,6 +1,6 @@
 ---
 title: "randstr"
-weight: 343
+weight: 344
 ---
 
 Returns a [string](../../data-types/str) with random characters.

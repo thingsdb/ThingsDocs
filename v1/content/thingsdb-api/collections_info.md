@@ -1,6 +1,6 @@
 ---
 title: "collections_info"
-weight: 387
+weight: 388
 ---
 
 Returns collection information about all collections in ThingsDB.

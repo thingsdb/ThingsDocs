@@ -1,6 +1,6 @@
 ---
 title: "rename_collection"
-weight: 411
+weight: 412
 ---
 
 Rename a collection.

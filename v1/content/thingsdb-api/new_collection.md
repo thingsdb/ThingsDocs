@@ -1,6 +1,6 @@
 ---
 title: "new_collection"
-weight: 405
+weight: 406
 ---
 
 Create a new collection.

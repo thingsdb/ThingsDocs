@@ -337,6 +337,7 @@ collection-api
     new_type
     now
     nse
+    pack
     raise
     rand
     randint

@@ -1,6 +1,6 @@
 ---
 title: "on-emit"
-weight: 445
+weight: 446
 ---
 
 An emit event is triggered when a *change* is emitted using the [emit(..)](../../data-types/room/emit) function on a [room](../../data-types/room).

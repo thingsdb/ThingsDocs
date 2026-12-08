@@ -1,6 +1,6 @@
 ---
 title: "mod_procedure"
-weight: 429
+weight: 430
 ---
 
 Changes the closure for an existing procedure. This function also updates the `created_at` time as if it is a new procedure.

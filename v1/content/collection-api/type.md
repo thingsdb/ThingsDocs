@@ -1,6 +1,6 @@
 ---
 title: "type"
-weight: 363
+weight: 364
 ---
 
 Returns the type name of a value.

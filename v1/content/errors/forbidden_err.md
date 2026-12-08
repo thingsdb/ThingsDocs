@@ -1,6 +1,6 @@
 ---
 title: "forbidden_err"
-weight: 452
+weight: 453
 ---
 
 Returns an [error](../../data-types/error) when the client or user is missing the required privileges.
