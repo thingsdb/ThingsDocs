@@ -7,17 +7,17 @@
 <link rel="shortcut icon" href=/v1/images/favicon.ico type=image/x-icon>
 <title>Publish a module :: ThingsDB documentation</title>
 <link rel=canonical href=https://docs.thingsdb.io/v1/modules/publish-a-module/>
-<link href=/v1/css/nucleus.css?1796629191 rel=stylesheet>
-<link href=/v1/css/fontawesome-all.min.css?1796629191 rel=stylesheet>
-<link href=/v1/css/hybrid.css?1796629191 rel=stylesheet>
-<link href=/v1/css/featherlight.min.css?1796629191 rel=stylesheet>
-<link href=/v1/css/perfect-scrollbar.min.css?1796629191 rel=stylesheet>
-<link href=/v1/css/auto-complete.css?1796629191 rel=stylesheet>
-<link href=/v1/css/atom-one-dark-reasonable.css?1796629191 rel=stylesheet>
-<link href=/v1/css/theme.css?1796629191 rel=stylesheet>
-<link href=/v1/css/hugo-theme.css?1796629191 rel=stylesheet>
-<link href=/v1/css/theme-mine.css?1796629191 rel=stylesheet>
-<script src=/v1/js/jquery-3.3.1.min.js?1796629191></script>
+<link href=/v1/css/nucleus.css?1796728479 rel=stylesheet>
+<link href=/v1/css/fontawesome-all.min.css?1796728479 rel=stylesheet>
+<link href=/v1/css/hybrid.css?1796728479 rel=stylesheet>
+<link href=/v1/css/featherlight.min.css?1796728479 rel=stylesheet>
+<link href=/v1/css/perfect-scrollbar.min.css?1796728479 rel=stylesheet>
+<link href=/v1/css/auto-complete.css?1796728479 rel=stylesheet>
+<link href=/v1/css/atom-one-dark-reasonable.css?1796728479 rel=stylesheet>
+<link href=/v1/css/theme.css?1796728479 rel=stylesheet>
+<link href=/v1/css/hugo-theme.css?1796728479 rel=stylesheet>
+<link href=/v1/css/theme-mine.css?1796728479 rel=stylesheet>
+<script src=/v1/js/jquery-3.3.1.min.js?1796728479></script>
 <style>:root #header+#content>#left>#rlblock_left{display:none!important}:not(pre)>code+span.copy-to-clipboard{display:none}</style>
 </head>
 <body data-url=/v1/modules/publish-a-module/>
@@ -33,10 +33,10 @@
 <input data-search-input id=search-by type=search placeholder=Search...>
 <span data-search-clear><i class="fas fa-times"></i></span>
 </div>
-<script type=text/javascript src=/v1/js/lunr.min.js?1796629191></script>
-<script type=text/javascript src=/v1/js/auto-complete.js?1796629191></script>
+<script type=text/javascript src=/v1/js/lunr.min.js?1796728479></script>
+<script type=text/javascript src=/v1/js/auto-complete.js?1796728479></script>
 <script type=text/javascript>var baseurl="https://docs.thingsdb.io/v1/"</script>
-<script type=text/javascript src=/v1/js/search.js?1796629191></script>
+<script type=text/javascript src=/v1/js/search.js?1796728479></script>
 </div>
 <div class=highlightable>
 <ul class=topics>
@@ -2533,7 +2533,7 @@ Publish a module
         <span style=color:#f92672>&#34;timeout&#34;</span>: {
             <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;Request timeout in seconds&#34;</span>,
             <span style=color:#f92672>&#34;type&#34;</span>: <span style=color:#e6db74>&#34;int?&#34;</span>,
-            <span style=color:#f92672>&#34;default&#34;</span>: <span style=color:#e6db74>&#34;10&#34;</span>
+            <span style=color:#f92672>&#34;default&#34;</span>: <span style=color:#ae81ff>10</span>
         }
     },
     <span style=color:#f92672>&#34;exposes&#34;</span>: {
@@ -2609,7 +2609,7 @@ The key should consist of the platform and architecture combined with a slash (<
 <ul>
 <li><code>doc</code> <em>(optional, <code>string</code>)</em>: Description and usage examples for the configuration property.</li>
 <li><code>type</code> <em>(optional, <code>string</code>)</em>: Expected ThingsDB type signature (e.g., <code>"str"</code>, <code>"int?"</code>).</li>
-<li><code>default</code> <em>(optional, <code>any</code>)</em>: Default value or ThingsDB expression used when the property is omitted.</li>
+<li><code>default</code> <em>(optional, <code>null|boolean|number|string</code>)</em>: Default value or ThingsDB expression used when the property is omitted.</li>
 <li><code>hidden</code> <em>(optional, <code>boolean</code>, default: <code>false</code>)</em>: When set to <code>true</code>, ThingsDB masks the value of this property as <code>"***"</code> when inspecting the module via <code>module_info()</code> or <code>modules_info()</code>, preventing secrets such as API keys or tokens from being exposed.</li>
 </ul>
 <p>Setting <code>"conf_hint": {}</code> explicitly indicates to clients and UIs that the module does not require any configuration, whereas omitting <code>conf_hint</code> (or <code>null</code>) leaves configuration requirements unspecified.</p>
@@ -2627,7 +2627,7 @@ The key should consist of the platform and architecture combined with a slash (<
         <span style=color:#f92672>&#34;port&#34;</span>: {
             <span style=color:#f92672>&#34;doc&#34;</span>: <span style=color:#e6db74>&#34;Port number to connect to&#34;</span>,
             <span style=color:#f92672>&#34;type&#34;</span>: <span style=color:#e6db74>&#34;int?&#34;</span>,
-            <span style=color:#f92672>&#34;default&#34;</span>: <span style=color:#e6db74>&#34;9200&#34;</span>
+            <span style=color:#f92672>&#34;default&#34;</span>: <span style=color:#ae81ff>9200</span>
         }
     }
 </code></pre></div><h3 id=key-includes-optional>Key: <code>includes</code> <em>(optional)</em></h3>
@@ -2680,18 +2680,18 @@ The key should consist of the platform and architecture combined with a slash (<
 <div style=left:-1000px;overflow:scroll;position:absolute;top:-1000px;border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px>
 <div style=border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px></div>
 </div>
-<script src=/v1/js/clipboard.min.js?1796629191></script>
-<script src=/v1/js/perfect-scrollbar.min.js?1796629191></script>
-<script src=/v1/js/perfect-scrollbar.jquery.min.js?1796629191></script>
-<script src=/v1/js/jquery.sticky.js?1796629191></script>
-<script src=/v1/js/featherlight.min.js?1796629191></script>
-<script src=/v1/js/highlight.pack.js?1796629191></script>
+<script src=/v1/js/clipboard.min.js?1796728479></script>
+<script src=/v1/js/perfect-scrollbar.min.js?1796728479></script>
+<script src=/v1/js/perfect-scrollbar.jquery.min.js?1796728479></script>
+<script src=/v1/js/jquery.sticky.js?1796728479></script>
+<script src=/v1/js/featherlight.min.js?1796728479></script>
+<script src=/v1/js/highlight.pack.js?1796728479></script>
 <script>hljs.initHighlightingOnLoad()</script>
-<script src=/v1/js/modernizr.custom-3.6.0.js?1796629191></script>
-<script src=/v1/js/learn.js?1796629191></script>
-<script src=/v1/js/hugo-learn.js?1796629191></script>
-<link href=/v1/mermaid/mermaid.css?1796629191 rel=stylesheet>
-<script src=/v1/mermaid/mermaid.js?1796629191></script>
+<script src=/v1/js/modernizr.custom-3.6.0.js?1796728479></script>
+<script src=/v1/js/learn.js?1796728479></script>
+<script src=/v1/js/hugo-learn.js?1796728479></script>
+<link href=/v1/mermaid/mermaid.css?1796728479 rel=stylesheet>
+<script src=/v1/mermaid/mermaid.js?1796728479></script>
 <script>mermaid.initialize({startOnLoad:!0})</script>
 </body>
 </html>
