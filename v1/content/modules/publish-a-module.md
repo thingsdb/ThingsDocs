@@ -28,7 +28,7 @@ Modules can be published using a [GitHub](https://github.com) repository. A modu
         "timeout": {
             "doc": "Request timeout in seconds",
             "type": "int?",
-            "default": "10"
+            "default": 10
         }
     },
     "exposes": {
@@ -133,7 +133,7 @@ Provides metadata and documentation hints for the module's configuration options
 
 - `doc` *(optional, `string`)*: Description and usage examples for the configuration property.
 - `type` *(optional, `string`)*: Expected ThingsDB type signature (e.g., `"str"`, `"int?"`).
-- `default` *(optional, `any`)*: Default value or ThingsDB expression used when the property is omitted.
+- `default` *(optional, `null|boolean|number|string`)*: Default value or ThingsDB expression used when the property is omitted.
 - `hidden` *(optional, `boolean`, default: `false`)*: When set to `true`, ThingsDB masks the value of this property as `"***"` when inspecting the module via `module_info()` or `modules_info()`, preventing secrets such as API keys or tokens from being exposed.
 
 Setting `"conf_hint": {}` explicitly indicates to clients and UIs that the module does not require any configuration, whereas omitting `conf_hint` (or `null`) leaves configuration requirements unspecified.
@@ -154,7 +154,7 @@ Example `conf_hint`:
         "port": {
             "doc": "Port number to connect to",
             "type": "int?",
-            "default": "9200"
+            "default": 9200
         }
     }
 ```
