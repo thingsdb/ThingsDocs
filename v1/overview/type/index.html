@@ -7,17 +7,17 @@
 <link rel="shortcut icon" href=/v1/images/favicon.ico type=image/x-icon>
 <title>Type :: ThingsDB documentation</title>
 <link rel=canonical href=https://docs.thingsdb.io/v1/overview/type/>
-<link href=/v1/css/nucleus.css?1796760069 rel=stylesheet>
-<link href=/v1/css/fontawesome-all.min.css?1796760069 rel=stylesheet>
-<link href=/v1/css/hybrid.css?1796760069 rel=stylesheet>
-<link href=/v1/css/featherlight.min.css?1796760069 rel=stylesheet>
-<link href=/v1/css/perfect-scrollbar.min.css?1796760069 rel=stylesheet>
-<link href=/v1/css/auto-complete.css?1796760069 rel=stylesheet>
-<link href=/v1/css/atom-one-dark-reasonable.css?1796760069 rel=stylesheet>
-<link href=/v1/css/theme.css?1796760069 rel=stylesheet>
-<link href=/v1/css/hugo-theme.css?1796760069 rel=stylesheet>
-<link href=/v1/css/theme-mine.css?1796760069 rel=stylesheet>
-<script src=/v1/js/jquery-3.3.1.min.js?1796760069></script>
+<link href=/v1/css/nucleus.css?1796933673 rel=stylesheet>
+<link href=/v1/css/fontawesome-all.min.css?1796933673 rel=stylesheet>
+<link href=/v1/css/hybrid.css?1796933673 rel=stylesheet>
+<link href=/v1/css/featherlight.min.css?1796933673 rel=stylesheet>
+<link href=/v1/css/perfect-scrollbar.min.css?1796933673 rel=stylesheet>
+<link href=/v1/css/auto-complete.css?1796933673 rel=stylesheet>
+<link href=/v1/css/atom-one-dark-reasonable.css?1796933673 rel=stylesheet>
+<link href=/v1/css/theme.css?1796933673 rel=stylesheet>
+<link href=/v1/css/hugo-theme.css?1796933673 rel=stylesheet>
+<link href=/v1/css/theme-mine.css?1796933673 rel=stylesheet>
+<script src=/v1/js/jquery-3.3.1.min.js?1796933673></script>
 <style>:root #header+#content>#left>#rlblock_left{display:none!important}:not(pre)>code+span.copy-to-clipboard{display:none}</style>
 </head>
 <body data-url=/v1/overview/type/>
@@ -33,10 +33,10 @@
 <input data-search-input id=search-by type=search placeholder=Search...>
 <span data-search-clear><i class="fas fa-times"></i></span>
 </div>
-<script type=text/javascript src=/v1/js/lunr.min.js?1796760069></script>
-<script type=text/javascript src=/v1/js/auto-complete.js?1796760069></script>
+<script type=text/javascript src=/v1/js/lunr.min.js?1796933673></script>
+<script type=text/javascript src=/v1/js/auto-complete.js?1796933673></script>
 <script type=text/javascript>var baseurl="https://docs.thingsdb.io/v1/"</script>
-<script type=text/javascript src=/v1/js/search.js?1796760069></script>
+<script type=text/javascript src=/v1/js/search.js?1796933673></script>
 </div>
 <div class=highlightable>
 <ul class=topics>
@@ -2909,7 +2909,20 @@ iris.wrap();
     <span style=color:#f92672>&#34;id&#34;</span>: <span style=color:#ae81ff>123</span>,
     <span style=color:#f92672>&#34;name&#34;</span>: <span style=color:#e6db74>&#34;Alice&#34;</span>
 }
-</code></pre></div><h3 id=restrict-items>Restrict items</h3>
+</code></pre></div>
+<div class="notices note"><p>Since ThingsDB <strong>v1.15.0</strong>, a named Id field is exposed as a read-only property on instances of that type rather than only when serialized.</p>
+</div>
+<p>Because the named Id behaves like a regular read-only property, you can access it directly via dot notation (<code>t.id</code>), <code>.get()</code>, iteration methods and <code>for ... in</code> loops, while attempting to modify it raises a read-only error:</p>
+<pre tabindex=0><code class=language-thingsdb,should_pass data-lang=thingsdb,should_pass>set_type('Person', {id: '#', name: 'str'});
+.alice = Person{name: 'Alice'};
+
+.alice.id;          // returns the integer id (or nil if not yet stored)
+.alice.keys();      // ['id', 'name']
+</code></pre><blockquote>
+<p>Assigning to a named Id property raises an <code>OperationError</code>:</p>
+</blockquote>
+<pre tabindex=0><code class=language-thingsdb,syntax_only data-lang=thingsdb,syntax_only>.alice.id = 456;    // error: mismatch in type `Person`; property `id` is read-only
+</code></pre><h3 id=restrict-items>Restrict items</h3>
 <p>When using a list <code>'[]'</code> or set <code>'{}'</code> definition, it is also possible to make the list or set restricted to a certain type.
 In this case only items of the given definition are allowed as members. For example <code>'[int]'</code> requires the members of a list
 to be integers and <code>'{User}'</code> is a restricted set which only allows things of type <em>User</em>.</p>
@@ -3217,18 +3230,18 @@ When a method is used on an instance of a type, the first argument will be the <
 <div style=left:-1000px;overflow:scroll;position:absolute;top:-1000px;border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px>
 <div style=border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px></div>
 </div>
-<script src=/v1/js/clipboard.min.js?1796760069></script>
-<script src=/v1/js/perfect-scrollbar.min.js?1796760069></script>
-<script src=/v1/js/perfect-scrollbar.jquery.min.js?1796760069></script>
-<script src=/v1/js/jquery.sticky.js?1796760069></script>
-<script src=/v1/js/featherlight.min.js?1796760069></script>
-<script src=/v1/js/highlight.pack.js?1796760069></script>
+<script src=/v1/js/clipboard.min.js?1796933674></script>
+<script src=/v1/js/perfect-scrollbar.min.js?1796933674></script>
+<script src=/v1/js/perfect-scrollbar.jquery.min.js?1796933674></script>
+<script src=/v1/js/jquery.sticky.js?1796933674></script>
+<script src=/v1/js/featherlight.min.js?1796933674></script>
+<script src=/v1/js/highlight.pack.js?1796933674></script>
 <script>hljs.initHighlightingOnLoad()</script>
-<script src=/v1/js/modernizr.custom-3.6.0.js?1796760069></script>
-<script src=/v1/js/learn.js?1796760069></script>
-<script src=/v1/js/hugo-learn.js?1796760069></script>
-<link href=/v1/mermaid/mermaid.css?1796760069 rel=stylesheet>
-<script src=/v1/mermaid/mermaid.js?1796760069></script>
+<script src=/v1/js/modernizr.custom-3.6.0.js?1796933674></script>
+<script src=/v1/js/learn.js?1796933674></script>
+<script src=/v1/js/hugo-learn.js?1796933674></script>
+<link href=/v1/mermaid/mermaid.css?1796933674 rel=stylesheet>
+<script src=/v1/mermaid/mermaid.js?1796933674></script>
 <script>mermaid.initialize({startOnLoad:!0})</script>
 </body>
 </html>
