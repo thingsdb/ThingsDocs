@@ -213,6 +213,25 @@ set_type('Person', {id: '#', name: 'str'});
 }
 ```
 
+{{% notice note %}}
+Since ThingsDB **v1.15.0**, a named Id field is exposed as a read-only property on instances of that type rather than only when serialized.
+{{% /notice %}}
+
+Because the named Id behaves like a regular read-only property, you can access it directly via dot notation (`t.id`), `.get()`, iteration methods and `for ... in` loops, while attempting to modify it raises a read-only error:
+
+```thingsdb,should_pass
+set_type('Person', {id: '#', name: 'str'});
+.alice = Person{name: 'Alice'};
+
+.alice.id;          // returns the integer id (or nil if not yet stored)
+.alice.keys();      // ['id', 'name']
+```
+
+> Assigning to a named Id property raises an `OperationError`:
+```thingsdb,syntax_only
+.alice.id = 456;    // error: mismatch in type `Person`; property `id` is read-only
+```
+
 ### Restrict items
 
 When using a list `'[]'` or set `'{}'` definition, it is also possible to make the list or set restricted to a certain type.

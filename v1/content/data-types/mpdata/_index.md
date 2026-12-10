@@ -30,3 +30,9 @@ Function | Description
 ------ | -----------
 [len](./len) | Return the length of the data in bytes.
 [load](./load) | Load the data into ThingsDB.
+
+### Related functions
+
+Function | Description
+------ | -----------
+[pack](../../collection-api/pack) | Converts a ThingsDB value into `mpdata`.

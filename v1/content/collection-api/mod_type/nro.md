@@ -17,7 +17,7 @@ This is useful when you need to update a read-only property (for example, increm
 | ----- | ----- | ----- |
 | type | str | Name of the Type to modify. |
 | `'nro'` | str | Passing this argument will result in a *no-read-only* action. |
-| property | str | Name of the read-only (`ro`) property to temporarily allow writing to. Cannot be an ID (`#`) definition or a method. |
+| property | str | Name of the read-only (`ro`) property to temporarily allow writing to. Cannot be a [Named Id](../../../overview/type#named-id) (`#`) definition or a method. |
 | callback | closure | Closure executed once while the read-only restriction on `property` is lifted. |
 
 ### Return value

@@ -20,7 +20,7 @@ This function generates a [change](../../overview/changes) and requires a call t
 Argument | Type | Description
 -------- | ---- | -----------
 type | str | The name of the [Type](../../overview/type) where the properties have to be set.
-value | thing | Thing containing all the properties to be set.
+value | thing | Thing containing all the properties to be set. See [Type](../../overview/type) for supported property definitions, including [Named Id](../../overview/type#named-id) (`#`).
 flags | int (optional) | Flags to be *appended* to the type (see [flags](#flags) for a detailed description).
 
 {{% notice note %}}
@@ -50,6 +50,7 @@ The value `nil`.
 
 ```thingsdb,json_response
 set_type('Person', {
+    id: '#',
     name: 'str',
     age: 'uint',
     hobbies: '[str]'
