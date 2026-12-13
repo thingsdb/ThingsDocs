@@ -1,6 +1,6 @@
 ---
 title: "nse"
-weight: 339
+weight: 341
 ---
 
 This function promises ThingsDB that your code has _no-side-effects_ and therefore does not require a [change](../../overview/changes).

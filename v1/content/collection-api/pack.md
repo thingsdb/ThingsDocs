@@ -1,6 +1,6 @@
 ---
 title: "pack"
-weight: 340
+weight: 342
 ---
 
 Converts a ThingsDB value into [mpdata](../../data-types/mpdata) (MessagePack data). If the given value is already of type `mpdata`, it is returned as-is.

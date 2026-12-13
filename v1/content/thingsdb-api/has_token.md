@@ -1,6 +1,6 @@
 ---
 title: "has_token"
-weight: 401
+weight: 403
 ---
 
 Determines if a token exists in ThingsDB.

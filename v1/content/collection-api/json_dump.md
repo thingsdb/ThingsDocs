@@ -1,6 +1,6 @@
 ---
 title: "json_dump"
-weight: 300
+weight: 302
 ---
 
 Converts a ThingsDB value in to a JSON [string](../../data-types/str).

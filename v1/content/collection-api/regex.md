@@ -1,6 +1,6 @@
 ---
 title: "regex"
-weight: 347
+weight: 349
 ---
 
 Create a new regular expression.

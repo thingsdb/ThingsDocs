@@ -1,6 +1,6 @@
 ---
 title: "is_mpdata"
-weight: 282
+weight: 284
 ---
 
 This function determines whether the provided value is of type [mpdata](../../../data-types/) or not.

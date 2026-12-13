@@ -1,6 +1,6 @@
 ---
 title: "grant"
-weight: 397
+weight: 399
 ---
 
 Grant, collection or general, privileges to a user. Access to a user is provided by setting

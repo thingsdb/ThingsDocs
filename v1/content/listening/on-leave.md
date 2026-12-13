@@ -1,6 +1,6 @@
 ---
 title: "on-leave"
-weight: 445
+weight: 447
 ---
 
 This event will be pushed when a [room](../../data-types/room) has left.

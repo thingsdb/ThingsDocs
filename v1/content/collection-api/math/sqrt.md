@@ -1,6 +1,6 @@
 ---
 title: "sqrt"
-weight: 316
+weight: 318
 ---
 
 Return the square root of a given number.

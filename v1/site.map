@@ -229,8 +229,10 @@ operators
     arithmetic-operators
     assignments
     binary-bitwise-operators
-    conditional-ternary-operator
+    comparison-operators
+    three-way-comparison-operator
     logical-operators
+    conditional-ternary-operator
     precedence-and-associativity
 collection-api
     alt_raise

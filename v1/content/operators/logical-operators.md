@@ -1,6 +1,6 @@
 ---
 title: "Logical operators"
-weight: 233
+weight: 234
 ---
 
 Logical operators are generally used with [bool](../../data-types/bool) values.

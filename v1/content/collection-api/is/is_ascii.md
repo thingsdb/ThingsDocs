@@ -1,6 +1,6 @@
 ---
 title: "is_ascii"
-weight: 267
+weight: 269
 ---
 
 This function determines whether the provided value is of

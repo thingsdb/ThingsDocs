@@ -1,6 +1,6 @@
 ---
 title: "backups_info"
-weight: 374
+weight: 376
 ---
 
 Returns backup schedule information about all backup schedules in the selected node scope.

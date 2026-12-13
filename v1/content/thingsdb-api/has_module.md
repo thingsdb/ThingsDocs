@@ -1,6 +1,6 @@
 ---
 title: "has_module"
-weight: 399
+weight: 401
 ---
 
 Determines if a module exists in ThingsDB. The scope restriction of the module has no impact on the result of this function.

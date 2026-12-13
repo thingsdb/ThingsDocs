@@ -1,6 +1,6 @@
 ---
 title: "tan"
-weight: 317
+weight: 319
 ---
 
 Return the tangent of a given number. The value passed in this function should be in radians.

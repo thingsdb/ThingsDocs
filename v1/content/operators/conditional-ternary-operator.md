@@ -1,6 +1,6 @@
 ---
 title: "Conditional ternary operator"
-weight: 232
+weight: 235
 ---
 
 The conditional operator returns one of two values based on the logical value of the condition.

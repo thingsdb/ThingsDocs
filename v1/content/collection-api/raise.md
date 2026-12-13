@@ -1,6 +1,6 @@
 ---
 title: "raise"
-weight: 341
+weight: 343
 ---
 
 Raises an [error](../../data-types/error).

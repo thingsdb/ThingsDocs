@@ -1,6 +1,6 @@
 ---
 title: "log2"
-weight: 311
+weight: 313
 ---
 
 Return the base 2 logarithm of a given number.

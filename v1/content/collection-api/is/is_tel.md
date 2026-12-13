@@ -1,6 +1,6 @@
 ---
 title: "is_tel"
-weight: 291
+weight: 293
 ---
 
 This function determines whether the provided value is of

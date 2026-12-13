@@ -1,6 +1,6 @@
 ---
 title: "Precedence and associativity"
-weight: 234
+weight: 236
 ---
 
 Symbol | Type of operation | Associativity
@@ -12,7 +12,7 @@ Symbol | Type of operation | Associativity
 `&` | Bitwise AND | Left-to-right
 `^` | Bitwise XOR | Left-to-right
 `\|` | Bitwise OR | Left-to-right
-`==` `!=` `<=` `>=` `<` `>` | Compare | Left-to-right
+`==` `!=` `<=` `>=` `<` `>` `<=>` | Compare | Left-to-right
 `&&` | Logical AND | Left-to-right
 `\|\|` | Logical OR | Left-to-right
 `? :` | Conditional | Right-to-left

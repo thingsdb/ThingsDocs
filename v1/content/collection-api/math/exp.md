@@ -1,6 +1,6 @@
 ---
 title: "exp"
-weight: 308
+weight: 310
 ---
 
 Returns _e_ raised to the power of _x_.

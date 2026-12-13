@@ -1,6 +1,6 @@
 ---
 title: "root"
-weight: 351
+weight: 353
 ---
 
 Returns the `root` for the current collection or `nil` when the current scope is not a collection scope.

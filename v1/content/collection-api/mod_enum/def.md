@@ -1,6 +1,6 @@
 ---
 title: "def"
-weight: 320
+weight: 322
 ---
 
 Set a member from an existing [enumerator type](../../../data-types/enum) as default member.

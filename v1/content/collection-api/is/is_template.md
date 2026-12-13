@@ -1,6 +1,6 @@
 ---
 title: "is_template"
-weight: 292
+weight: 294
 ---
 
 This function determines whether the provided value is of type [template](../../../data-types/template) or not.

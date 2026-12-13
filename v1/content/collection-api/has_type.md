@@ -1,6 +1,6 @@
 ---
 title: "has_type"
-weight: 260
+weight: 262
 ---
 
 Determines if a [Type](../../overview/type) exists in the current `@collection` scope.

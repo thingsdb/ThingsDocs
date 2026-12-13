@@ -1,6 +1,6 @@
 ---
 title: "new_node"
-weight: 408
+weight: 410
 ---
 
 Adds a new node to ThingsDB. Nodes are used for scaling and high availability.

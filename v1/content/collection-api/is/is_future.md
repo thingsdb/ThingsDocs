@@ -1,6 +1,6 @@
 ---
 title: "is_future"
-weight: 277
+weight: 279
 ---
 
 This function determines whether the provided value is a [future](../../../data-types/future) value or not.

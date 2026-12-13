@@ -1,6 +1,6 @@
 ---
 title: "now"
-weight: 338
+weight: 340
 ---
 
 Return the time in seconds since the epoch as a [floating point](../../data-types/float) number.

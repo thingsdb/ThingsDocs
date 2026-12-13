@@ -1,6 +1,6 @@
 ---
 title: "has_enum"
-weight: 259
+weight: 261
 ---
 
 Determines if a [enumerator type](../../data-types/enum) exists in the current `@collection` scope.
