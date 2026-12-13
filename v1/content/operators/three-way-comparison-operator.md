@@ -20,12 +20,19 @@ The `<=>` operator has the same precedence as the other [comparison operators](.
 > Three-way comparison examples:
 
 ```thingsdb,json_response
+users = [
+    {name: 'Alice', score: 10},
+    {name: 'Bob', score: 20},
+    {name: 'Charlie', score: 20},
+];
+
 [
     1 <=> 2,
     2 <=> 2,
     3 <=> 2,
     'apple' <=> 'banana',
-    [3, 1, 2].sort(|a, b| a <=> b),
+    // Sort by score descending, then by name ascending
+    users.sort(|a, b| (b.score <=> a.score) || (a.name <=> b.name)).map(|u| u.name),
 ];
 ```
 
@@ -38,9 +45,9 @@ The `<=>` operator has the same precedence as the other [comparison operators](.
     1,
     -1,
     [
-        1,
-        2,
-        3
+        "Bob",
+        "Charlie",
+        "Alice"
     ]
 ]
 ```
