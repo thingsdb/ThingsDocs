@@ -8,7 +8,7 @@ ThingsDB can start with a [configuration file](https://github.com/thingsdb/Thing
 
 Variable | Default | Description
 -------- | ------- | -----------
-`THINGSDB_ANO_CACHE_SIZE` | `100` | Per-collection cache size used for anonymous types. A value of `0` disables the anonymous type cache.
+`THINGSDB_ANO_CACHE_SIZE` | `100` | Per-collection cache size used for anonymous types. A value of `0` disables the [anonymous type](../../data-types/anomyous) cache.
 `THINGSDB_BIND_CLIENT_ADDR` | `127.0.0.1` | Bind client connections to this address. Accepts both IPv4 addresses (like `0.0.0.0`) and IPv6 addresses (like `::`).
 `THINGSDB_BIND_NODE_ADDR` | `127.0.0.1` | Bind node connections to this address. Accepts both IPv4 addresses (like `0.0.0.0`) and IPv6 addresses (like `::`).
 `THINGSDB_CACHE_EXPIRATION_TIME` | `900` | Cached queries not used within this expiration time *(in seconds)* are removed from the cache while the node is in *away* mode. A value of `0` disables the query cache.
