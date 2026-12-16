@@ -7,17 +7,17 @@
 <link rel="shortcut icon" href=/v1/images/favicon.ico type=image/x-icon>
 <title>Configuration :: ThingsDB documentation</title>
 <link rel=canonical href=https://docs.thingsdb.io/v1/getting-started/configuration/>
-<link href=/v1/css/nucleus.css?1797191068 rel=stylesheet>
-<link href=/v1/css/fontawesome-all.min.css?1797191068 rel=stylesheet>
-<link href=/v1/css/hybrid.css?1797191068 rel=stylesheet>
-<link href=/v1/css/featherlight.min.css?1797191068 rel=stylesheet>
-<link href=/v1/css/perfect-scrollbar.min.css?1797191068 rel=stylesheet>
-<link href=/v1/css/auto-complete.css?1797191068 rel=stylesheet>
-<link href=/v1/css/atom-one-dark-reasonable.css?1797191068 rel=stylesheet>
-<link href=/v1/css/theme.css?1797191068 rel=stylesheet>
-<link href=/v1/css/hugo-theme.css?1797191068 rel=stylesheet>
-<link href=/v1/css/theme-mine.css?1797191068 rel=stylesheet>
-<script src=/v1/js/jquery-3.3.1.min.js?1797191068></script>
+<link href=/v1/css/nucleus.css?1797431371 rel=stylesheet>
+<link href=/v1/css/fontawesome-all.min.css?1797431371 rel=stylesheet>
+<link href=/v1/css/hybrid.css?1797431371 rel=stylesheet>
+<link href=/v1/css/featherlight.min.css?1797431371 rel=stylesheet>
+<link href=/v1/css/perfect-scrollbar.min.css?1797431371 rel=stylesheet>
+<link href=/v1/css/auto-complete.css?1797431371 rel=stylesheet>
+<link href=/v1/css/atom-one-dark-reasonable.css?1797431371 rel=stylesheet>
+<link href=/v1/css/theme.css?1797431371 rel=stylesheet>
+<link href=/v1/css/hugo-theme.css?1797431371 rel=stylesheet>
+<link href=/v1/css/theme-mine.css?1797431371 rel=stylesheet>
+<script src=/v1/js/jquery-3.3.1.min.js?1797431371></script>
 <style>:root #header+#content>#left>#rlblock_left{display:none!important}:not(pre)>code+span.copy-to-clipboard{display:none}</style>
 </head>
 <body data-url=/v1/getting-started/configuration/>
@@ -33,10 +33,10 @@
 <input data-search-input id=search-by type=search placeholder=Search...>
 <span data-search-clear><i class="fas fa-times"></i></span>
 </div>
-<script type=text/javascript src=/v1/js/lunr.min.js?1797191068></script>
-<script type=text/javascript src=/v1/js/auto-complete.js?1797191068></script>
+<script type=text/javascript src=/v1/js/lunr.min.js?1797431371></script>
+<script type=text/javascript src=/v1/js/auto-complete.js?1797431371></script>
 <script type=text/javascript>var baseurl="https://docs.thingsdb.io/v1/"</script>
-<script type=text/javascript src=/v1/js/search.js?1797191068></script>
+<script type=text/javascript src=/v1/js/search.js?1797431371></script>
 </div>
 <div class=highlightable>
 <ul class=topics>
@@ -2520,24 +2520,29 @@ Configuration
 </thead>
 <tbody>
 <tr>
+<td><code>THINGSDB_ANO_CACHE_SIZE</code></td>
+<td><code>100</code></td>
+<td>Per-collection cache size used for anonymous types. A value of <code>0</code> disables the anonymous type cache.</td>
+</tr>
+<tr>
 <td><code>THINGSDB_BIND_CLIENT_ADDR</code></td>
 <td><code>127.0.0.1</code></td>
-<td>Bind client connections to this address. This variable both allows an IPv4 address like <code>0.0.0.0</code> or IPv6 like <code>::</code>.</td>
+<td>Bind client connections to this address. Accepts both IPv4 addresses (like <code>0.0.0.0</code>) and IPv6 addresses (like <code>::</code>).</td>
 </tr>
 <tr>
 <td><code>THINGSDB_BIND_NODE_ADDR</code></td>
 <td><code>127.0.0.1</code></td>
-<td>Bind node connections to this address. This variable both allows an IPv4 address like <code>0.0.0.0</code> or IPv6 like <code>::</code>.</td>
+<td>Bind node connections to this address. Accepts both IPv4 addresses (like <code>0.0.0.0</code>) and IPv6 addresses (like <code>::</code>).</td>
 </tr>
 <tr>
 <td><code>THINGSDB_CACHE_EXPIRATION_TIME</code></td>
 <td><code>900</code></td>
-<td>Cached queries which are not used within this expiration time <em>(in seconds)</em> will be removed from the cache while the node is in <em>away</em> mode. A value of <code>0</code> will disable the query cache.</td>
+<td>Cached queries not used within this expiration time <em>(in seconds)</em> are removed from the cache while the node is in <em>away</em> mode. A value of <code>0</code> disables the query cache.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_GCLOUD_KEY_FILE</code></td>
 <td><em>disabled</em></td>
-<td>Service Authentication file <em>(e.g service_account.json)</em> used for creating backups in Google Cloud Storage. Support for Google Cloud Storage will be disabled if the value is not configured. Note that <code>gcloud</code> must be installed to use this service.</td>
+<td>Service authentication file <em>(e.g., <code>service_account.json</code>)</em> used for creating backups in Google Cloud Storage. Support is disabled if not configured. Note that <code>gcloud</code> must be installed to use this service.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_HTTP_API_PORT</code></td>
@@ -2547,77 +2552,82 @@ Configuration
 <tr>
 <td><code>THINGSDB_HTTP_STATUS_PORT</code></td>
 <td><em>disabled</em></td>
-<td>TCP port for listening to health and readiness checks <em>(<code>8080</code> is commonly used when enabled)</em>..</td>
+<td>TCP port for listening to health and readiness checks <em>(<code>8080</code> is commonly used when enabled)</em>.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_IP_SUPPORT</code></td>
 <td><code>ALL</code></td>
-<td>Listen to IPv4 (<code>IPV4ONLY</code>), IPv6 (<code>IPV6ONLY</code>) or both (<code>ALL</code>) addresses.</td>
+<td>Listen on IPv4 (<code>IPV4ONLY</code>), IPv6 (<code>IPV6ONLY</code>), or both (<code>ALL</code>) addresses.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_LISTEN_CLIENT_PORT</code></td>
 <td><code>9200</code></td>
-<td>Listen to this TCP port for client socket connections.</td>
+<td>TCP port for client socket connections.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_LISTEN_NODE_PORT</code></td>
 <td><code>9220</code></td>
-<td>Listen to this TCP port for node connections.</td>
+<td>TCP port for node connections.</td>
+</tr>
+<tr>
+<td><code>THINGSDB_MAXLEN_QUERY_CACHE</code></td>
+<td><code>1500</code></td>
+<td>Queries longer than this maximum length will not be cached unless caching is disabled <em>(see <code>THINGSDB_CACHE_EXPIRATION_TIME</code>)</em>. A value of <code>0</code> means no limit, which is useful for integration testing when setting up collections via a test script.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_MODULES_PATH</code></td>
 <td><em>depends</em></td>
-<td>Path where ThingsDB modules are stored. The default location depends on the user who is running ThingsDB. (<code>/usr/lib/thingsdb-modules</code> for <em>root</em> and <code>~/.thingsdb-modules/</code> for a normal user).</td>
+<td>Path where ThingsDB modules are stored. Defaults to <code>/usr/lib/thingsdb-modules</code> for <em>root</em> and <code>~/.thingsdb-modules/</code> for a normal user.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_NODE_NAME</code></td>
 <td><em>hostname</em></td>
-<td>ThingsDB will publish itself to other nodes using this node name.</td>
+<td>Name under which ThingsDB publishes itself to other nodes.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_PIPE_CLIENT_NAME</code></td>
 <td><em>disabled</em></td>
-<td>Named PIPE for client connections. Support for client PIPE connections will be disabled if the value is not configured.</td>
+<td>Named pipe for client connections. Disabled if not configured.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_PYTHON_INTERPRETER</code></td>
 <td><code>python</code></td>
-<td>Interpreter used for running <code>*.py</code> module files <em>(may also be set to an absolute path like <code>/usr/bin/python</code>)</em>. An <em>informational message</em> will be logged if the Python interpreter is not found when starting ThingsDB.</td>
+<td>Interpreter used for running <code>*.py</code> module files <em>(may also be an absolute path like <code>/usr/bin/python</code>)</em>. Logs an <em>informational message</em> if not found when starting ThingsDB.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_QUERY_DURATION_ERROR</code></td>
 <td><em>disabled</em></td>
-<td>Log an error message when a query takes more than X second(s) <em>(accepts a floating point value like <code>1.5</code>)</em>.</td>
+<td>Log an error message when a query takes longer than X second(s) <em>(accepts a floating-point value like <code>1.5</code>)</em>.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_QUERY_DURATION_WARN</code></td>
 <td><em>disabled</em></td>
-<td>Log a warning message when a query takes more than X second(s) <em>(accepts a floating point value like <code>1.5</code>)</em>.</td>
+<td>Log a warning message when a query takes longer than X second(s) <em>(accepts a floating-point value like <code>1.5</code>)</em>.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_RESULT_SIZE_LIMIT</code></td>
 <td><code>20971520</code> <em>(20 MiB)</em></td>
-<td>Result size limit is checked when packing properties for a thing. If, at the check moment, the packed data size exceeds the limit, packing stops and an <a href=../../errors/#internal-errors>RESULT_TOO_LARGE</a> error will be returned. This limit is set in bytes and is used to prevent a huge amount of data, typically when a high <code>deep</code> value is used.</td>
+<td>Maximum packed data size in bytes when packing properties for a thing. If exceeded, packing stops and a <a href=../../errors/#internal-errors><code>RESULT_TOO_LARGE</code></a> error is returned. Used to prevent excessive payloads, typically when a high <code>deep</code> value is used.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_SHUTDOWN_PERIOD</code></td>
 <td><code>6</code></td>
-<td>Period in seconds before shutting down. This window provides clients to re-connect to another node. <em>Note: the shutdown period value is only used when having multiple nodes.</em></td>
+<td>Grace period in seconds before shutting down, allowing clients to reconnect to another node. <em>Note: Only used in multi-node setups.</em></td>
 </tr>
 <tr>
 <td><code>THINGSDB_STORAGE_PATH</code></td>
 <td><em>depends</em></td>
-<td>Location to store ThingsDB data. The default location depends on the user who is running ThingsDB. (<code>/var/lib/thingsdb/</code> for <em>root</em> and <code>~/.thingsdb/</code> for a normal user).</td>
+<td>Directory where ThingsDB stores data. Defaults to <code>/var/lib/thingsdb/</code> for <em>root</em> and <code>~/.thingsdb/</code> for a normal user.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_THRESHOLD_FULL_STORAGE</code></td>
 <td><code>1000</code></td>
-<td>Threshold for number of events before initiating a full database store.</td>
+<td>Number of events required before initiating a full database store.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_THRESHOLD_QUERY_CACHE</code></td>
-<td><code>160</code></td>
-<td>Queries with a length equal to, or greater than this threshold will be cached by the node.</td>
+<td><code>1</code></td>
+<td>Queries with a length equal to or greater than this threshold are cached by the node <em>(unless caching is disabled; see <code>THINGSDB_CACHE_EXPIRATION_TIME</code>)</em>. By default, all non-empty queries are cached.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_WS_PORT</code></td>
@@ -2627,17 +2637,17 @@ Configuration
 <tr>
 <td><code>THINGSDB_WS_KEY_FILE</code></td>
 <td><em>none</em></td>
-<td>Path to private key file <em>(required for <a href=../../connect/websocket/#secure-websockets>Secure WebSockets</a>)</em>.</td>
+<td>Path to the private key file <em>(required for <a href=../../connect/websocket/#secure-websockets>Secure WebSockets</a>)</em>.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_WS_CERT_FILE</code></td>
 <td><em>none</em></td>
-<td>Path to certificate file <em>(required for <a href=../../connect/websocket/#secure-websockets>Secure WebSockets</a>)</em>.</td>
+<td>Path to the certificate file <em>(required for <a href=../../connect/websocket/#secure-websockets>Secure WebSockets</a>)</em>.</td>
 </tr>
 <tr>
 <td><code>THINGSDB_ZONE</code></td>
 <td><code>0</code></td>
-<td>Start node in this <a href=../../overview/dictionary>zone</a> number. Zones are used for forwarding queries while in <em>away</em> mode.</td>
+<td>Start the node in this <a href=../../overview/dictionary>zone</a> number. Zones are used for forwarding queries while in <em>away</em> mode.</td>
 </tr>
 </tbody>
 </table>
@@ -2654,18 +2664,18 @@ Configuration
 <div style=left:-1000px;overflow:scroll;position:absolute;top:-1000px;border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px>
 <div style=border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px></div>
 </div>
-<script src=/v1/js/clipboard.min.js?1797191068></script>
-<script src=/v1/js/perfect-scrollbar.min.js?1797191068></script>
-<script src=/v1/js/perfect-scrollbar.jquery.min.js?1797191068></script>
-<script src=/v1/js/jquery.sticky.js?1797191068></script>
-<script src=/v1/js/featherlight.min.js?1797191068></script>
-<script src=/v1/js/highlight.pack.js?1797191068></script>
+<script src=/v1/js/clipboard.min.js?1797431371></script>
+<script src=/v1/js/perfect-scrollbar.min.js?1797431371></script>
+<script src=/v1/js/perfect-scrollbar.jquery.min.js?1797431371></script>
+<script src=/v1/js/jquery.sticky.js?1797431371></script>
+<script src=/v1/js/featherlight.min.js?1797431371></script>
+<script src=/v1/js/highlight.pack.js?1797431371></script>
 <script>hljs.initHighlightingOnLoad()</script>
-<script src=/v1/js/modernizr.custom-3.6.0.js?1797191068></script>
-<script src=/v1/js/learn.js?1797191068></script>
-<script src=/v1/js/hugo-learn.js?1797191068></script>
-<link href=/v1/mermaid/mermaid.css?1797191068 rel=stylesheet>
-<script src=/v1/mermaid/mermaid.js?1797191068></script>
+<script src=/v1/js/modernizr.custom-3.6.0.js?1797431371></script>
+<script src=/v1/js/learn.js?1797431371></script>
+<script src=/v1/js/hugo-learn.js?1797431371></script>
+<link href=/v1/mermaid/mermaid.css?1797431371 rel=stylesheet>
+<script src=/v1/mermaid/mermaid.js?1797431371></script>
 <script>mermaid.initialize({startOnLoad:!0})</script>
 </body>
 </html>
