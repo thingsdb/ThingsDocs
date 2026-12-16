@@ -33,6 +33,7 @@ libwebsockets_version | WebSockets library version.
 local_committed_change_id | Last committed change Id on the node.
 local_stored_change_id | Last stored change Id on disk. Store takes place when in *away* mode.
 log_level | Current log level for the node. May be changed at runtime using [set_log_level(..)](../../node-api/set_log_level).
+maxlen_query_cache | Queries longer than this maximum length will not be cached by ThingsDB. See the [configuration page](../../getting-started/configuration) to configure this limit.
 modules_path | Path where the modules are stored.
 msgpack_version | MessagePack data protocol library version.
 next_free_id | Next free Id *(used for things, tasks, rooms etc.)*.
@@ -101,6 +102,7 @@ node_info();
     "local_committed_change_id": 2,
     "local_stored_change_id": 1,
     "log_level": "WARNING",
+    "maxlen_query_cache": 1500,
     "modules_path": "/usr/lib/thingsdb-modules",
     "msgpack_version": "3.2.1",
     "next_change_id": 3,
@@ -115,7 +117,7 @@ node_info();
     "status": "READY",
     "storage_path": "/var/lib/thingsdb/",
     "syntax_version": "v1",
-    "threshold_query_cache": 160,
+    "threshold_query_cache": 1,
     "uptime": 2633.51272359,
     "version": "1.0.0",
     "yajl_version": "2.1.0",
