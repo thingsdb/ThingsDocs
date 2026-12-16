@@ -8,6 +8,7 @@ ThingsDB can start with a [configuration file](https://github.com/thingsdb/Thing
 
 Variable | Default | Description
 -------- | ------- | -----------
+`THINGSDB_ANO_CACHE_SIZE` | `100` | Per-collection cache size used for anonymous types. A value of `0` disables the anonymous type cache.
 `THINGSDB_BIND_CLIENT_ADDR` | `127.0.0.1` | Bind client connections to this address. Accepts both IPv4 addresses (like `0.0.0.0`) and IPv6 addresses (like `::`).
 `THINGSDB_BIND_NODE_ADDR` | `127.0.0.1` | Bind node connections to this address. Accepts both IPv4 addresses (like `0.0.0.0`) and IPv6 addresses (like `::`).
 `THINGSDB_CACHE_EXPIRATION_TIME` | `900` | Cached queries not used within this expiration time *(in seconds)* are removed from the cache while the node is in *away* mode. A value of `0` disables the query cache.
@@ -33,4 +34,5 @@ Variable | Default | Description
 `THINGSDB_WS_KEY_FILE` | *none* | Path to the private key file *(required for [Secure WebSockets](../../connect/websocket/#secure-websockets))*.
 `THINGSDB_WS_CERT_FILE` | *none* | Path to the certificate file *(required for [Secure WebSockets](../../connect/websocket/#secure-websockets))*.
 `THINGSDB_ZONE` | `0` | Start the node in this [zone](../../overview/dictionary) number. Zones are used for forwarding queries while in *away* mode.
+
 Additionally, the environment variable `THINGSDB_INIT`, `THINGSDB_SECRET`, `THINGSDB_DEPLOY` and `THINGSDB_AUTO_REBUILD` can be used to replace command line arguments which is [documented here](../start-up-node/#flags-as-environment-variable).

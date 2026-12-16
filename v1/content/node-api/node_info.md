@@ -10,6 +10,7 @@ Like all other *info(..)* functions, this function returns [mpdata](../../data-t
 
 Value | Description
 ------- | -----------
+ano_cache_size | Per-collection cache size used for anonymous types. When the value is `0`, anonymous type cache is disabled. See the [configuration page](../../getting-started/configuration) to configure the cache size.
 architecture | Machine architecture of this node, for example `amd64`.
 archive_files | Number of archive files. May decrease after a full store during *away* mode.
 archived_in_memory | Number of changes which are archived in memory.
@@ -79,6 +80,7 @@ node_info();
 
 ```json
 {
+    "ano_cache_size": 100,
     "architecture": "amd64",
     "archive_files": 1,
     "archived_in_memory": 0,
