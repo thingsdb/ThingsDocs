@@ -17,17 +17,18 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`map_type(Type)`
+*array*.`map_type(Type, [ignore_errors])`
 
 ### Arguments
 
-Argument | Arguments   | Description
--------- | ----------- | -----------
-Type     | str         | Convert the items in the list to this Type.
+Argument | Type | Description
+-------- | ---- | -----------
+Type | str | Convert the items in the list to this Type.
+ignore_errors | bool *(optional)* | When set to `true`, items that cannot be found, are not of the given Type, or cannot be converted are skipped instead of raising an error. Defaults to `false`.
 
 ### Return value
 
-A new list with each item of the original list converted to a typed *thing* of the given Type.
+A new list with each item of the original list converted to a typed *thing* of the given Type. If `ignore_errors` is `true` and all items fail to convert, an empty list is returned.
 
 ### Example
 
@@ -43,21 +44,32 @@ users = users.map_type('User');
 // every item is of type User
 assert( users.every(|item| type(item) == 'User') );
 
-// return the list of users
-users
+// skip items that cannot be converted or do not exist
+valid = [{name: "Iris", age: 9}, {name: "Invalid", age: "bad"}, 9999].map_type('User', true);
+
+// return both results
+[users, valid]
 ```
 
 > Return value in JSON format
 
 ```json
 [
-    {
-        "name": "Iris",
-        "age": 9
-    },
-    {
-        "name": "Sasha",
-        "age": 37
-    }
+    [
+        {
+            "name": "Iris",
+            "age": 9
+        },
+        {
+            "name": "Sasha",
+            "age": 37
+        }
+    ],
+    [
+        {
+            "name": "Iris",
+            "age": 9
+        }
+    ]
 ]
 ```
