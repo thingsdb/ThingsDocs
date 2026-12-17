@@ -7,17 +7,17 @@
 <link rel="shortcut icon" href=/v1/images/favicon.ico type=image/x-icon>
 <title>map_type :: ThingsDB documentation</title>
 <link rel=canonical href=https://docs.thingsdb.io/v1/data-types/list/map_type/>
-<link href=/v1/css/nucleus.css?1797454163 rel=stylesheet>
-<link href=/v1/css/fontawesome-all.min.css?1797454163 rel=stylesheet>
-<link href=/v1/css/hybrid.css?1797454163 rel=stylesheet>
-<link href=/v1/css/featherlight.min.css?1797454163 rel=stylesheet>
-<link href=/v1/css/perfect-scrollbar.min.css?1797454163 rel=stylesheet>
-<link href=/v1/css/auto-complete.css?1797454163 rel=stylesheet>
-<link href=/v1/css/atom-one-dark-reasonable.css?1797454163 rel=stylesheet>
-<link href=/v1/css/theme.css?1797454163 rel=stylesheet>
-<link href=/v1/css/hugo-theme.css?1797454163 rel=stylesheet>
-<link href=/v1/css/theme-mine.css?1797454163 rel=stylesheet>
-<script src=/v1/js/jquery-3.3.1.min.js?1797454163></script>
+<link href=/v1/css/nucleus.css?1797541614 rel=stylesheet>
+<link href=/v1/css/fontawesome-all.min.css?1797541614 rel=stylesheet>
+<link href=/v1/css/hybrid.css?1797541614 rel=stylesheet>
+<link href=/v1/css/featherlight.min.css?1797541614 rel=stylesheet>
+<link href=/v1/css/perfect-scrollbar.min.css?1797541614 rel=stylesheet>
+<link href=/v1/css/auto-complete.css?1797541614 rel=stylesheet>
+<link href=/v1/css/atom-one-dark-reasonable.css?1797541614 rel=stylesheet>
+<link href=/v1/css/theme.css?1797541614 rel=stylesheet>
+<link href=/v1/css/hugo-theme.css?1797541614 rel=stylesheet>
+<link href=/v1/css/theme-mine.css?1797541614 rel=stylesheet>
+<script src=/v1/js/jquery-3.3.1.min.js?1797541614></script>
 <style>:root #header+#content>#left>#rlblock_left{display:none!important}:not(pre)>code+span.copy-to-clipboard{display:none}</style>
 </head>
 <body data-url=/v1/data-types/list/map_type/>
@@ -33,10 +33,10 @@
 <input data-search-input id=search-by type=search placeholder=Search...>
 <span data-search-clear><i class="fas fa-times"></i></span>
 </div>
-<script type=text/javascript src=/v1/js/lunr.min.js?1797454163></script>
-<script type=text/javascript src=/v1/js/auto-complete.js?1797454163></script>
+<script type=text/javascript src=/v1/js/lunr.min.js?1797541614></script>
+<script type=text/javascript src=/v1/js/auto-complete.js?1797541614></script>
 <script type=text/javascript>var baseurl="https://docs.thingsdb.io/v1/"</script>
-<script type=text/javascript src=/v1/js/search.js?1797454163></script>
+<script type=text/javascript src=/v1/js/search.js?1797541614></script>
 </div>
 <div class=highlightable>
 <ul class=topics>
@@ -2536,13 +2536,13 @@ my_list.map_type('MyType');
 my_list.map(|item| MyType(item));
 </code></pre><p>This function does <em>not</em> generate a <a href=../../../overview/changes>change</a>.</p>
 <h3 id=function>Function</h3>
-<p><em>array</em>.<code>map_type(Type)</code></p>
+<p><em>array</em>.<code>map_type(Type, [ignore_errors])</code></p>
 <h3 id=arguments>Arguments</h3>
 <table>
 <thead>
 <tr>
 <th>Argument</th>
-<th>Arguments</th>
+<th>Type</th>
 <th>Description</th>
 </tr>
 </thead>
@@ -2552,10 +2552,15 @@ my_list.map(|item| MyType(item));
 <td>str</td>
 <td>Convert the items in the list to this Type.</td>
 </tr>
+<tr>
+<td>ignore_errors</td>
+<td>bool <em>(optional)</em></td>
+<td>When set to <code>true</code>, items that cannot be found, are not of the given Type, or cannot be converted are skipped instead of raising an error. Defaults to <code>false</code>.</td>
+</tr>
 </tbody>
 </table>
 <h3 id=return-value>Return value</h3>
-<p>A new list with each item of the original list converted to a typed <em>thing</em> of the given Type.</p>
+<p>A new list with each item of the original list converted to a typed <em>thing</em> of the given Type. If <code>ignore_errors</code> is <code>true</code> and all items fail to convert, an empty list is returned.</p>
 <h3 id=example>Example</h3>
 <blockquote>
 <p>This code shows an example using <em><strong>map_type(..)</strong></em>:</p>
@@ -2569,20 +2574,31 @@ users = users.map_type('User');
 // every item is of type User
 assert( users.every(|item| type(item) == 'User') );
 
-// return the list of users
-users
+// skip items that cannot be converted or do not exist
+valid = [{name: &quot;Iris&quot;, age: 9}, {name: &quot;Invalid&quot;, age: &quot;bad&quot;}, 9999].map_type('User', true);
+
+// return both results
+[users, valid]
 </code></pre><blockquote>
 <p>Return value in JSON format</p>
 </blockquote>
 <div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-json data-lang=json>[
-    {
-        <span style=color:#f92672>&#34;name&#34;</span>: <span style=color:#e6db74>&#34;Iris&#34;</span>,
-        <span style=color:#f92672>&#34;age&#34;</span>: <span style=color:#ae81ff>9</span>
-    },
-    {
-        <span style=color:#f92672>&#34;name&#34;</span>: <span style=color:#e6db74>&#34;Sasha&#34;</span>,
-        <span style=color:#f92672>&#34;age&#34;</span>: <span style=color:#ae81ff>37</span>
-    }
+    [
+        {
+            <span style=color:#f92672>&#34;name&#34;</span>: <span style=color:#e6db74>&#34;Iris&#34;</span>,
+            <span style=color:#f92672>&#34;age&#34;</span>: <span style=color:#ae81ff>9</span>
+        },
+        {
+            <span style=color:#f92672>&#34;name&#34;</span>: <span style=color:#e6db74>&#34;Sasha&#34;</span>,
+            <span style=color:#f92672>&#34;age&#34;</span>: <span style=color:#ae81ff>37</span>
+        }
+    ],
+    [
+        {
+            <span style=color:#f92672>&#34;name&#34;</span>: <span style=color:#e6db74>&#34;Iris&#34;</span>,
+            <span style=color:#f92672>&#34;age&#34;</span>: <span style=color:#ae81ff>9</span>
+        }
+    ]
 ]
 </code></pre></div>
 <footer class=footline>
@@ -2597,18 +2613,18 @@ users
 <div style=left:-1000px;overflow:scroll;position:absolute;top:-1000px;border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px>
 <div style=border:none;box-sizing:content-box;height:200px;margin:0;padding:0;width:200px></div>
 </div>
-<script src=/v1/js/clipboard.min.js?1797454163></script>
-<script src=/v1/js/perfect-scrollbar.min.js?1797454163></script>
-<script src=/v1/js/perfect-scrollbar.jquery.min.js?1797454163></script>
-<script src=/v1/js/jquery.sticky.js?1797454163></script>
-<script src=/v1/js/featherlight.min.js?1797454163></script>
-<script src=/v1/js/highlight.pack.js?1797454163></script>
+<script src=/v1/js/clipboard.min.js?1797541614></script>
+<script src=/v1/js/perfect-scrollbar.min.js?1797541614></script>
+<script src=/v1/js/perfect-scrollbar.jquery.min.js?1797541614></script>
+<script src=/v1/js/jquery.sticky.js?1797541614></script>
+<script src=/v1/js/featherlight.min.js?1797541614></script>
+<script src=/v1/js/highlight.pack.js?1797541614></script>
 <script>hljs.initHighlightingOnLoad()</script>
-<script src=/v1/js/modernizr.custom-3.6.0.js?1797454163></script>
-<script src=/v1/js/learn.js?1797454163></script>
-<script src=/v1/js/hugo-learn.js?1797454163></script>
-<link href=/v1/mermaid/mermaid.css?1797454163 rel=stylesheet>
-<script src=/v1/mermaid/mermaid.js?1797454163></script>
+<script src=/v1/js/modernizr.custom-3.6.0.js?1797541614></script>
+<script src=/v1/js/learn.js?1797541614></script>
+<script src=/v1/js/hugo-learn.js?1797541614></script>
+<link href=/v1/mermaid/mermaid.css?1797541614 rel=stylesheet>
+<script src=/v1/mermaid/mermaid.js?1797541614></script>
 <script>mermaid.initialize({startOnLoad:!0})</script>
 </body>
 </html>
