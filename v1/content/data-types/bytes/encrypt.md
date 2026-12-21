@@ -11,13 +11,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*bytes*.`encrypt(key)`
+```thingsdb
+bytes.encrypt: |key: (str | bytes)| -> (bytes)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-`key` | `str` or `bytes` | A non-empty secret passphrase or binary key used to encrypt the data.
+`key` | `(str | bytes)` | A non-empty secret passphrase or binary key used to encrypt the data.
 
 ### Return value
 

@@ -14,7 +14,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*future*.`then(closure)`
+```thingsdb
+future.then: |callback: closure| -> (self)
+```
 
 ### Arguments
 

@@ -12,7 +12,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`str(value)`
+```thingsdb
+str: |value?: any| -> (str)
+```
 
 ### Arguments
 

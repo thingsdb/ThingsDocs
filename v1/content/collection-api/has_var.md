@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`has_var(var)`
+```thingsdb
+has_var: |var: str| -> (bool)
+```
 
 ### Arguments
 

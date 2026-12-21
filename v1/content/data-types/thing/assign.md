@@ -13,7 +13,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`assign(source)`
+```thingsdb
+thing.assign: |source: (thing | typed)| -> (self)
+```
 
 ### Arguments
 

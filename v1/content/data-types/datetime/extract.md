@@ -11,7 +11,17 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`extract([key])`
+```thingsdb
+datetime.extract: |key?: str| -> (int | {
+    day: int,
+    gmt_offset: int,
+    hour: int,
+    minute: int,
+    month: int,
+    second: int,
+    year: int
+})
+```
 
 ### Arguments
 

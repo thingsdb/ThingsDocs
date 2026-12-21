@@ -17,7 +17,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`map_id()`
+```thingsdb
+list.map_id: || -> (list<int>)
+```
 
 ### Arguments
 

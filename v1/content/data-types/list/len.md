@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`len()`
+```thingsdb
+list.len: || -> (int)
+```
 
 ### Arguments
 
@@ -17,7 +19,7 @@ None
 
 ### Return value
 
-Returns length of the array.
+Returns length of the list.
 
 ### Example
 

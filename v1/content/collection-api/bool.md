@@ -12,7 +12,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`bool(value)`
+```thingsdb
+bool: |value?: any| -> (bool)
+```
 
 ### Arguments
 

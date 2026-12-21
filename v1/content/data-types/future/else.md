@@ -14,13 +14,16 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*future*.`else(closure)`
+```thingsdb
+future.else: |callback: closure| -> (self)
+```
+
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-callback | closure (required) | Closure when will be executed when successful
+callback | closure (required) | Closure when will be executed when failed
 
 ### Return value
 

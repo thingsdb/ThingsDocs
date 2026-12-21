@@ -9,7 +9,15 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`push(item1, item2, ..., itemX)`
+```
+list.push: |item: any...| -> (int)
+```
+
+### Arguments
+
+Argument | Type | Description
+-------- | ---- | -----------
+`item` | `any...` | Item(s) to add to the list.
 
 ### Return value
 

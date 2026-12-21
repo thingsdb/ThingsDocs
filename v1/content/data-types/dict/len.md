@@ -9,7 +9,7 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`len()`
+*dict*.`len() -> (int)`
 
 ### Arguments
 
