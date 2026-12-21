@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`replace(values)`
+```thingsdb
+datetime.replace: |values: (thing | typed)| -> (datetime)
+```
 
 ### Arguments
 
