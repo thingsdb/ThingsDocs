@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`has(name)`
+```thingsdb
+thing.has: |name: str| -> (bool)
+```
 
 ### Arguments
 

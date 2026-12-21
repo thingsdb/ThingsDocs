@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`get(name, [alt])`
+```thingsdb
+thing.get: |name: str, alt?: any| -> (T | any)
+```
 
 ### Arguments
 

@@ -15,7 +15,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`copy([deep]])`
+```thingsdb
+thing.copy: |deep?: int| -> (thing)
+```
 
 ### Arguments
 
@@ -71,4 +73,3 @@ type(o);  // just a normal `thing`
 ```json
 "thing"
 ```
-

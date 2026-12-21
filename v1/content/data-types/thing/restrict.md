@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`restrict(type)`
+```thingsdb
+thing.restrict: |type: (str | nil)| -> (thing)
+```
 
 ### Arguments
 

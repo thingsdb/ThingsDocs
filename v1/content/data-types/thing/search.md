@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`search(needle, [options])`
+```thingsdb
+thing.search: |needle: thing, options?: thing| -> (list<thing>)
+```
 
 ### Arguments
 

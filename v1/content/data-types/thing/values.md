@@ -17,7 +17,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`values()`
+```thingsdb
+thing.values: || -> (list)
+```
 
 ### Arguments
 

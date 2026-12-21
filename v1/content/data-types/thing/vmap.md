@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`vmap(callback)`
+```thingsdb
+thing.vmap: |callback: closure| -> (thing)
+```
 
 ### Arguments
 
