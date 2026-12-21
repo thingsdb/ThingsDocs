@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*str*.`trim_right()`
+```thingsdb
+str.trim_right: || -> (str)
+```
 
 ### Arguments
 

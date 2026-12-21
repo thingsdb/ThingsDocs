@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`id()`
+```thingsdb
+task.id: || -> (int | nil)
+```
 
 ### Arguments
 

@@ -13,7 +13,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`set_owner(name)`
+```thingsdb
+task.set_owner: |name: str| -> (nil)
+```
 
 ### Arguments
 

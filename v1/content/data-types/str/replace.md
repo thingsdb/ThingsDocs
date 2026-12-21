@@ -12,7 +12,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*str*.`replace(old, new, [number])`
+```thingsdb
+str.replace: |old: str, new: str, number?: int| -> (str)
+```
 
 ### Arguments
 

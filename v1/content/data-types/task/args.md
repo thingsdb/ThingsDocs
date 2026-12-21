@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`args()`
+```thingsdb
+task.args: || -> (list)
+```
 
 ### Arguments
 

@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*str*.`contains(search_string)`
+```thingsdb
+str.contains: |search_string: str| -> (bool)
+```
 
 ### Arguments
 

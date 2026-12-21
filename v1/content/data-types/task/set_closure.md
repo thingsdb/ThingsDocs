@@ -10,7 +10,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`set_closure(code)`
+```thingsdb
+task.set_closure: |code: closure| -> (nil)
+```
 
 ### Arguments
 

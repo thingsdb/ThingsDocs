@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*str*.`split([separator], [limit])`
+```thingsdb
+str.split: |separator?: str, limit?: int| -> (list<str>)
+```
 
 ### Arguments
 
