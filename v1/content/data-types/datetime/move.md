@@ -15,7 +15,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`move(unit, num)`
+```thingsdb
+datetime.move: |unit: str, num: int| -> (datetime)
+```
 
 ### Arguments
 

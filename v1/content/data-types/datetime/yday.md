@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`yday()`
+```thingsdb
+datetime.yday: || -> (int)
+```
 
 ### Arguments
 
