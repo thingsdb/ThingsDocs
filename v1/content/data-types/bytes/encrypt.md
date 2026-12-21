@@ -19,7 +19,7 @@ bytes.encrypt: |key: (str | bytes)| -> (bytes)
 
 Argument | Type | Description
 -------- | ---- | -----------
-`key` | `(str | bytes)` | A non-empty secret passphrase or binary key used to encrypt the data.
+`key` | `str` or `bytes` | A non-empty secret passphrase or binary key used to encrypt the data.
 
 ### Return value
 
