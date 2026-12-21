@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`copy([deep]])`
+```thingsdb
+set.copy: |deep?: int| -> (set)
+```
 
 ### Arguments
 
@@ -82,4 +84,3 @@ o.map(|t| type(t));
     "thing"
 ]
 ```
-

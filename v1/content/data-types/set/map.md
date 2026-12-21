@@ -14,7 +14,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`map(callback)`
+```thingsdb
+set.map: |callback: closure| -> (list)
+```
 
 ### Arguments
 

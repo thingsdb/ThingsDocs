@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`filter(callback)`
+```thingsdb
+set.filter: |callback: closure| -> (set)
+```
 
 ### Arguments
 

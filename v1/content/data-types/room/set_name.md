@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*room*.`set_name(name_or_nil)`
+```thingsdb
+room.set_name: |name_or_nil: (str | nil)| -> (nil)
+```
 
 ### Arguments
 

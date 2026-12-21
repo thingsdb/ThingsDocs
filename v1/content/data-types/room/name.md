@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*room*.`name()`
+```thingsdb
+room.name: || -> (str | nil)
+```
 
 ### Arguments
 

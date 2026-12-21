@@ -14,7 +14,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*regex*.`match(string)`
+```thingsdb
+regex.match: |string: str| -> (list<string> | nil)
+```
 
 ### Arguments
 

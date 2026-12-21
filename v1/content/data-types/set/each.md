@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`each(callback)`
+```thingsdb
+set.each: |callback: closure| -> (set)
+```
 
 ### Arguments
 

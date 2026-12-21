@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*mpdata*.`load()`
+```thingsdb
+mpdata.load: || -> (any)
+```
 
 ### Arguments
 

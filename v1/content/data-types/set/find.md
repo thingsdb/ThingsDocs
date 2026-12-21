@@ -16,7 +16,9 @@ The return value when called on a `set` might be unpredictable since a set is no
 
 ### Function
 
-*set*.`find(callback, [alt])`
+```thingsdb
+set<T>.find: |callback: closure, alt?: any| -> (T | any)
+```
 
 ### Arguments
 

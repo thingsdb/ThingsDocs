@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`restriction()`
+```thingsdb
+set.restriction: || -> (str | nil)
+```
 
 ### Arguments
 

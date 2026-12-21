@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`reduce(reducer, [initial])`
+```thingsdb
+set.reduce: |reducer: closure, initial?: any| -> (any)
+```
 
 ### Arguments
 
