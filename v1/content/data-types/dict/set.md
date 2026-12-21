@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`set(name, value)`
+```thingsdb
+dict.set: |name: (uuid | int | str), value: T| -> (T)
+```
 
 ### Arguments
 

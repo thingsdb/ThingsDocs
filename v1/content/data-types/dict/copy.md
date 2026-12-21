@@ -11,7 +11,7 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`copy([deep]])`
+dict.copy: |deep?: int| -> (dict)
 
 ### Arguments
 
@@ -85,4 +85,3 @@ o.map(|_, t| type(t));
     "thing"
 ]
 ```
-

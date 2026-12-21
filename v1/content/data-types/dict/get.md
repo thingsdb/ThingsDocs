@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`get(name, [alt])`
+```thingsdb
+dict.get: |name: (uuid | int | str), alt?: any| -> (any)
+```
 
 ### Arguments
 

@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`keys()`
+```thingsdb
+dict.keys: || -> (list<uuid | int | str>)
+```
 
 ### Arguments
 

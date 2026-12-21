@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`each(callback)`
+```thingsdb
+dict.each: |callback: closure| -> (nil)
+```
 
 ### Arguments
 
