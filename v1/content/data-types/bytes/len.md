@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*bytes*.`len() -> (int)`
+```thingsdb
+bytes.len: || -> (int)
+```
 
 ### Arguments
 

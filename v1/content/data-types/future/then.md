@@ -18,6 +18,12 @@ This function does *not* generate a [change](../../../overview/changes).
 future.then: |callback: closure| -> (self)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |ret: any, arg?: any...| -> (any)
+```
+
 ### Arguments
 
 Argument | Type | Description

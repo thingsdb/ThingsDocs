@@ -18,12 +18,19 @@ This function does *not* generate a [change](../../../overview/changes).
 future.else: |callback: closure| -> (self)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |err: error, arg?: any...| -> (any)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
 callback | closure (required) | Closure when will be executed when failed
+
+
 
 ### Return value
 
