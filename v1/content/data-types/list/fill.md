@@ -10,7 +10,7 @@ This function generates a [change](../../../overview/changes) *(except when call
 ### Function
 
 ```thingsdb
-list.fill: |item: (any)| -> (list)
+list.fill: |item: any| -> (list)
 ```
 
 ### Arguments
