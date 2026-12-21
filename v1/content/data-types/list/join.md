@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`join([separator])`
+```thingsdb
+list.join: |separator?: str| -> (str)
+```
 
 ### Arguments
 

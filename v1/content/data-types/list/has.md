@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`has(value)`
+```thingsdb
+list.has: |value: any| -> (bool)
+```
 
 ### Arguments
 

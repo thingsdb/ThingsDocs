@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`each(callback)`
+```thingsdb
+list.each: |callback: closure| -> (list)
+```
 
 ### Arguments
 

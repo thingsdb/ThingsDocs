@@ -10,7 +10,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*list*.`remove(callback, [limit])`
+```thingsdb
+list<T>.remove: |callback: closure, limit?: int| -> (list<T>)
+```
 
 ### Arguments
 

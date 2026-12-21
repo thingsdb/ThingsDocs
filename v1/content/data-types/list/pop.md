@@ -12,7 +12,9 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`pop()`
+```thingsdb
+list<T>.pop: || -> (T)
+```
 
 ### Arguments
 

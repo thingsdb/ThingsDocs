@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*error*.`code()`
+```thingsdb
+error.code: || -> (int)
+```
 
 ### Arguments
 

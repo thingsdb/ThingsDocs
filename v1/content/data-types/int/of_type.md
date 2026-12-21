@@ -27,7 +27,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*int*.`of_type(Type)`
+```thingsdb
+int.of_type: |type: str| -> (typed)
+```
 
 ### Arguments
 

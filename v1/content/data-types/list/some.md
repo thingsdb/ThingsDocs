@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`some(callback)`
+```thingsdb
+list.some: |callback: closure| -> (bool)
+```
 
 ### Arguments
 

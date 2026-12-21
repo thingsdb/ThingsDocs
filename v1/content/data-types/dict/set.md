@@ -10,14 +10,14 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-dict.set: |name: (uuid | int | str), value: T| -> (T)
+dict.set: |key: (uuid | int | str), value: T| -> (T)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-name | uuid/int/str (required) | The key of the item to set.
+key | uuid/int/str (required) | The key of the item to set.
 value | any (required)  | The value to assign to the key.
 
 ### Return value

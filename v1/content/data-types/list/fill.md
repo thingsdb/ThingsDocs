@@ -9,7 +9,15 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`fill(item)`
+```thingsdb
+list.fill: |item: (any)| -> (list)
+```
+
+### Arguments
+
+Argument | Type | Description
+-------- | ---- | -----------
+item | any | The value to fill the `list` with.
 
 ### Return value
 

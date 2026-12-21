@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`count(any)`
+```thingsdb
+list.count: |any?: any| -> (int)
+```
 
 ### Arguments
 

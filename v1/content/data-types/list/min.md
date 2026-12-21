@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`min()`
+```thingsdb
+list<T>.min: || -> (T)
+```
 
 ### Arguments
 

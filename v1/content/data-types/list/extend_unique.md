@@ -15,7 +15,9 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`extend_unique(list)`
+```thingsdb
+list.extend_unique: |list: (list | tuple)| -> (int)
+```
 
 ### Arguments
 

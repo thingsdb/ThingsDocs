@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`every(callback)`
+```thingsdb
+list.every: |callback: closure| -> (nil)
+```
 
 ### Arguments
 

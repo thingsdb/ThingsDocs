@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`find_index(callback)`
+```thingsdb
+list.find_index: |callback: closure| -> (int | nil)
+```
 
 ### Arguments
 

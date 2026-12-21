@@ -11,8 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*list*.`is_unique()`
-
+```thingsdb
+list.is_unique: || -> (bool)
+```
 
 ### Arguments
 

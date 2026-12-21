@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`reduce(reducer, [initial])`
+```thingsdb
+list.reduce: |reducer: closure, initial?: any| -> (any)
+```
 
 ### Arguments
 
