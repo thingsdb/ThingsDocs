@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-dict.vmap: |callback: closure| -> (dict)
+dict.vmap: |callback: closure| -> (list)
 ```
 
 ### Arguments

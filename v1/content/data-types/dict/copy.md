@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
+```thingsdb
 dict.copy: |deep?: int| -> (dict)
+```
 
 ### Arguments
 
