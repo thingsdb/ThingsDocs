@@ -14,13 +14,13 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing<T>.each: |callback: closure| -> (nil)
+thing.each: |callback: closure| -> (nil)
 ```
 
 ### Callback signature
 
 ```thingsdb
-callback: |name?: str, value?: T| -> (nil)
+callback: |name?: str, value?: any| -> (nil)
 ```
 
 ### Arguments

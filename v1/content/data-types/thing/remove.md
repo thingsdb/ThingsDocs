@@ -11,13 +11,13 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing<T>.remove: |callback: closure, limit?: int| -> (list<T>)
+thing.remove: |callback: closure, limit?: int| -> (list)
 ```
 
 ### Callback signature
 
 ```thingsdb
-callback: |name?: str, value?: T| -> (bool)
+callback: |name?: str, value?: any| -> (bool)
 ```
 
 ### Arguments

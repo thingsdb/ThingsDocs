@@ -15,13 +15,13 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing<T>.map: |callback: closure| -> (list<any>)
+thing.map: |callback: closure| -> (list)
 ```
 
 ### Callback signature
 
 ```thingsdb
-callback: |name?: str, value?: T| -> (any)
+callback: |name?: str, value?: any| -> (any)
 ```
 
 ### Arguments
