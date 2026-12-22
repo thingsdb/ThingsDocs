@@ -115,6 +115,8 @@ data-types
         map_id
         map_type
         map_wrap
+        max
+        min
         pop
         push
         reduce
@@ -125,8 +127,6 @@ data-types
         some
         sort
         splice
-        max
-        min
         sum
         unique
         unshift
