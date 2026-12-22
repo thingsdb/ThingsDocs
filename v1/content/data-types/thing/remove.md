@@ -14,6 +14,12 @@ This function generates a [change](../../../overview/changes).
 thing.remove: |callback: closure, limit?: int| -> (list)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |name?: str, value?: any| -> (bool)
+```
+
 ### Arguments
 
 Argument | Type | Description
@@ -25,7 +31,7 @@ Explanation of the *callback* argument:
 
 Iterable | Arguments | Description
 -------- | -------- | -----------
-thing | key, value | Iterate over properties of the thing. Both key and value are optional.
+thing | name, value | Iterate over properties of the thing. Both `name` and `value` are optional.
 
 {{% notice warning %}}
 If a callback satisfies more than a given `limit` of properties, it is not reliable *which* properties are removed as the order of properties on a thing is not guaranteed.

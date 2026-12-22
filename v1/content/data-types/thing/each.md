@@ -17,6 +17,12 @@ This function does *not* generate a [change](../../../overview/changes).
 thing.each: |callback: closure| -> (nil)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |name?: str, value?: any| -> (nil)
+```
+
 ### Arguments
 
 Argument | Type | Description
@@ -27,7 +33,7 @@ Explanation of the *callback* argument:
 
 Iterable | Arguments   | Description
 -------- | ----------- | -----------
-thing    | name, value | Iterate over the thing properties. Both name and value are optional.
+thing    | name, value | Iterate over the thing properties. Both `name` and `value` are optional.
 
 ### Return value
 

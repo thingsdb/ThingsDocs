@@ -13,6 +13,12 @@ This function does *not* generate a [change](../../../overview/changes).
 thing.filter: |callback: closure| -> (thing)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |name?: str, value?: any| -> (bool)
+```
+
 ### Arguments
 
 | Argument | Type               | Description                       |

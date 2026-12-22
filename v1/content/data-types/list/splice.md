@@ -10,7 +10,9 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`splice(start, [delete_count, [item1, item2, ..., itemX]])`)`
+```thingsdb
+list<T>.splice: |start: int, delete_count?: int, item: T...| -> (list<T>)
+```
 
 ### Arguments
 

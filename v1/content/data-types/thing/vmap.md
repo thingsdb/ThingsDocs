@@ -13,6 +13,12 @@ This function does *not* generate a [change](../../../overview/changes).
 thing.vmap: |callback: closure| -> (thing)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |value: any| -> (any)
+```
+
 ### Arguments
 
 | Argument | Type               | Description                       |

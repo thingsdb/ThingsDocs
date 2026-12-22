@@ -10,7 +10,13 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list.filter: |callback: closure| -> (list)
+list<T>.filter: |callback: closure| -> (list<T>)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |item?: T, index?: int| -> (bool)
 ```
 
 ### Arguments

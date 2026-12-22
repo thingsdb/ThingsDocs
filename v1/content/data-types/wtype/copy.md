@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*`<Type>`*.`copy([deep]])`
+```thingsdb
+wrap.copy: |deep?: int| -> (thing)
+```
 
 ### Arguments
 
@@ -47,5 +49,3 @@ foo;  // note that only `name` is copied
     "name": "Foo"
 }
 ```
-
-

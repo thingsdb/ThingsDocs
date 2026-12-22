@@ -16,13 +16,23 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`remove(callback, [limit])`
+```thingsdb
+set<T>.remove: |callback: closure, limit?: int| -> (list<T>)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |thing?: T, id?: int| -> (bool)
+```
 
 Where *limit* is an *optional* positive integer which limits the things to remove. For example, a *limit* of `1` removes at most one thing from the set.
 
 Or
 
-*set*.`remove(thing1, thing2, ..., thingX)`
+```thingsdb
+set<T>.remove: |thing: T...| -> (list<T>)
+```
 
 {{% notice warning %}}
 If a callback satisfies more than a given `limit` of things, it is not reliable *which* things are removed as the order of things in a set is not guaranteed.
@@ -34,7 +44,7 @@ Explanation of the *callback* argument:
 
 Iterable | Arguments | Description
 -------- | -------- | -----------
-set | thing, thing Id | Iterate over things in the set. Both `thing` and `thing ID` are optional.
+set      | thing, id | Iterate over things in the set. Both `thing` and `id` are optional.
 
 ### Return value
 

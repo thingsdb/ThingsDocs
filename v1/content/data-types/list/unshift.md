@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`unshift(item1, item2, ..., itemX)`
+```thingsdb
+list<T>.unshift: |item: T...| -> (int)
+```
 
 ### Return value
 
