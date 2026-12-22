@@ -21,7 +21,7 @@ any | any | Element to count
 
 ### Return value
 
-First item in the list.
+An `int` representing the number of times the values appears in a list.
 
 ### Example
 
