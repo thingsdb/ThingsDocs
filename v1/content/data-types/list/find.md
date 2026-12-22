@@ -17,7 +17,7 @@ list<T>.find: |callback: closure, alt?: any| -> (T | any)
 ### Callback signature
 
 ```thingsdb
-callback: |item?: T, index?: int| -> (any)
+callback: |item?: T, index?: int| -> (bool)
 ```
 
 ### Arguments

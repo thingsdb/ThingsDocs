@@ -11,7 +11,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*typed-thing*.`to_thing()`
+```thingsdb
+typed.to_thing: || -> (thing)
+```
 
 ### Arguments
 

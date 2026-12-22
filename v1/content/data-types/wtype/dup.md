@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*`<Type>`*.`dup([deep]])`
+```thingsdb
+wrap.dup: |deep?: int| -> (thing)
+```
 
 ### Arguments
 
@@ -52,5 +54,3 @@ foo.unwrap();  // foo is still wrapped, the underlying `robot` is being duplicat
     "isHuman": false
 }
 ```
-
-

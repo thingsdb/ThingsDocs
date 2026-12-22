@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*`<Type>`*.`id()`
+```thingsdb
+wrap.id: || -> (int | nil)
+```
 
 ### Arguments
 
