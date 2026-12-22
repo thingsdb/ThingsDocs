@@ -9,7 +9,7 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-```
+```thingsdb
 list.push: |item: any...| -> (int)
 ```
 

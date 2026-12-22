@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list.sum: |callback?: closure| -> (any)
+list.sum: |callback?: closure| -> (int | float)
 ```
 
 ### Arguments
