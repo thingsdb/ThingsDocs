@@ -14,7 +14,13 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-set.every: |callback: closure| -> (bool)
+set<T>.every: |callback: closure| -> (bool)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |thing?: T, id?: int| -> (bool)
 ```
 
 ### Arguments

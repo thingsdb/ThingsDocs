@@ -15,7 +15,13 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-set.map: |callback: closure| -> (list)
+set<T>.map: |callback: closure| -> (list<any>)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |thing?: T, id?: int| -> (any)
 ```
 
 ### Arguments

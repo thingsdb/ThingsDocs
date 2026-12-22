@@ -20,6 +20,12 @@ The return value when called on a `set` might be unpredictable since a set is no
 set<T>.find: |callback: closure, alt?: any| -> (T | any)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |thing?: T, id?: int| -> (bool)
+```
+
 ### Arguments
 
 Argument | Type | Description

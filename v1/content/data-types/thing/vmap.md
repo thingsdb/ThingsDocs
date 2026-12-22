@@ -10,7 +10,13 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.vmap: |callback: closure| -> (thing)
+thing<T>.vmap: |callback: closure| -> (thing<any>)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |value: T| -> (any)
 ```
 
 ### Arguments

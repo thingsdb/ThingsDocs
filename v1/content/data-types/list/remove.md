@@ -14,6 +14,12 @@ This function generates a [change](../../../overview/changes).
 list<T>.remove: |callback: closure, limit?: int| -> (list<T>)
 ```
 
+### Callback signature
+
+```thingsdb
+callback: |item?: T, index?: int| -> (bool)
+```
+
 ### Arguments
 
 Argument | Type | Description
