@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`reverse()`
+```thingsdb
+list<T>.reverse: || -> (list<T>)
+```
 
 ### Arguments
 

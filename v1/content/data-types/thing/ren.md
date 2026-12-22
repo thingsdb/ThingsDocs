@@ -14,7 +14,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`ren(old, new)`
+```thingsdb
+thing.ren: |old: str, new: str| -> (nil)
+```
 
 ### Arguments
 

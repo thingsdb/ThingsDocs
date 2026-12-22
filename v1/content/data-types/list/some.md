@@ -13,7 +13,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`some(callback)`
+```thingsdb
+list<T>.some: |callback: closure| -> (bool)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |item?: T, index?: int| -> (bool)
+```
 
 ### Arguments
 

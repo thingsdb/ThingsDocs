@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*template*.`len()`
+```thingsdb
+template.len: || -> (int)
+```
 
 ### Arguments
 

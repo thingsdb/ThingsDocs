@@ -11,13 +11,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`get(name, [alt])`
+```thingsdb
+dict.get: |key: (uuid | int | str), alt?: any| -> (any)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-name | uuid/int/str (required) | The key where to return the value for.
+key | uuid/int/str (required) | The key where to return the value for.
 alt | any (optional) | Optional return value.
 
 ### Return value

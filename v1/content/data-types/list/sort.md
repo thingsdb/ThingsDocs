@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`sort([closure, [reverse]])`
+```thingsdb
+list<T>.sort: |callback: closure, reverse?: bool| -> (list<T>)
+```
 
 ### Arguments
 

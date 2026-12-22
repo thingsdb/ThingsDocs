@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`has(key)`
+```thingsdb
+dict.has: |key: (uuid | int | str)| -> (bool)
+```
 
 ### Arguments
 

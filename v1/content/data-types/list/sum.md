@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`sum([callback])`
+```thingsdb
+list.sum: |callback?: closure| -> (int | float)
+```
 
 ### Arguments
 

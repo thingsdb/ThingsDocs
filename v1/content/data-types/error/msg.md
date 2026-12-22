@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*error*.`msg()`
+```thingsdb
+error.msg: || -> (str)
+```
 
 ### Arguments
 

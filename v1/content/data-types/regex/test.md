@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*regex*.`test(string)`
+```thingsdb
+regex.test: |string: str| -> (bool)
+```
 
 ### Arguments
 

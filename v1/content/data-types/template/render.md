@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes), unless 
 
 ### Function
 
-*template*.`render([context])`
+```thingsdb
+template.render: |context?: thing| -> (str)
+```
 
 ### Arguments
 

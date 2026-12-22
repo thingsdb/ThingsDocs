@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`weekday()`
+```thingsdb
+datetime.weekday: || -> (int)
+```
 
 ### Arguments
 
@@ -32,5 +34,3 @@ datetime(2020, 12, 10).weekday();
 ```json
 4
 ```
-
-

@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`flat([depth])`
+```thingsdb
+list.flat: |depth?: int| -> (list)
+```
 
 ### Arguments
 

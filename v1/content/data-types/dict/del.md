@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`del(key)`
+```thingsdb
+dict.del: |key: (str | int | uuid)| -> (any)
+```
 
 ### Arguments
 

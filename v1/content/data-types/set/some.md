@@ -13,7 +13,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*set*.`some(callback)`
+```thingsdb
+set<T>.some: |callback: closure| -> (bool)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |thing?: T, id?: int| -> (bool)
+```
 
 ### Arguments
 
@@ -25,7 +33,7 @@ Explanation of the *callback* argument:
 
 Iterable | Arguments   | Description
 -------- | ----------- | -----------
-set      | thing, Id | Iterate over things in the set. Both `thing` and `id` are optional.
+set      | thing, id | Iterate over things in the set. Both `thing` and `id` are optional.
 
 ### Return value
 

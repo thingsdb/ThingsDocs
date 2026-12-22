@@ -10,7 +10,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`find_index(callback)`
+```thingsdb
+list<T>.find_index: |callback: closure| -> (int | nil)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |item?: T, index?: int| -> (bool)
+```
 
 ### Arguments
 
@@ -20,7 +28,7 @@ callback | closure | The statement to try.
 
 Explanation of the *callback* argument:
 
-Iterable | Callback arguments | Description
+Iterable | Arguments | Description
 -------- | -------- | -----------
 array | item, index | Iterate over items in the array. Both item and index are optional.
 

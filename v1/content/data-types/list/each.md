@@ -10,7 +10,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`each(callback)`
+```thingsdb
+list<T>.each: |callback: closure| -> (nil)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |item?: T, index?: int| -> (nil)
+```
 
 ### Arguments
 

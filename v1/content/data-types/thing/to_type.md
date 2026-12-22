@@ -22,7 +22,9 @@ This function generates a [change](../../../overview/changes). It requires a cal
 
 ### Function
 
-*thing*.`to_type(type)`
+```thingsdb
+thing.to_type: |type: str| -> (nil)
+```
 
 ### Arguments
 

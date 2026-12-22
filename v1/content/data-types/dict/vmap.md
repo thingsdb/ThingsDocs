@@ -9,7 +9,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`vmap(callback)`
+```thingsdb
+dict<K:V>.vmap: |callback: closure| -> (dict<K:any>)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |value: V| -> (any)
+```
 
 ### Arguments
 

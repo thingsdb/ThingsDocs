@@ -16,7 +16,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`set_args(args)`
+```thingsdb
+task.set_args: |args: list| -> (nil)
+```
 
 ### Arguments
 

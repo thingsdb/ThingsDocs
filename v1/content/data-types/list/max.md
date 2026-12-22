@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`max()`
+```thingsdb
+list<T>.max: || -> (T)
+```
 
 ### Arguments
 

@@ -27,7 +27,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`equals(other, [deep])`
+```thingsdb
+thing.equals: |other: (thing | typed), deep?: int| -> (bool)
+```
 
 ### Arguments
 

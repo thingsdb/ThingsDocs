@@ -12,7 +12,9 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`shift()`
+```thingsdb
+list<T>.shift: || -> (T)
+```
 
 ### Arguments
 

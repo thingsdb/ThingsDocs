@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`closure()`
+```thingsdb
+task.closure: || -> (closure)
+```
 
 ### Arguments
 

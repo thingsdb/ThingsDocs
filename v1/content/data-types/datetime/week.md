@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`week()`
+```thingsdb
+datetime.week: || -> (int)
+```
 
 ### Arguments
 

@@ -16,7 +16,15 @@ The return value when called on a `set` might be unpredictable since a set is no
 
 ### Function
 
-*set*.`find(callback, [alt])`
+```thingsdb
+set<T>.find: |callback: closure, alt?: any| -> (T | any)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |thing?: T, id?: int| -> (bool)
+```
 
 ### Arguments
 
@@ -29,7 +37,7 @@ Explanation of the *callback* argument:
 
 Iterable | Arguments   | Description
 -------- | ----------- | -----------
-set      | thing, Id   | Iterate over things in the set. Both `thing` and `id` are optional.
+set      | thing, id   | Iterate over things in the set. Both `thing` and `id` are optional.
 
 {{% notice note %}}
 The `alt` argument will be *lazily* evaluated. Consider the following example: \

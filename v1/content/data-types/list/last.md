@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`last([alt]])`
+```thingsdb
+list<T>.last: |alt?: any| -> (T | any)
+```
 
 ### Arguments
 
@@ -38,4 +40,3 @@ Last item in the list.
 ```json
 "April"
 ```
-

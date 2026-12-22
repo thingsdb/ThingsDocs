@@ -7,7 +7,9 @@ Unwrap a [wrapped](../) thing.
 
 ### Function
 
-*`<Type>`*.`unwrap()`
+```thingsdb
+wrap.unwrap: || -> (thing)
+```
 
 ### Arguments
 

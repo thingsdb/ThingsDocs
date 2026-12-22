@@ -11,8 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*list*.`unique()`
-
+```thingsdb
+list<T>.unique: || -> (list<T>)
+```
 
 ### Arguments
 

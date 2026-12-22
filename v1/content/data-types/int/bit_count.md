@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*int*.`bit_count()`
+```thingsdb
+int.bit_count: || -> (int)
+```
 
 ### Arguments
 

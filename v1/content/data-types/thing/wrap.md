@@ -10,7 +10,9 @@ For a more advanced example using [wrap()](..) and [unwrap()](../../wtype/unwrap
 
 ### Function
 
-*thing*.`wrap([Type])`
+```thingsdb
+thing.wrap: |type?: str| -> (thing)
+```
 
 ### Arguments
 

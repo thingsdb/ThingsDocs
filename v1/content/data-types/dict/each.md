@@ -13,7 +13,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`each(callback)`
+```thingsdb
+dict<K:V>.each: |callback: closure| -> (nil)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |key?: K, value?: V| -> (nil)
+```
 
 ### Arguments
 

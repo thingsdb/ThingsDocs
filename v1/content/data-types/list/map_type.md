@@ -17,7 +17,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`map_type(Type, [ignore_errors])`
+```thingsdb
+list.map_type: |type: str, ignore_errors?: bool| -> (list<typed>)
+```
 
 ### Arguments
 

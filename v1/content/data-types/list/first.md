@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`first([alt]])`
+```thingsdb
+list<T>.first: |alt?: any| -> (T | any)
+```
 
 ### Arguments
 
@@ -38,4 +40,3 @@ First item in the list.
 ```json
 "January"
 ```
-

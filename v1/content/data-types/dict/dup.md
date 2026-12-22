@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`dup([deep]])`
+```thingsdb
+dict.dup: |deep?: int| -> (dict)
+```
 
 ### Arguments
 
@@ -85,4 +87,3 @@ o.map(|_, t| type(t));
     "Person"
 ]
 ```
-

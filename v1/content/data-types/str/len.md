@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*str*.`len()`
+```thingsdb
+str.len: || -> (int)
+```
 
 ### Arguments
 

@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*str*.`starts_with(search_string)`
+```thingsdb
+str.starts_with: |search_string: str| -> (bool)
+```
 
 ### Arguments
 

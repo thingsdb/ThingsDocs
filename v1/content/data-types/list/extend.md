@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*list*.`extend(list)`
+```thingsdb
+list.extend: |list: (list | tuple)| -> (int)
+```
 
 ### Arguments
 

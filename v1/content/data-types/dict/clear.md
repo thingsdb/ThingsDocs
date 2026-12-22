@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes)
 
 ### Function
 
-*dict*.`clear()`
+```thingsdb
+dict.clear: || -> (nil)
+```
 
 ### Arguments
 

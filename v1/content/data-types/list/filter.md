@@ -9,7 +9,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`filter(callback)`
+```thingsdb
+list<T>.filter: |callback: closure| -> (list<T>)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |item?: T, index?: int| -> (bool)
+```
 
 ### Arguments
 

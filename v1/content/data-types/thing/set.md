@@ -11,7 +11,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`set(name, value)`
+```thingsdb
+thing.set: |name: str, value: any| -> (any)
+```
 
 ### Arguments
 

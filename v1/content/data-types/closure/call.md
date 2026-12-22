@@ -12,7 +12,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*closure*.`call()`
+```thingsdb
+closure.call: |arg?: any...| -> (any)
+```
 
 ### Arguments
 

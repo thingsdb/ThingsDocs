@@ -9,13 +9,15 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`set(name, value)`
+```thingsdb
+dict.set: |key: (uuid | int | str), value: T| -> (T)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-name | uuid/int/str (required) | The key of the item to set.
+key | uuid/int/str (required) | The key of the item to set.
 value | any (required)  | The value to assign to the key.
 
 ### Return value

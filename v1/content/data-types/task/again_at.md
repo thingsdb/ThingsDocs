@@ -13,7 +13,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`again_at(start)`
+```thingsdb
+task.again_at: |start: datetime| -> (nil)
+```
 
 ### Arguments
 

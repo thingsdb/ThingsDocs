@@ -10,7 +10,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`find(callback, [alt])`
+```thingsdb
+list<T>.find: |callback: closure, alt?: any| -> (T | any)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |item?: T, index?: int| -> (bool)
+```
 
 ### Arguments
 

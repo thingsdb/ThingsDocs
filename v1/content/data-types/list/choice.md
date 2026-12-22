@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*array*.`choice()`
+```thingsdb
+list<T>.choice: || -> (T)
+```
 
 ### Arguments
 

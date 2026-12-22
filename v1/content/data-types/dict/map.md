@@ -14,7 +14,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*dict*.`map(callback)`
+```thingsdb
+dict<K:V>.map: |callback: closure| -> (list<any>)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |key?: K, value?: V| -> (any)
+```
 
 ### Arguments
 

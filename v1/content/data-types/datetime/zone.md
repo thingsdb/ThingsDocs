@@ -10,7 +10,10 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`zone()`
+
+```thingsdb
+datetime.zone: || -> (str | nil)
+```
 
 ### Arguments
 

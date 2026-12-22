@@ -17,7 +17,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`to(zone)`
+```thingsdb
+datetime.to: |zone: str| -> (datetime)
+```
 
 ### Arguments
 

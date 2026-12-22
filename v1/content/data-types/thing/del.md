@@ -14,7 +14,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`del(property)`
+```thingsdb
+thing.del: |property: str| -> (any)
+```
 
 ### Arguments
 

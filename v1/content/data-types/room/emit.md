@@ -40,7 +40,9 @@ loop.run_forever()
 
 ### Function
 
-*room*.`emit([deep, [flags]], event, ...)`
+```thingsdb
+room.emit: |deep?: int, flags?: int, event: str, args?: any...| -> (nil)
+```
 
 ### Arguments
 

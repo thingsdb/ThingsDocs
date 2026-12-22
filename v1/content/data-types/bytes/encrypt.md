@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*bytes*.`encrypt(key)`
+```thingsdb
+bytes.encrypt: |key: (str | bytes)| -> (bytes)
+```
 
 ### Arguments
 

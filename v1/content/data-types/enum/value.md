@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*member*.`value()`
+```thingsdb
+member.value: || -> (any)
+```
 
 ### Arguments
 
@@ -17,7 +19,7 @@ None
 
 ### Return value
 
-Returns the name of the enumerator member.
+Returns the value of the enumerator member.
 
 ### Example
 

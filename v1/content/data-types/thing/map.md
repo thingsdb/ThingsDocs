@@ -14,7 +14,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`map(callback)`
+```thingsdb
+thing.map: |callback: closure| -> (list)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |name?: str, value?: any| -> (any)
+```
 
 ### Arguments
 
@@ -26,7 +34,7 @@ Explanation of the *callback* argument:
 
 Iterable | Arguments   | Description
 -------- | ----------- | -----------
-thing    | name, value | Iterate over the thing properties. Both name and value are optional.
+thing    | name, value | Iterate over the thing properties. Both `name` and `value` are optional.
 
 ### Return value
 

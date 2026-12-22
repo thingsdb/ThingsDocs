@@ -9,7 +9,15 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*thing*.`filter(callback)`
+```thingsdb
+thing.filter: |callback: closure| -> (thing)
+```
+
+### Callback signature
+
+```thingsdb
+callback: |name?: str, value?: any| -> (bool)
+```
 
 ### Arguments
 

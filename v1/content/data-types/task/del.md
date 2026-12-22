@@ -9,7 +9,9 @@ This function generates a [change](../../../overview/changes).
 
 ### Function
 
-*task*.`del()`
+```thingsdb
+task.del: || -> (nil)
+```
 
 ### Arguments
 

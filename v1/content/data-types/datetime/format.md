@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-*datetime*.`format(fmt)`
+```thingsdb
+datetime.format: |fmt: str| -> (str)
+```
 
 ### Arguments
 

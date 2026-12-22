@@ -11,7 +11,9 @@ This function generates a [change](../../../overview/changes) *(except when call
 
 ### Function
 
-*set*.`add(thing1, thing1, ..., thingX)`
+```thingsdb
+set<T>.add: |thing: T...| -> (int)
+```
 
 ### Return value
 
