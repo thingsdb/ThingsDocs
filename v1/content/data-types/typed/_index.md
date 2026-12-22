@@ -26,6 +26,7 @@ Function | Description
 [keys](../thing/keys) | Return a list with all the property names of a typed thing.
 [len](../thing/len) | Return the number of items.
 [map](../thing/map) | Return a [list](../list) with the results of calling a provided closure on every property.
+[search](./search) | Search for a given thing within a thing.
 [set](../thing/set) | Set a property of a typed thing to a new value.
 [values](../thing/values) | Return a list with all the property values of a typed thing.
 [vmap](../thing/vmap) | Returns a new [thing](../thing) with equal keys but values as a result of a given closure.
