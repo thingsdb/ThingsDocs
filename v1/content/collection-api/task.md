@@ -7,12 +7,13 @@ Create a new task or get an existing task by Id.
 
 Using an Id as a single argument, this function can be used to return an existing task. With [tasks()](../tasks) you can get a list with all available tasks.
 
-This function generates a [change](../../overview/changes).
+This function _might_ generates a [change](../../overview/changes)
 
 ### Function
 
-`task(Id)` *(get a task by Id)*
-`task(start, code, [args])` *(create a new task)*
+`task()` *(empty task, no change)*
+`task(Id)` *(get a task by Id, no change)*
+`task(start, code, [args])` *(create a new task, generates a change)*
 
 ### Arguments
 
