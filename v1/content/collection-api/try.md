@@ -22,7 +22,7 @@ This function does *not* generate a [change](../../overview/changes).
 Argument | Type | Description
 -------- | ---- | -----------
 statement | any (required) | The statement to try.
-e0, e1, ..., eX | int/raw (optional) | Only catch specific errors, if omitted, catch all errors. Both error codes and names are accepted.
+e0, e1, ..., eX | error (optional) | Only catch specific errors, if omitted, catch all errors.
 
 ### Return value
 
