@@ -33,7 +33,7 @@ Option | Type | Description
 
 ### Return value
 
-The name of the newly created Type.
+The export as `str` or `bytes`, depengin on dump.
 
 ### Example
 

@@ -16,7 +16,7 @@ Since ThingsDB **v0.9.2** the `value` argument is no longer required. If not giv
 Since ThingsDB **v0.9.5** it is also possible to create a typed thing using the shorter syntax `Type(thing)` *(instead of writing `new("Type", thing)`)*.
 {{% /notice %}}
 
-This function generates a [change](../../overview/changes).
+This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
