@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-dict.restriction: || -> (list)
+dict.restriction: || -> ([str, str])
 ```
 
 ### Arguments
