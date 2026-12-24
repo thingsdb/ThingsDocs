@@ -11,7 +11,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-task.err: || -> (error)
+task.err: || -> (error | nil)
 ```
 
 ### Arguments
