@@ -1,6 +1,6 @@
 ---
 title: "enum_map"
-weight: 255
+weight: 258
 ---
 
 Returns a thing with key/value pairs for all the members of a given enum.

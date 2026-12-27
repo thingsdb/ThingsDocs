@@ -1,6 +1,6 @@
 ---
 title: "enums_info"
-weight: 256
+weight: 259
 ---
 
 Returns [enumeration type](../../data-types/enum) information about all the enum's within a collection scope.

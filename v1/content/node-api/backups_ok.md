@@ -1,6 +1,6 @@
 ---
 title: "backups_ok"
-weight: 377
+weight: 380
 ---
 
 Returns `false` if at least one backup had failed _(result code != 0)_.

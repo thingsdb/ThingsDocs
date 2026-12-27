@@ -1,6 +1,6 @@
 ---
 title: "all"
-weight: 328
+weight: 331
 ---
 
 Run a given callback on all the instances of a given Type.

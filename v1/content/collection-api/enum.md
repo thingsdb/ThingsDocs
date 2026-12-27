@@ -1,6 +1,6 @@
 ---
 title: "enum"
-weight: 253
+weight: 256
 ---
 
 Returns a [enum](../../data-types/enum) member from a given value.

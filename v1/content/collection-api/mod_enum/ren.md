@@ -1,6 +1,6 @@
 ---
 title: "ren"
-weight: 325
+weight: 328
 ---
 
 Rename a member value from an existing [enumerator type](../../../data-types/enum).

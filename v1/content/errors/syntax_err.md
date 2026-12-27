@@ -1,6 +1,6 @@
 ---
 title: "syntax_err"
-weight: 462
+weight: 466
 ---
 
 Returns an [error](../../data-types/error) when the given ThingsDB code contains a syntax error.

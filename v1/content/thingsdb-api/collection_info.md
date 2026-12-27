@@ -1,6 +1,6 @@
 ---
 title: "collection_info"
-weight: 389
+weight: 392
 ---
 
 Returns information about a specific collection.

@@ -1,6 +1,6 @@
 ---
 title: "add"
-weight: 327
+weight: 330
 ---
 
 Adds a property or method to an existing [Type](../../../overview/type).

@@ -1,6 +1,6 @@
 ---
 title: "json_load"
-weight: 303
+weight: 306
 ---
 
 Converts a JSON [string](../../data-types/str) into a ThingsDB value.

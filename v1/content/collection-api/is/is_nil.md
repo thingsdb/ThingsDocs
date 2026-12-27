@@ -1,6 +1,6 @@
 ---
 title: "is_nil"
-weight: 286
+weight: 289
 ---
 
 This function determines whether the provided value is [nil](../../../data-types/nil).

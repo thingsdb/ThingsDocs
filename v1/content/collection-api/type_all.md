@@ -1,6 +1,6 @@
 ---
 title: "type_all"
-weight: 367
+weight: 370
 ---
 
 Returns a [set](../../data-types/set) with all instances of a given [Type](../../overview/type) within a collection.

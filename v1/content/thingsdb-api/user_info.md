@@ -1,6 +1,6 @@
 ---
 title: "user_info"
-weight: 425
+weight: 428
 ---
 
 Returns information about a user. If no argument is given, this function will return

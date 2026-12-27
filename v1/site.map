@@ -115,8 +115,6 @@ data-types
         map_id
         map_type
         map_wrap
-        max
-        min
         pop
         push
         reduce
@@ -127,6 +125,8 @@ data-types
         some
         sort
         splice
+        max
+        min
         sum
         unique
         unshift
@@ -234,6 +234,9 @@ operators
     logical-operators
     conditional-ternary-operator
     precedence-and-associativity
+type-hinting
+    syntax-and-grammar
+    tooling-and-linting
 collection-api
     alt_raise
     ano
@@ -452,6 +455,7 @@ errors
     assert_err
     auth_err
     bad_data_err
+    cancelled_err
     forbidden_err
     lookup_err
     max_quota_err
@@ -462,5 +466,4 @@ errors
     syntax_err
     type_err
     value_err
-    cancelled_err
     zero_div_err

@@ -1,6 +1,6 @@
 ---
 title: "ano"
-weight: 239
+weight: 242
 ---
 
 Create an [anonymous](../../data-types/anomyous) type from a given [thing](../../data-types/thing).

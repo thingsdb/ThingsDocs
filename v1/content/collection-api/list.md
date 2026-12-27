@@ -1,6 +1,6 @@
 ---
 title: "list"
-weight: 304
+weight: 307
 ---
 
 Returns a new empty [list](../../data-types/list) or returns a list for a given `set`.

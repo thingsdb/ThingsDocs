@@ -1,6 +1,6 @@
 ---
 title: "ren"
-weight: 335
+weight: 338
 ---
 
 Rename a property or method from an existing [Type](../../../overview/type).

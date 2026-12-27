@@ -1,6 +1,6 @@
 ---
 title: "has_var"
-weight: 263
+weight: 266
 ---
 
 Determines if a variable exists in the current scope.

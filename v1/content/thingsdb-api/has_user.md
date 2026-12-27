@@ -1,6 +1,6 @@
 ---
 title: "has_user"
-weight: 404
+weight: 407
 ---
 
 Determines if a user exists in ThingsDB.

@@ -1,6 +1,6 @@
 ---
 title: "new_module"
-weight: 409
+weight: 412
 ---
 
 Register a new module for ThingsDB.

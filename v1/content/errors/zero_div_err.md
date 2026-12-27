@@ -1,6 +1,6 @@
 ---
 title: "zero_div_err"
-weight: 466
+weight: 469
 ---
 
 Returns an [error](../../data-types/error) when an attempt is made to divide or take a modulo by zero.

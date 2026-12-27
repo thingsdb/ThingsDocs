@@ -1,6 +1,6 @@
 ---
 title: "set"
-weight: 354
+weight: 357
 ---
 
 Returns a new empty [set](../../data-types/set). If an array is given, then all items in the

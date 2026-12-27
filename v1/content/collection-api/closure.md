@@ -1,6 +1,6 @@
 ---
 title: "closure"
-weight: 246
+weight: 249
 ---
 
 Returns an [closure](../../data-types/closure) from a given string.

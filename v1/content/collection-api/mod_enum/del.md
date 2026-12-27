@@ -1,6 +1,6 @@
 ---
 title: "del"
-weight: 323
+weight: 326
 ---
 
 Delete a member or method from an existing [enumerator type](../../../data-types/enum).

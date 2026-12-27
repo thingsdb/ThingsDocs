@@ -1,6 +1,6 @@
 ---
 title: "err"
-weight: 257
+weight: 260
 ---
 
 Returns an [error](../../data-types/error).

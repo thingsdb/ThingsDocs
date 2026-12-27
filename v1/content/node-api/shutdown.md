@@ -1,6 +1,6 @@
 ---
 title: "shutdown"
-weight: 387
+weight: 390
 ---
 
 Shutdown the node in the selected scope. This is a clean shutdown, allowing all other nodes (and clients) to disconnect.

@@ -1,6 +1,6 @@
 ---
 title: "set_password"
-weight: 423
+weight: 426
 ---
 
 Change a user's password. This function can also be used to remove an existing

@@ -1,6 +1,6 @@
 ---
 title: "is_datetime"
-weight: 273
+weight: 276
 ---
 
 This function determines whether the provided value is of

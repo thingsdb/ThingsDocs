@@ -1,6 +1,6 @@
 ---
 title: "is_timeval"
-weight: 297
+weight: 300
 ---
 
 This function determines whether the provided value is of
