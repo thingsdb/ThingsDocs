@@ -1,6 +1,6 @@
 ---
 title: "is_url"
-weight: 302
+weight: 305
 ---
 
 This function determines whether the provided value is of

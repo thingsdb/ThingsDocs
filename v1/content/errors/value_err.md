@@ -1,6 +1,6 @@
 ---
 title: "value_err"
-weight: 468
+weight: 471
 ---
 
 Returns an [error](../../data-types/error) when a given value has the correct type but contains invalid data.

@@ -260,6 +260,7 @@ collection-api
     err
     export
     float
+    fut
     future
     has_enum
     has_type
@@ -267,6 +268,8 @@ collection-api
     history_enabled
     import
     int
+    interface
+    interfaces
     is
         is_array
         is_ascii

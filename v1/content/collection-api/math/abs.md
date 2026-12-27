@@ -1,6 +1,6 @@
 ---
 title: "abs"
-weight: 310
+weight: 313
 ---
 
 Return the absolute value of a given number.

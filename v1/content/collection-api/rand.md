@@ -1,6 +1,6 @@
 ---
 title: "rand"
-weight: 347
+weight: 350
 ---
 
 Returns **pseudo-random** number between `0.0` and `1.0`.

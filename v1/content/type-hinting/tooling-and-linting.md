@@ -45,5 +45,5 @@ Pass initial variable types to `tilint -vars` as a JSON object mapping variable 
 ## Querying Interfaces for Type Hinting
 
 {{% notice tip %}}
-Use `interfaces(..)` to fetch interfaces for type hinting, and `interface(..)` to inspect a single interface (such as `str.lower` or `set_type`). See [interface](../collection-api/interface) and See [interfaces](../collection-api/interfaces) for full parameters and return shapes.
+Use `interfaces(..)` to fetch interfaces for type hinting, and `interface(..)` to inspect a single interface (such as `str.lower` or `set_type`). See [interface](../../collection-api/interface) and See [interfaces](../../collection-api/interfaces) for full parameters and return shapes.
 {{% /notice %}}

@@ -1,7 +1,12 @@
 ---
 title: "future"
-weight: 263
+weight: 264
 ---
+
+
+{{% notice warning %}}
+`future()` is **deprecated** and kept for backward compatibility. Use [fut()](../fut) to schedule deferred callbacks and split queries, and invoke modules directly by their module name instead of passing a module request to `future()`.
+{{% /notice %}}
 
 Returns a [future](../../data-types/future). It is *not* possible to assign or store a future in a `thing`, `dict`, `list`, or `tuple`; attempting to do so will raise a [type_err](../../errors/type_err).
 

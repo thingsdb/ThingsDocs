@@ -1,6 +1,6 @@
 ---
 title: "reset_counters"
-weight: 387
+weight: 390
 ---
 
 Resets the [counters](../../node-api/counters) for the ThingsDB node you are connected too.

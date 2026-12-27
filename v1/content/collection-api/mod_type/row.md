@@ -1,6 +1,6 @@
 ---
 title: "row"
-weight: 339
+weight: 342
 ---
 
 The `row` action configures or disables the *wrap-as-row* behavior for a specific type.

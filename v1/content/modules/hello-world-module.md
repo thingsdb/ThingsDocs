@@ -1,6 +1,6 @@
 ---
 title: "Hello World Module"
-weight: 444
+weight: 447
 ---
 
 In this section we will create and use a module to help you understand how a module can be used.

@@ -1,6 +1,6 @@
 ---
 title: "is_utf8"
-weight: 303
+weight: 306
 ---
 
 This function determines whether the provided value is of

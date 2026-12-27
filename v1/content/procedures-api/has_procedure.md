@@ -1,6 +1,6 @@
 ---
 title: "has_procedure"
-weight: 434
+weight: 437
 ---
 
 Determines if a procedure exists in the current scope.

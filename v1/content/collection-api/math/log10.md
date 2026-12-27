@@ -1,6 +1,6 @@
 ---
 title: "log10"
-weight: 315
+weight: 318
 ---
 
 Return the base 10 logarithm of a given number.

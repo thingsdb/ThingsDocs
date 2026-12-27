@@ -1,6 +1,6 @@
 ---
 title: "type_err"
-weight: 467
+weight: 470
 ---
 
 Returns an [error](../../data-types/error) when a given value is of the incorrect type.

@@ -1,6 +1,6 @@
 ---
 title: "is_thing"
-weight: 298
+weight: 301
 ---
 
 This function determines whether the provided value is a [thing](../../../data-types/thing) or not.

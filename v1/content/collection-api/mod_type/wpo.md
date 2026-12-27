@@ -1,6 +1,6 @@
 ---
 title: "wpo"
-weight: 340
+weight: 343
 ---
 
 Enable or disable *wrap-only* mode for an existing [Type](../../../overview/type).

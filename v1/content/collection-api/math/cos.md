@@ -1,6 +1,6 @@
 ---
 title: "cos"
-weight: 312
+weight: 315
 ---
 
 Return the cosine of a given number. The value passed in this function should be in radians.

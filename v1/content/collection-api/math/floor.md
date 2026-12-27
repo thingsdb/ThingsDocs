@@ -1,6 +1,6 @@
 ---
 title: "floor"
-weight: 314
+weight: 317
 ---
 
 Return the floor of a given number. This is the largest integer <= the given number.

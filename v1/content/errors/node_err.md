@@ -1,6 +1,6 @@
 ---
 title: "node_err"
-weight: 462
+weight: 465
 ---
 
 Returns an [error](../../data-types/error) when a node was not able to handle the request.

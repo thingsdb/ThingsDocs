@@ -1,6 +1,6 @@
 ---
 title: "set_enum"
-weight: 358
+weight: 361
 ---
 
 Creates a new [enumerator type](../../data-types/enum).

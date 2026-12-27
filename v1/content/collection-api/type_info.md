@@ -1,6 +1,6 @@
 ---
 title: "type_info"
-weight: 373
+weight: 376
 ---
 
 Returns information about a given [Type](../../overview/type).

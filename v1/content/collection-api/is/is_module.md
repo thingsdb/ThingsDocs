@@ -1,6 +1,6 @@
 ---
 title: "is_module"
-weight: 286
+weight: 289
 ---
 
 This function determines whether the provided value is a [module](../../../modules) value or not.

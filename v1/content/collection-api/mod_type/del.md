@@ -1,6 +1,6 @@
 ---
 title: "del"
-weight: 332
+weight: 335
 ---
 
 Deletes a property or method from an existing [Type](../../../overview/type).

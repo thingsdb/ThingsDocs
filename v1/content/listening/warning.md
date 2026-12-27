@@ -1,6 +1,6 @@
 ---
 title: "warning"
-weight: 453
+weight: 456
 ---
 
 ThingsDB might send a warning events to a client. The `warn_code` can be used
