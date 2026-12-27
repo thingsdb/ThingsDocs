@@ -12,7 +12,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.get: |name: str, alt?: any| -> (T | any)
+thing.get: |name: str, alt?: any| -> (any)
 ```
 
 ### Arguments

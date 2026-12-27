@@ -12,7 +12,7 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-typed.to_thing: || -> (thing)
+typed.to_thing: || -> (nil)
 ```
 
 ### Arguments

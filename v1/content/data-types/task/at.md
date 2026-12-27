@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-task.at: || -> (timeval | nil)
+task.at: || -> (datetime | nil)
 ```
 
 ### Arguments
