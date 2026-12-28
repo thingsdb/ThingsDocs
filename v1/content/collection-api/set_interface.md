@@ -31,6 +31,10 @@ The value `nil`.
 > Update a procedure's interface:
 
 ```thingsdb,json_response
+// Suppose a procedure greet
+new_procedure('greet', |name| `Hi {name}!`);
+
+// Update it's signature
 set_interface('greet', '|name: str| -> (str)');
 ```
 
@@ -42,7 +46,7 @@ null
 
 > Update a type method or enum method interface:
 
-```thingsdb,should_pass
+```thingsdb,syntax_only
 set_interface('Person.label', '|this: Person| -> (str)');
 set_interface('Color.tag', '|m: Color| -> (str)');
 ```
