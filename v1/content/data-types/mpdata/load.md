@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-mpdata.load: || -> (any)
+mpdata.load: || -> (nil | int | bool | float | str | bytes | thing | list)
 ```
 
 ### Arguments

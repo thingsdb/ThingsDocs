@@ -11,7 +11,7 @@ For a more advanced example using [wrap()](..) and [unwrap()](../../wtype/unwrap
 ### Function
 
 ```thingsdb
-thing.wrap: |type?: str| -> (thing)
+thing.wrap: |type?: str| -> (wrap<self:typed>)
 ```
 
 ### Arguments

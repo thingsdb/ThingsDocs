@@ -10,7 +10,7 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.restrict: |type: (str | nil)| -> (thing)
+thing.restrict: |type: (str | nil)| -> (self)
 ```
 
 ### Arguments

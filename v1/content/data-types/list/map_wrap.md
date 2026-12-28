@@ -18,7 +18,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list.map_wrap: |type?: str| -> (list<typed>)
+list.map_wrap: |type?: str| -> (list<wrap<T:typed>>)
 ```
 
 ### Arguments

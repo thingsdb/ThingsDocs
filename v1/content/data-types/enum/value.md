@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-member.value: || -> (any)
+member.value: || -> (int | float | str | bytes | thing | typed)
 ```
 
 ### Arguments
