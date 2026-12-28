@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`base64_encode(string)`
+```thingsdb
+base64_encode: |string: (str | bytes)| -> (str)
+```
 
 ### Arguments
 

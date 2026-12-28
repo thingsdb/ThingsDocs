@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`sin(number)`
+```thingsdb
+sin: |number: (int | float)| -> (float)
+```
 
 ### Arguments
 

@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`type_all(type)`
+```thingsdb
+type_all: |type: str| -> (set<typed>)
+```
 
 ### Arguments
 

@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`floor(number)`
+```thingsdb
+floor: |number: (int | float)| -> (int)
+```
 
 ### Arguments
 

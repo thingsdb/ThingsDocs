@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`bytes(value)`
+```thingsdb
+bytes: |value?: (str | bytes | mpdata | uuid | enum)| -> (bytes)
+```
 
 ### Arguments
 

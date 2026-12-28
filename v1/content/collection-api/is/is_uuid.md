@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_uuid(value)`
+```thingsdb
+is_uuid: |value: any| -> (bool)
+```
 
 ### Arguments
 

@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`round(number, places)`
+```thingsdb
+round: |number: (int | float), places?: int| -> (int | float)
+```
 
 ### Arguments
 

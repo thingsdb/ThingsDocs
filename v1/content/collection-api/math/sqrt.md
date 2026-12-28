@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`sqrt(number)`
+```thingsdb
+sqrt: |number: (int | float)| -> (float)
+```
 
 ### Arguments
 

@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_array(value)`
+```thingsdb
+is_array: |value: any| -> (bool)
+```
 
 ### Arguments
 

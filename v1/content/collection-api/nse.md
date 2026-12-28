@@ -32,7 +32,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`nse([statement])`
+```thingsdb
+nse: |statement?: any| -> (any)
+```
 
 ### Arguments
 

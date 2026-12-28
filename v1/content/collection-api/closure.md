@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`closure(value)`
+```thingsdb
+closure: |value?: str| -> (closure)
+```
 
 ### Arguments
 

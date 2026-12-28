@@ -17,7 +17,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`regex(pattern, [flags])`
+```thingsdb
+regex: |pattern: str, flags?: str| -> (regex)
+```
 
 ### Arguments
 

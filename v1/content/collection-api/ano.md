@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`ano(value)`
+```thingsdb
+ano: |value: (thing | typed)| -> (anonymous)
+```
 
 ### Arguments
 

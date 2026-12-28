@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_ascii(value)`
+```thingsdb
+is_ascii: |value: any| -> (bool)
+```
 
 ### Arguments
 

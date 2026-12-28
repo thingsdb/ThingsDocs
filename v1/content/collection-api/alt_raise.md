@@ -38,7 +38,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`alt_raise(statement, code, [message])`
+```thingsdb
+alt_raise: |statement: any, code: int, message?: str| -> (any)
+```
 
 ### Arguments
 

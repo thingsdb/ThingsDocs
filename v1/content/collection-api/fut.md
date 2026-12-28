@@ -13,7 +13,9 @@ Like [future()](../future), a `fut()` callback gets its own *change-Id* when a m
 
 ### Function
 
-`fut(callback, [args])`
+```thingsdb
+fut: |callback: closure, args?: list| -> (future)
+```
 
 ### Arguments
 

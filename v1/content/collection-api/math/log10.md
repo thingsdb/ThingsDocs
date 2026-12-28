@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`log10(number)`
+```thingsdb
+log10: |number: (int | float)| -> (float)
+```
 
 ### Arguments
 

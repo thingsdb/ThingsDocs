@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_time_zone(value)`
+```thingsdb
+is_time_zone: |value: any| -> (bool)
+```
 
 ### Arguments
 

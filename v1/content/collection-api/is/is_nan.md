@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_nan(value)`
+```thingsdb
+is_nan: |value: any| -> (bool)
+```
 
 ### Arguments
 

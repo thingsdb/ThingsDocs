@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`json_dump(value, [options])`
+```thingsdb
+json_dump: |value: any, options?: {deep?: int, flags?: int, beautify?: bool}| -> (str)
+```
 
 ### Arguments
 

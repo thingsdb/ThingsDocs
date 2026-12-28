@@ -16,7 +16,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`new_type(type, [flags])`
+```thingsdb
+new_type: |type: str, flags?: int| -> (str)
+```
 
 ### Arguments
 

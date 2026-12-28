@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`raise([error])`
+```thingsdb
+raise: |value?: (error | str)| -> (error)
+```
 
 ### Arguments
 

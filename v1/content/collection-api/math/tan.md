@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`tan(number)`
+```thingsdb
+tan: |number: (int | float)| -> (float)
+```
 
 ### Arguments
 

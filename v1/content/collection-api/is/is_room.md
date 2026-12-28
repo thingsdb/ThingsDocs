@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_room(value)`
+```thingsdb
+is_room: |value: any| -> (bool)
+```
 
 ### Arguments
 

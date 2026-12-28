@@ -3,13 +3,15 @@ title: "is_mpdata"
 weight: 290
 ---
 
-This function determines whether the provided value is of type [mpdata](../../../data-types/) or not.
+This function determines whether the provided value is of type [mpdata](../../../data-types/mpdata) or not.
 
 This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_mpdata(value)`
+```thingsdb
+is_mpdata: |value: any| -> (bool)
+```
 
 ### Arguments
 

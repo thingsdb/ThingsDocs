@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`has_enum(enum)`
+```thingsdb
+has_enum: |enum: str| -> (bool)
+```
 
 ### Arguments
 

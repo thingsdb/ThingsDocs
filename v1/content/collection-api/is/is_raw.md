@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_raw(value)`
+```thingsdb
+is_raw: |value: any| -> (bool)
+```
 
 ### Arguments
 

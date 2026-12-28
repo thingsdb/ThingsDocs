@@ -16,7 +16,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`float(value)`
+```thingsdb
+float: |value?: (int | float | bool | datetime | timeval | str | error | enum)| -> (float)
+```
 
 ### Arguments
 

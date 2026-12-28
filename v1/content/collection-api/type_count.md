@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`type_count(type)`
+```thingsdb
+type_count: |type: str| -> (int)
+```
 
 ### Arguments
 

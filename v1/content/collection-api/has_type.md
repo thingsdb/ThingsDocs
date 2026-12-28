@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`has_type(type)`
+```thingsdb
+has_type: |type: str| -> (bool)
+```
 
 ### Arguments
 

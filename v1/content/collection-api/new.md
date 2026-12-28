@@ -20,7 +20,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`new(type, [value])`
+```thingsdb
+new: |type: str, value?: (thing | typed)| -> (typed)
+```
 
 ### Arguments
 

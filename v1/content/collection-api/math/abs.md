@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`abs(number)`
+```thingsdb
+abs: |number: (int | float)| -> (int | float)
+```
 
 ### Arguments
 

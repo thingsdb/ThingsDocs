@@ -9,14 +9,16 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`assert(expression, type(s), [error_msg])`
+```thingsdb
+type_assert: |expression: any, types: (str | list<str>), error_msg?: str| -> (nil)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
 expression | any (required) | The result of this expression will be *type tested*.
-type(s) | str/list (required) | Type name *or* list with type names to check.
+types | str/list (required) | Type name *or* list with type names to check.
 error_msg | str (optional) | Custom error message.
 
 ### Return value

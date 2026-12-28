@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`time_zones_info()`
+```thingsdb
+time_zones_info: || -> (list<str>)
+```
 
 ### Arguments
 

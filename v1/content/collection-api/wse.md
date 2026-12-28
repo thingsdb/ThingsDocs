@@ -18,7 +18,9 @@ This function generates a [change](../../overview/changes).
 
 ### Function
 
-`wse([statement])`
+```thingsdb
+wse: |statement?: any| -> (any)
+```
 
 ### Arguments
 

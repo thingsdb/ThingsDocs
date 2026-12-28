@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_future(value)`
+```thingsdb
+is_future: |value: any| -> (bool)
+```
 
 ### Arguments
 

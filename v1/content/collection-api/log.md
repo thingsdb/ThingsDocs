@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`log(value)`
+```thingsdb
+log: |value: any| -> (nil)
+```
 
 ### Arguments
 

@@ -20,7 +20,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`del_type(type)`
+```thingsdb
+del_type: |type: str| -> (nil)
+```
 
 ### Arguments
 

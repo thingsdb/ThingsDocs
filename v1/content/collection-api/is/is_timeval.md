@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_timeval(value)`
+```thingsdb
+is_timeval: |value: any| -> (bool)
+```
 
 ### Arguments
 

@@ -17,7 +17,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`refs(value)`
+```thingsdb
+refs: |value: any| -> (int)
+```
 
 ### Arguments
 

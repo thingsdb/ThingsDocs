@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_utf8(value)`
+```thingsdb
+is_utf8: |value: any| -> (bool)
+```
 
 ### Arguments
 

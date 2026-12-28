@@ -18,7 +18,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`commit(message)`
+```thingsdb
+commit: |message: str| -> (nil)
+```
 
 ### Arguments
 

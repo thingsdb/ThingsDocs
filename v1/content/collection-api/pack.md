@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`pack(value)`
+```thingsdb
+pack: |value: any| -> (mpdata)
+```
 
 ### Arguments
 

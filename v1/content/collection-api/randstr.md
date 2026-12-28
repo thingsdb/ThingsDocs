@@ -17,14 +17,16 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`randstr(length, [character-set])`
+```thingsdb
+randstr: |length: int, character_set?: str| -> (str)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
 `length` | int (required) | Length of the output string.
-`character-set` | str (optional) | Custom character set, used to generate the output string.
+`character_set` | str (optional) | Custom character set, used to generate the output string.
 
 ### Return value
 

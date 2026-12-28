@@ -13,7 +13,9 @@ This function generates a [change](../../overview/changes).
 
 ### Function
 
-`import(data, [options])`
+```thingsdb
+import: |data: bytes, options?: {import_tasks?: bool}| -> (nil)
+```
 
 ### Arguments
 

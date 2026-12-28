@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`cos(number)`
+```thingsdb
+cos: |number: (int | float)| -> (float)
+```
 
 ### Arguments
 

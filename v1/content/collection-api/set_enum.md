@@ -13,7 +13,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`set_enum(enum, members)`
+```thingsdb
+set_enum: |enum: str, members: (thing | typed)| -> (nil)
+```
 
 ### Arguments
 

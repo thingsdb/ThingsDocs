@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`assert(expression, [error_msg])`
+```thingsdb
+assert: |expression: any, error_msg?: str| -> (nil)
+```
 
 ### Arguments
 

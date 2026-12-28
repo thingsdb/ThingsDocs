@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_datetime(value)`
+```thingsdb
+is_datetime: |value: any| -> (bool)
+```
 
 ### Arguments
 

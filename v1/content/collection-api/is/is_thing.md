@@ -13,7 +13,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_thing(value)`
+```thingsdb
+is_thing: |value: any| -> (bool)
+```
 
 ### Arguments
 

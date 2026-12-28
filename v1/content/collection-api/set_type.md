@@ -13,7 +13,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`set_type(type, value, [flags])`
+```thingsdb
+set_type: |type: str, value: (thing | typed), flags?: int| -> (nil)
+```
 
 ### Arguments
 

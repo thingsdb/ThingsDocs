@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`pow(x, y)`
+```thingsdb
+pow: |x: (int | float), y: (int | float)| -> (float)
+```
 
 ### Arguments
 

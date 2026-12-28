@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`enum(enum, [value])`
+```thingsdb
+enum: |enum: str, value?: (int | float | str | bytes | thing | typed)| -> (enum)
+```
 
 ### Arguments
 

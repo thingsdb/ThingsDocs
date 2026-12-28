@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_closure(value)`
+```thingsdb
+is_closure: |value: any| -> (bool)
+```
 
 ### Arguments
 

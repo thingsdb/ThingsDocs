@@ -13,7 +13,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`set_interface(target, interface)`
+```thingsdb
+set_interface: |target: str, interface: str| -> (nil)
+```
 
 ### Arguments
 

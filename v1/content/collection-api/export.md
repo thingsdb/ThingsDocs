@@ -17,7 +17,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`export([options])`
+```thingsdb
+export: |options?: {dump?: bool}| -> (str | bytes)
+```
 
 ### Arguments
 
@@ -33,7 +35,7 @@ Option | Type | Description
 
 ### Return value
 
-The export as `str` or `bytes`, depengin on dump.
+The export as `str` or `bytes`, depending on dump.
 
 ### Example
 

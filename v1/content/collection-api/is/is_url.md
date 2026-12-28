@@ -10,7 +10,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`is_url(value)`
+```thingsdb
+is_url: |value: any| -> (bool)
+```
 
 ### Arguments
 

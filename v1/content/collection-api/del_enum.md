@@ -12,7 +12,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`del_enum(enum)`
+```thingsdb
+del_enum: |enum: str| -> (nil)
+```
 
 ### Arguments
 

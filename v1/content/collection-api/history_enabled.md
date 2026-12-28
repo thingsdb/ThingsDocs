@@ -14,7 +14,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`history_enabled([scope])`
+```thingsdb
+history_enabled: |scope?: str| -> (bool)
+```
 
 ### Arguments
 

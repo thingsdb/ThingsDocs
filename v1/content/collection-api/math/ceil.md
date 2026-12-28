@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`ceil(number)`
+```thingsdb
+ceil: |number: (int | float)| -> (int)
+```
 
 ### Arguments
 

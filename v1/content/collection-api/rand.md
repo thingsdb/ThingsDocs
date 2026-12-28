@@ -14,7 +14,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`rand()`
+```thingsdb
+rand: || -> (float)
+```
 
 ### Arguments
 

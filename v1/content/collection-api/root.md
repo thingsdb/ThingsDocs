@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`root()`
+```thingsdb
+root: || -> (thing | typed | nil)
+```
 
 ### Arguments
 

@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../../overview/changes).
 
 ### Function
 
-`exp(number)`
+```thingsdb
+exp: |number: (int | float)| -> (float)
+```
 
 ### Arguments
 

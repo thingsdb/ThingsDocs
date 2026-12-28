@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`type(value)`
+```thingsdb
+type: |value: any| -> (str)
+```
 
 ### Arguments
 

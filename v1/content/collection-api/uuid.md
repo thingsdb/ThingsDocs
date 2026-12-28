@@ -11,7 +11,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`uuid([value])`
+```thingsdb
+uuid: |value?: (bytes | str)| -> (uuid)
+```
 
 ### Arguments
 

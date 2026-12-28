@@ -18,7 +18,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`randint(start, end)`
+```thingsdb
+randint: |start: int, end: int| -> (int)
+```
 
 ### Arguments
 

@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`json_load(string)`
+```thingsdb
+json_load: |string: str| -> (nil | int | bool | float | str | thing | list)
+```
 
 ### Arguments
 
