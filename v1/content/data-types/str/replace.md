@@ -13,7 +13,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-str.replace: |old: str, new: str, number?: int| -> (str)
+str.replace: |old: (str | regex), new: (str | closure), number?: int| -> (str)
 ```
 
 ### Arguments

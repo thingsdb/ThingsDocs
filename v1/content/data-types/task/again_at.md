@@ -14,14 +14,14 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-task.again_at: |start: datetime| -> (nil)
+task.again_at: |start: (datetime | timeval)| -> (nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-`start` | `datetime` (required) | Date/time when the task should start again.
+`start` | datetime/timeval (required) | Date/time when the task should start again.
 
 ### Return value
 

@@ -14,7 +14,7 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-task.again_in: |unit: str, num: int| -> (nil)
+task.again_in: |unit: ('years' | 'months' | 'weeks' | 'days' | 'hours' | 'minutes' | 'seconds'), num: int| -> (nil)
 ```
 
 ### Arguments

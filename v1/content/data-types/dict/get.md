@@ -12,14 +12,14 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-dict.get: |key: (uuid | int | str), alt?: any| -> (any)
+dict.get: |key: (int | str | uuid), alt?: any| -> (any)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-key | uuid/int/str (required) | The key where to return the value for.
+key | int/str/uuid (required) | The key where to return the value for.
 alt | any (optional) | Optional return value.
 
 ### Return value

@@ -14,7 +14,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.search: |needle: thing, options?: thing| -> (list<{
+thing.search: |needle: (thing | typed), options?: {deep?: int, limit?: int}| -> (list<{
     parent: (thing | typed),
     parent_type: str,
     key: str,

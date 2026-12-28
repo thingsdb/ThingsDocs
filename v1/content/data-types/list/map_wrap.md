@@ -18,14 +18,14 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list.map_wrap: |type?: str| -> (list<wrap<T:typed>>)
+list.map_wrap: |type?: (str | anonymous)| -> (list<wrap<T:typed>>)
 ```
 
 ### Arguments
 
 Argument | Arguments     | Description
 -------- | ------------- | -----------
-Type     | str (optional)| Type's name to wrap the thing with. If not given, the thing will be wrapped with its own type.
+Type     | str/anonymous (optional)| Type's name or [anonumous](../../anomyous) type to wrap the thing with. If not given, the thing will be wrapped with its own type.
 
 ### Return value
 

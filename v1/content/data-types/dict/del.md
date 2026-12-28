@@ -10,14 +10,14 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-dict.del: |key: (str | int | uuid)| -> (any)
+dict.del: |key: (int | str | uuid)| -> (any)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-key | str/int/uuid (required) | Key for the item to delete.
+key | int/str/uuid (required) | Key for the item to delete.
 
 ### Return value
 

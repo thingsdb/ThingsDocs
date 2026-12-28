@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list<T>.sort: |callback: closure, reverse?: bool| -> (list<T>)
+list<T>.sort: |callback?: closure, reverse?: bool| -> (list<T>)
 ```
 
 ### Arguments

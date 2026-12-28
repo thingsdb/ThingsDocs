@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list.count: |any?: any| -> (int)
+list.count: |any: any| -> (int)
 ```
 
 ### Arguments
@@ -21,7 +21,7 @@ any | any | Element to count
 
 ### Return value
 
-An `int` representing the number of times the values appears in a list.
+An `int` representing the number of times the value appears in a list.
 
 ### Example
 

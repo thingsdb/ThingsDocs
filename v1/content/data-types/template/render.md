@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes), unless 
 ### Function
 
 ```thingsdb
-template.render: |context?: thing| -> (str)
+template.render: |context?: (thing | typed)| -> (str)
 ```
 
 ### Arguments

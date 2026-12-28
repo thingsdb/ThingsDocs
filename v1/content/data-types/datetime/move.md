@@ -16,7 +16,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-datetime.move: |unit: str, num: int| -> (datetime)
+datetime.move: |unit: ('years' | 'months' | 'weeks' | 'days' | 'hours' | 'minutes' | 'seconds'), num: int| -> (datetime)
 ```
 
 ### Arguments

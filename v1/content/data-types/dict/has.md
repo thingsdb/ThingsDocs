@@ -10,14 +10,14 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-dict.has: |key: (uuid | int | str)| -> (bool)
+dict.has: |key: (int | str | uuid)| -> (bool)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-key | uuid/int/str (required) | Key to check.
+key | int/str/uuid (required) | Key to check.
 
 ### Return value
 

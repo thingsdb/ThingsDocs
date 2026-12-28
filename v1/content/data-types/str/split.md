@@ -10,7 +10,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-str.split: |separator?: str, limit?: int| -> (list<str>)
+str.split: |separator?: (str | regex), limit?: int| -> (list<str>)
 ```
 
 ### Arguments

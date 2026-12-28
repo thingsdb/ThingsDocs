@@ -11,7 +11,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-datetime.replace: |values: (thing | typed)| -> (datetime)
+datetime.replace: |values: {year?: int, month?: int, day?: int, hour?: int, minute?: int, second?: int}| -> (datetime)
 ```
 
 ### Arguments

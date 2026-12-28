@@ -11,7 +11,7 @@ This function generates a [change](../../../overview/changes) *(except when call
 ### Function
 
 ```thingsdb
-list<T>.splice: |start: int, delete_count?: int, item: T...| -> (list<T>)
+list<T>.splice: |start: int, delete_count?: int, item?: T...| -> (list<T>)
 ```
 
 ### Arguments
