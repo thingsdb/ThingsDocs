@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`cancelled_err([message])`
+```thingsdb
+cancelled_err: |message?: str| -> (error)
+```
 
 ### Arguments
 

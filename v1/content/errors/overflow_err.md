@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`overflow_err([message])`
+```thingsdb
+overflow_err: |message?: str| -> (error)
+```
 
 ### Arguments
 

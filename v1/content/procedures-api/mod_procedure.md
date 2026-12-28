@@ -9,7 +9,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`mod_procedure(name, closure)`
+```thingsdb
+mod_procedure: |name: str, closure: closure| -> (nil)
+```
 
 ### Arguments
 
@@ -44,4 +46,3 @@ mod_procedure('add_one', |x| {
 ```json
 null
 ```
-

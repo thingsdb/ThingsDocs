@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`max_quota_err([message])`
+```thingsdb
+max_quota_err: |message?: str| -> (error)
+```
 
 ### Arguments
 

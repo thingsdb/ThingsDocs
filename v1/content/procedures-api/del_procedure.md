@@ -9,7 +9,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`del_procedure(procedure)`
+```thingsdb
+del_procedure: |procedure: str| -> (nil)
+```
 
 ### Arguments
 

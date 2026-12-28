@@ -11,7 +11,16 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`procedures_info()`
+```thingsdb
+procedures_info: || -> (list<mpdata<{
+    arguments: list<str>,
+    created_at: int,
+    definition: str,
+    doc: str,
+    name: str,
+    with_side_effects: bool
+}>>)
+```
 
 ### Arguments
 

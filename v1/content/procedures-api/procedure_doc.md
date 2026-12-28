@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`procedure_doc(procedure)`
+```thingsdb
+procedure_doc: |procedure: str| -> (str)
+```
 
 ### Arguments
 

@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`auth_err([message])`
+```thingsdb
+auth_err: |message?: str| -> (error)
+```
 
 ### Arguments
 

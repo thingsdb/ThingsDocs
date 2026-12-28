@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`num_arguments_err([message])`
+```thingsdb
+num_arguments_err: |message?: str| -> (error)
+```
 
 ### Arguments
 

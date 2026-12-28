@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`lookup_err([message])`
+```thingsdb
+lookup_err: |message?: str| -> (error)
+```
 
 ### Arguments
 

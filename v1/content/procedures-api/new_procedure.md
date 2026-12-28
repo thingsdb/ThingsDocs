@@ -10,7 +10,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`new_procedure(name, closure)`
+```thingsdb
+new_procedure: |name: str, closure: closure| -> (str)
+```
 
 ### Arguments
 

@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`has_procedure(procedure)`
+```thingsdb
+has_procedure: |procedure: str| -> (bool)
+```
 
 ### Arguments
 

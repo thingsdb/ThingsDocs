@@ -11,8 +11,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`run(procedure, ...args)`
-
+```thingsdb
+run: |procedure: str, args?: any...| -> (any)
+```
 
 ### Arguments
 

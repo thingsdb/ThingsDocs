@@ -9,7 +9,9 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 ### Function
 
-`rename_procedure(current_name, new_name)`
+```thingsdb
+rename_procedure: |current_name: str, new_name: str| -> (nil)
+```
 
 ### Arguments
 

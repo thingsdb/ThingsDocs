@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`forbidden_err([message])`
+```thingsdb
+forbidden_err: |message?: str| -> (error)
+```
 
 ### Arguments
 
