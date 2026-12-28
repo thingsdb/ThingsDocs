@@ -1,6 +1,6 @@
 ---
 title: "operation_err"
-weight: 467
+weight: 468
 ---
 
 Returns an [error](../../data-types/error) when an operation is not valid within the current context.

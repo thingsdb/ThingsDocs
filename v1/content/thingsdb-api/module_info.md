@@ -1,6 +1,6 @@
 ---
 title: "module_info"
-weight: 412
+weight: 413
 ---
 
 Returns information about a specific module.

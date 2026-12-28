@@ -1,6 +1,6 @@
 ---
 title: "modules_info"
-weight: 413
+weight: 414
 ---
 
 Returns module information about all modules in ThingsDB.

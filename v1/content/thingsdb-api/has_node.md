@@ -1,6 +1,6 @@
 ---
 title: "has_node"
-weight: 408
+weight: 409
 ---
 
 Determines if a node exists in ThingsDB.

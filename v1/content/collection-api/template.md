@@ -1,6 +1,6 @@
 ---
 title: "template"
-weight: 366
+weight: 367
 ---
 
 Returns a new [template](../../data-types/template) instance from a given string.

@@ -1,6 +1,6 @@
 ---
 title: "restore"
-weight: 423
+weight: 424
 ---
 
 Restore from a backup file created with the [new_backup](#../../node-api/new_backup) function.

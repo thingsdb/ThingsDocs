@@ -1,6 +1,6 @@
 ---
 title: "num_arguments_err"
-weight: 466
+weight: 467
 ---
 
 Returns an [error](../../data-types/error) when a wrong number of arguments is given.

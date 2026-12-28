@@ -359,6 +359,7 @@ collection-api
     root
     set
     set_enum
+    set_interface
     set_type
     str
     task
