@@ -33,12 +33,14 @@ Modules can be published using a [GitHub](https://github.com) repository. A modu
     },
     "exposes": {
         "ping": {
+            "signature": "|| -> (str)",
             "defaults": {
                 "message": "ping"
             },
             "argmap": []
         },
         "msg": {
+            "signature": "|message: str| -> (str)",
             "argmap": ["message"]
         }
     },
@@ -57,6 +59,9 @@ Defines the module manifest schema version used by ThingsDB:
 - **`schema: 1`** *(default)*: Backwards-compatible behavior. When a module future is returned directly as the result of a query (without `.then(...)` or `.fail(...)`), it resolves to an array `[result, ...args]` containing the module's return value followed by all arguments originally passed to the call.
 - **`schema: 2`**: When a module future is returned directly as the query result, the client receives **only the module's result** rather than `[result, ...args]` (which also avoids unnecessary buffer allocations). Note that `.then(...)` and `.fail(...)` callbacks still receive `(result, ...args)` as before.
 - **`schema: 3`**: Includes all behavior from `schema: 2` and adds support for the [`conf_hint`](#key-conf_hint-optional) key in `module.json`.
+- **`schema: 4`**: Includes all behavior from `schema: 3` and adds support for `ticode` module suggestios like datalenses.
+- **`schema: 5`**: Includes all behavior from `schema: 4` and adds support for `signature` to support type-hinting.
+
 
 > Note: Specifying an unsupported schema version will be rejected with an error indicating that a newer version of ThingsDB may be required.
 
