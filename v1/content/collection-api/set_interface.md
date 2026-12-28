@@ -19,7 +19,7 @@ This function generates a [change](../../overview/changes) and requires a call t
 
 Argument | Type | Description
 -------- | ---- | -----------
-target | str | Name of the target to update: a procedure name (`'my_proc'`), a type method (`'Type.method'`), or an own enum method (`'Enum.method'`).
+target | str | Name of the target to update: a procedure name (`'my_proc'`), a type method (`'Type.method'`), or an enum method (`'Enum.method'`).
 interface | str | Interface signature string (for example, `'|name: str| -> (str)'`).
 
 ### Return value
