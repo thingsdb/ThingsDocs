@@ -6,7 +6,7 @@ weight: 217
 Wrap a thing with a [Type](../../../overview/type) to filter out properties, while preserving the Id.
 A wrapped *thing* inherits the [methods](../../../overview/type/#methods) from the *type* it is wrapped with.
 
-For a more advanced example using [wrap()](..) and [unwrap()](../../wtype/unwrap) see [\<Type\>](../../wtype/#example).
+For a more advanced example using [wrap()](..) and [unwrap()](../../wrap/unwrap) see [\<Type\>](../../wrap/#example).
 
 ### Function
 
@@ -22,7 +22,7 @@ Type     | str/anonymous (optional)| Type's name or [anonumous](../../anomyous) 
 
 ### Return value
 
-A [wrapped](../../wtype) thing.
+A [wrapped](../../wrap) thing.
 
 ### Example
 

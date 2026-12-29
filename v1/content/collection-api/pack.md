@@ -5,7 +5,7 @@ weight: 348
 
 Converts a ThingsDB value into [mpdata](../../data-types/mpdata) (MessagePack data). If the given value is already of type `mpdata`, it is returned as-is.
 
-Normally, ThingsDB packs return values at the end of a query when writing the response to the client stream. Calling `pack(..)` performs this serialization immediately—evaluating any [wrapped](../../data-types/wtype) types and computed properties at the moment `pack(..)` is called. When `mpdata` is returned to a client, it is unpacked transparently (written directly to the MessagePack stream, or converted when JSON output is requested).
+Normally, ThingsDB packs return values at the end of a query when writing the response to the client stream. Calling `pack(..)` performs this serialization immediately—evaluating any [wrapped](../../data-types/wrap) types and computed properties at the moment `pack(..)` is called. When `mpdata` is returned to a client, it is unpacked transparently (written directly to the MessagePack stream, or converted when JSON output is requested).
 
 This function does *not* generate a [change](../../overview/changes).
 

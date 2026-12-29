@@ -220,7 +220,7 @@ data-types
     typed
         to_thing
     uuid
-    wtype
+    wrap
         copy
         dup
         id

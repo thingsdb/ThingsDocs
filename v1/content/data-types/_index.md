@@ -35,4 +35,4 @@ type | Description
 [tuple](./tuple) | Nested and immutable [list](./list).
 [typed](./typed) | Type are [things](./thing) with predefined properties.
 [uuid](./uuid) | Universally Unique Identifier (UUID) type.
-[&lt;Type&gt;](./wtype) | Wrapped thing by a [Type](../overview/type) or an [anonymous](../overview/type) type.
+[&lt;Type&gt;](./wrap) | Wrapped thing by a [Type](../overview/type) or an [anonymous](../overview/type) type.
