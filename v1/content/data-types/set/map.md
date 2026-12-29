@@ -26,6 +26,10 @@ callback: |thing?: T, id?: int| -> (any)
 
 ### Arguments
 
+Argument | Type               | Description
+-------- | ------------------ | ---------------------------------
+callback | closure (required) | Closure to execute on each value.
+
 Explanation of the *callback* argument:
 
 Iterable | Arguments   | Description

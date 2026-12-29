@@ -12,8 +12,14 @@ This function generates a [change](../../../overview/changes) *(except when call
 ### Function
 
 ```thingsdb
-set<T>.add: |thing: T...| -> (int)
+set.add: |thing: (thing | typed)...| -> (int)
 ```
+
+### Arguments
+
+Argument | Type               | Description
+-------- | ------------------ | ---------------------------------
+thing | thing... (required) | Thing(s) to add to the set.
 
 ### Return value
 
