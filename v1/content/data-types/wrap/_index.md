@@ -29,6 +29,7 @@ Function | Description
 ------ | -----------
 [copy](./copy) | Copy the *wrapped* thing to a new thing.
 [dup](./dup) | Duplicate the *wrapped* thing *as-is* and keep the wrap.
+[id](./id) | Returns the `id` of a *wrapped* thing or `nil` if the thing is not stored.
 [unwrap](./unwrap) | Unwrap to access the *wrapped* thing..
 
 ### Example 1
