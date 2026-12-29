@@ -10,14 +10,14 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.has: |name: str| -> (bool)
+thing.has: |property: str| -> (bool)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-name | str (required) | Name of the property to check.
+property | str (required) | Name of the property to check.
 
 ### Return value
 

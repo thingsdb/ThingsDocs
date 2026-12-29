@@ -19,7 +19,7 @@ list<T>.splice: |start: int, delete_count?: int, item?: T...| -> (list<T>)
 Argument | Type | Description
 -------- | ---- | -----------
 start | int (required) | Start index in the list. If it is negative, it will start that many items from the end of the list.
-delete_count | int (optional) | Number of item to remove from the`start` of the list. If `<= 0`, no items will be removed.
+delete_count | int (optional) | Number of items to remove from the`start` of the list. If `<= 0`, no items will be removed.
 item1, item2, ..., itemX | any (optional) | Items to add, beginning from the `start`of the list.
 
 ### Return value

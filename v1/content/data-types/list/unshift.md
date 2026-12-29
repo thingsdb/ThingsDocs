@@ -13,6 +13,12 @@ This function generates a [change](../../../overview/changes) *(except when call
 list<T>.unshift: |item: T...| -> (int)
 ```
 
+### Arguments
+
+Argument | Type | Description
+-------- | ---- | -----------
+`item` | `any...` | Item(s) to add to the list.
+
 ### Return value
 
 Returns the new length of the list.

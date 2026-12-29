@@ -14,7 +14,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-wrap.dup: |deep?: int| -> (thing)
+wrap.dup: |deep?: int| -> (thing | typed)
 ```
 
 ### Arguments

@@ -16,7 +16,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.dup: |deep?: int| -> (self)
+thing.dup: |deep?: int| -> (thing)
 ```
 
 ### Arguments

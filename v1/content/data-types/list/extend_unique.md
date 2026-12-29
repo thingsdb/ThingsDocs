@@ -16,14 +16,14 @@ This function generates a [change](../../../overview/changes) *(except when call
 ### Function
 
 ```thingsdb
-list.extend_unique: |list: (list | tuple)| -> (int)
+list<T>.extend_unique: |source: (list<T> | tuple<T>)| -> (int)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-list | list/tuple | The `list` or `tuple` to extend the `list` with.
+source | list/tuple | The `list` or `tuple` to extend the `list` with.
 
 ### Return value
 

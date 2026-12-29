@@ -12,14 +12,14 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.get: |name: str, alt?: any| -> (any)
+thing.get: |property: str, alt?: any| -> (any)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-name | str (required) | Name of the property where to return the value for.
+property | str (required) | Name of the property where to return the value for.
 alt | any (optional) | Optional return value.
 
 ### Return value

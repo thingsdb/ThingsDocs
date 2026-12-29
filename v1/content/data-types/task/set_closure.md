@@ -11,14 +11,14 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-task.set_closure: |code: closure| -> (nil)
+task.set_closure: |closure: closure| -> (nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-code | closure (required) | New closure to attach to the task.
+closure | closure (required) | New closure to attach to the task.
 
 ### Return value
 

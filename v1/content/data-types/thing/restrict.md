@@ -10,14 +10,14 @@ This function generates a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-thing.restrict: |type: (str | nil)| -> (self)
+thing.restrict: |restriction: (str | nil)| -> (self)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-type | str/nil (required) | Restriction to set on the thing or `nil` to remove a restriction.
+restriction | str/nil (required) | Restriction to set on the thing or `nil` to remove a restriction.
 
 ### Return value
 

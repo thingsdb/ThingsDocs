@@ -12,7 +12,7 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-set.dup: |deep?: int| -> (set)
+set<T>.dup: |deep?: int| -> (set<T>)
 ```
 
 ### Arguments

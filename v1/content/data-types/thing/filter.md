@@ -21,9 +21,9 @@ callback: |name?: str, value?: any| -> (bool)
 
 ### Arguments
 
-| Argument | Type               | Description                       |
-| -------- | ------------------ | --------------------------------- |
-| callback | closure (required) | Closure to execute on each value. |
+Argument | Type               | Description
+-------- | ------------------ | ---------------------------------
+callback | closure (required) | Closure to execute on each value.
 
 Explanation of the *callback* argument:
 

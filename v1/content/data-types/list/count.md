@@ -10,14 +10,14 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list.count: |any: any| -> (int)
+list.count: |item: any| -> (int)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-any | any | Element to count
+item | any | Element to count
 
 ### Return value
 

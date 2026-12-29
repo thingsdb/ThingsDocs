@@ -21,9 +21,9 @@ callback: |key?: K, value?: V| -> (bool)
 
 ### Arguments
 
-| Argument | Type               | Description                       |
-| -------- | ------------------ | --------------------------------- |
-| callback | closure (required) | Closure to execute on each key/value pair. |
+Argument | Type               | Description
+-------- | ------------------ | ---------------------------------
+callback | closure (required) | Closure to execute on each key/value pair.
 
 Explanation of the *callback* argument:
 

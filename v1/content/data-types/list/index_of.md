@@ -11,14 +11,14 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-list.index_of: |value: any| -> (int | nil)
+list.index_of: |item: any| -> (int | nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-value | any | The value to find the index for.
+item | any | The value to find the index for.
 
 ### Return value
 
