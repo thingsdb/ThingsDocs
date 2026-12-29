@@ -41,7 +41,7 @@ loop.run_forever()
 ### Function
 
 ```thingsdb
-room.emit: |deep?: int, flags?: int, event: str, args?: any...| -> (nil)
+room.emit: |deep?: int, flags?: int, event: str, arg?: any...| -> (nil)
 ```
 
 ### Arguments
@@ -51,7 +51,7 @@ Argument | Type | Description
 deep | int (optional) | Specify how [deep](../../../collection-api/deep) the arguments must be send with the event. (defaults to the current *deep* value)
 flags | int (optional) | Specify which flags to use; see [return-flags](../../../overview/statements/#return-flags)
 event | str (required) | Event name to emit. *(name must have at least 1 and at most 255 characters)*
-... | any (optional) | Arguments send together with the event.
+arg | any... (optional) | Arguments send together with the event.
 
 
 ### Return value

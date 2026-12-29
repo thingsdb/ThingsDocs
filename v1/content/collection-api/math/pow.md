@@ -10,15 +10,15 @@ This function does *not* generate a [change](../../../overview/changes).
 ### Function
 
 ```thingsdb
-pow: |x: (int | float), y: (int | float)| -> (float)
+pow: |base: (int | float), power: (int | float)| -> (float)
 ```
 
 ### Arguments
 
 Argument | Type                 | Description
 -------- | -------------------- | ------------
-x        | int/float (required) | Base number
-y        | int/float (required) | Power number
+base     | int/float (required) | Base number
+power    | int/float (required) | Power number
 
 ### Return value
 

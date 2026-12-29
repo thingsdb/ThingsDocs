@@ -23,9 +23,9 @@ set.map_wrap: |type?: (str | anonymous)| -> (list<wrap<T:typed>>)
 
 ### Arguments
 
-Argument | Arguments     | Description
--------- | ------------- | -----------
-Type     | str/anonymous (optional)| Type's name or [anonumous](../../anomyous) type to wrap the thing with. If not given, the thing will be wrapped with its own type.
+Argument | Type | Description
+-------- | ---- | -----------
+type | str/anonymous (optional) | Type's name or [anonumous](../../anomyous) type to wrap the thing with. If not given, the thing will be wrapped with its own type.
 
 ### Return value
 

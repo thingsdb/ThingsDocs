@@ -33,9 +33,9 @@ int.of_type: |type: str| -> (typed)
 
 ### Arguments
 
-Argument | Arguments   | Description
--------- | ----------- | -----------
-Type     | str         | The type name of the instance.
+Argument | Type | Description
+-------- | ---- | -----------
+type | str | The type name of the instance.
 
 ### Return value
 

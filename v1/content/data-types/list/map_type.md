@@ -25,7 +25,7 @@ list.map_type: |type: str, ignore_errors?: bool| -> (list<typed>)
 
 Argument | Type | Description
 -------- | ---- | -----------
-Type | str | Convert the items in the list to this Type.
+type | str | Convert the items in the list to this Type.
 ignore_errors | bool *(optional)* | When set to `true`, items that cannot be found, are not of the given Type, or cannot be converted are skipped instead of raising an error. Defaults to `false`.
 
 ### Return value

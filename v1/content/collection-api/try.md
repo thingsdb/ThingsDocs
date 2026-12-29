@@ -15,14 +15,16 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`try(statement, [e0, e1, ..., eX])`
+```thingsdb
+try: |statement: any, catch?: error...| -> (any)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
 statement | any (required) | The statement to try.
-e0, e1, ..., eX | error (optional) | Only catch specific errors, if omitted, catch all errors.
+catch | error... (optional) | Only catch specific errors, if omitted, catch all errors.
 
 ### Return value
 

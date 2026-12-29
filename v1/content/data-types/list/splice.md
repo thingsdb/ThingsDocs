@@ -11,7 +11,7 @@ This function generates a [change](../../../overview/changes) *(except when call
 ### Function
 
 ```thingsdb
-list<T>.splice: |start: int, delete_count?: int, item?: T...| -> (list<T>)
+list<T>.splice: |start: int, delete?: int, item?: T...| -> (list<T>)
 ```
 
 ### Arguments
@@ -19,8 +19,8 @@ list<T>.splice: |start: int, delete_count?: int, item?: T...| -> (list<T>)
 Argument | Type | Description
 -------- | ---- | -----------
 start | int (required) | Start index in the list. If it is negative, it will start that many items from the end of the list.
-delete_count | int (optional) | Number of items to remove from the`start` of the list. If `<= 0`, no items will be removed.
-item1, item2, ..., itemX | any (optional) | Items to add, beginning from the `start`of the list.
+delete | int (optional) | Number of items to remove from the `start` of the list. If `<= 0`, no items will be removed.
+item | any... (optional) | Items to add, beginning from the `start` of the list.
 
 ### Return value
 
