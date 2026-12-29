@@ -10,14 +10,14 @@ This function generates a [change](../../overview/changes) and requires a call t
 ### Function
 
 ```thingsdb
-rename_enum: |current_name: str, new_name: str| -> (nil)
+rename_enum: |enum: str, new_name: str| -> (nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-`current_name` | str (required) | Current [enum](../../data-types/enum) type name.
+`enum` | str (required) | Current [enum](../../data-types/enum) type name.
 `new_name` | str (required) | New name for the [enum](../../data-types/enum) type.
 
 ### Return value

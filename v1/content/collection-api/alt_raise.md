@@ -39,7 +39,7 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-alt_raise: |statement: any, code: int, message?: str| -> (any)
+alt_raise: |statement: any, error_code: int, error_msg?: str| -> (any)
 ```
 
 ### Arguments
@@ -47,8 +47,8 @@ alt_raise: |statement: any, code: int, message?: str| -> (any)
 Argument | Type | Description
 -------- | ---- | -----------
 statement | any (required) | The statement to try.
-code | int (required) | Integer error code between `-127` and `-50`.
-message | str (optional) | Optional error message.
+error_code | int (required) | Integer error code between `-127` and `-50`.
+error_msg | str (optional) | Optional error message.
 
 ### Return value
 

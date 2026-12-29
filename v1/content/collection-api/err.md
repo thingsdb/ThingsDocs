@@ -10,15 +10,15 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-err: |code?: int, message?: str| -> (error)
+err: |error_code?: int, error_msg?: str| -> (error)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-code | int (optional) | Integer error code between -127 and -50, defaults to -100. See [error documentation](../../errors) for build-in errors.
-message | str (optional) | Optional error message.
+error_code | int (optional) | Integer error code between -127 and -50, defaults to -100. See [error documentation](../../errors) for build-in errors.
+error_msg | str (optional) | Optional error message.
 
 ### Return value
 

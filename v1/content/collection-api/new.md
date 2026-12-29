@@ -9,7 +9,7 @@ Creates a new typed thing of a defined [Type](../../overview/type).
 When possible it is preferred to use the syntax `MyType{...}` to create a thing of a certain Type. However, sometimes you need to create an thing dynamically with the Type's name as variable and then `new()` can be used. {{% /notice %}}
 
 {{% notice tip %}}
-Since ThingsDB **v0.9.2** the `value` argument is no longer required. If not given all properties will be set to their default values.
+Since ThingsDB **v0.9.2** the `init` argument is no longer required. If not given all properties will be set to their default values.
 {{% /notice %}}
 
 {{% notice tip %}}
@@ -21,7 +21,7 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-new: |type: str, value?: (thing | typed)| -> (typed)
+new: |type: str, init?: (thing | typed)| -> (typed)
 ```
 
 ### Arguments
@@ -29,7 +29,7 @@ new: |type: str, value?: (thing | typed)| -> (typed)
 Argument | Type | Description
 -------- | ---- | -----------
 type | str | The name of the Type that a thing must be made of.
-value | thing (optional) | Thing containing all the properties that must be added to the new thing of the given Type.
+init | thing (optional) | Thing containing all the properties that must be added to the new thing of the given Type.
 
 ### Return value
 

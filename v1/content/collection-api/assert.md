@@ -10,14 +10,14 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-assert: |expression: any, error_msg?: str| -> (nil)
+assert: |statement: any, error_msg?: str| -> (nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-expression | any (required) | The expression to evaluate.
+statement | any (required) | The expression to evaluate.
 error_msg | str (optional) | Custom error message.
 
 ### Return value

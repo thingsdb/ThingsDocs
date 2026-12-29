@@ -12,14 +12,14 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-base64_encode: |string: (str | bytes)| -> (str)
+base64_encode: |data: (str | bytes)| -> (str)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-string | str/bytes | The value to encode.
+data | str/bytes | The value to encode.
 
 ### Return value
 

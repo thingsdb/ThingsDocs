@@ -11,7 +11,22 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`enums_info()`
+```thingsdb
+enums_info: || -> (list<mpdata<{
+    created_at: int,
+    default: str,
+    enum_id: int,
+    members: list<[str, any]>,
+    methods: thing<{
+        arguments: list<str>,
+        definition: str,
+        doc: str,
+        with_side_effects: bool
+    }>,
+    modified_at: (int | nil),
+    name: str
+}>>)
+```
 
 ### Arguments
 

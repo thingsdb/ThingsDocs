@@ -10,14 +10,14 @@ This function generates a [change](../../overview/changes) and requires a call t
 ### Function
 
 ```thingsdb
-mod_procedure: |name: str, closure: closure| -> (nil)
+mod_procedure: |procedure: str, closure: closure| -> (nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-`name` | str (required) | Name of the procedure to modify.
+`procedure` | str (required) | Name of the procedure to modify.
 `closure` | closure (required) | Closure which will be attached to the procedure.
 
 ### Return value

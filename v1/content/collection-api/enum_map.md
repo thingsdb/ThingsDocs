@@ -9,7 +9,9 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`enum_map(enum)`
+```thingsdb
+enum_map: |enum: str| -> (thing<(int | float | str | bytes | thing | typed)>)
+```
 
 ### Arguments
 

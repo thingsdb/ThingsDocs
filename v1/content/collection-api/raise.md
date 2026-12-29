@@ -10,14 +10,14 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-raise: |value?: (error | str)| -> (error)
+raise: |err?: (error | str)| -> (error)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-value | error/str (optional) | The error to raise.
+err | error/str (optional) | The error to raise.
 
 ### Return value
 

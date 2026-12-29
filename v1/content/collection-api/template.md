@@ -9,13 +9,15 @@ This function does *not* generate a [change](../../overview/changes).
 
 ### Function
 
-`template(str)`
+```thingsdb
+template: |string: str| -> (template)
+```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-`str` | `str` | The raw template string containing embedded ThingsDB expressions enclosed in curly brackets (`{...}`).
+`string` | `str` | The raw template string containing embedded ThingsDB expressions enclosed in curly brackets (`{...}`).
 
 ### Return value
 

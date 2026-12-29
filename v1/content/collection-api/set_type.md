@@ -14,7 +14,7 @@ This function generates a [change](../../overview/changes) and requires a call t
 ### Function
 
 ```thingsdb
-set_type: |type: str, value: (thing | typed), flags?: int| -> (nil)
+set_type: |type: str, fields: (thing | typed), flags?: int| -> (nil)
 ```
 
 ### Arguments
@@ -22,7 +22,7 @@ set_type: |type: str, value: (thing | typed), flags?: int| -> (nil)
 Argument | Type | Description
 -------- | ---- | -----------
 type | str | The name of the [Type](../../overview/type) where the properties have to be set.
-value | thing | Thing containing all the properties to be set. See [Type](../../overview/type) for supported property definitions, including [Named Id](../../overview/type#named-id) (`#`).
+fields | thing | Thing containing all the properties to be set. See [Type](../../overview/type) for supported property definitions, including [Named Id](../../overview/type#named-id) (`#`).
 flags | int (optional) | Flags to be *appended* to the type (see [flags](#flags) for a detailed description).
 
 {{% notice note %}}

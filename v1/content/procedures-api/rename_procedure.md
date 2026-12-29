@@ -10,14 +10,14 @@ This function generates a [change](../../overview/changes) and requires a call t
 ### Function
 
 ```thingsdb
-rename_procedure: |current_name: str, new_name: str| -> (nil)
+rename_procedure: |procedure: str, new_name: str| -> (nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-`current_name` | str (required) | Current procedure name.
+`procedure` | str (required) | Current procedure name.
 `new_name` | str (required) | New name for the procedure.
 
 ### Return value

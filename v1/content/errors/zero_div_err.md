@@ -10,14 +10,14 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-zero_div_err: |message?: str| -> (error)
+zero_div_err: |error_msg?: str| -> (error)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-message | str (optional) | Alternative error message.
+error_msg | str (optional) | Alternative error message.
 
 ### Return value
 

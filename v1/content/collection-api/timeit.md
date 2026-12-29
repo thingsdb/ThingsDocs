@@ -32,6 +32,18 @@ _timeit = |code| {
 
 This function does *not* generate a [change](../../overview/changes).
 
+### Function
+
+```thingsdb
+timeit: |statement: any| -> ({time: float, data: any})
+```
+
+### Arguments
+
+Argument | Type | Description
+-------- | ---- | -----------
+statement | any | The statement to time.
+
 ### Return value
 
 Returns a [thing](../../data-types/thing) with a _time_ and _data_ property.

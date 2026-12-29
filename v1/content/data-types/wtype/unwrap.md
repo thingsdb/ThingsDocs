@@ -8,7 +8,7 @@ Unwrap a [wrapped](../) thing.
 ### Function
 
 ```thingsdb
-wrap.unwrap: || -> (thing)
+wrap.unwrap: || -> (thing | typed)
 ```
 
 ### Arguments

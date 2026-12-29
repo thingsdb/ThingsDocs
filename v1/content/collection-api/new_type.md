@@ -17,14 +17,14 @@ This function generates a [change](../../overview/changes) and requires a call t
 ### Function
 
 ```thingsdb
-new_type: |type: str, flags?: int| -> (str)
+new_type: |name: str, flags?: int| -> (str)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-type | string | Name of the Type to be created.
+name | string | Name of the Type to be created.
 flags | int (optional) | Flags for the new type (see [flags](#flags) for a detailed description).
 
 {{% notice note %}}

@@ -10,14 +10,14 @@ This function generates a [change](../../overview/changes) and requires a call t
 ### Function
 
 ```thingsdb
-rename_type: |current_name: str, new_name: str| -> (nil)
+rename_type: |type: str, new_name: str| -> (nil)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-`current_name` | str (required) | Current [type](../../overview/type) name.
+`type` | str (required) | Current [type](../../overview/type) name.
 `new_name` | str (required) | New name for the [type](../../overview/type).
 
 ### Return value

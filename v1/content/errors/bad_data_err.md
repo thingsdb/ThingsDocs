@@ -10,14 +10,14 @@ This function does *not* generate a [change](../../overview/changes).
 ### Function
 
 ```thingsdb
-bad_data_err: |message?: str| -> (error)
+bad_data_err: |error_msg?: str| -> (error)
 ```
 
 ### Arguments
 
 Argument | Type | Description
 -------- | ---- | -----------
-message | str (optional) | Alternative error message.
+error_msg | str (optional) | Alternative error message.
 
 ### Return value
 
